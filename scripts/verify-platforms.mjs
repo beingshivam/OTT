@@ -16,9 +16,10 @@
  *                for cinemas) list it now
  *   announced    the platform came from a network, a release note or the
  *                hand-placed file, and TMDB's India providers have nothing to
- *                say either way yet — normal before and on release day
+ *                say either way yet — normal before and on release day (a
+ *                hand-placed row with no TMDB id lands here too)
  *   contradicted TMDB lists India providers for the title and ours is not
- *                among them, or the row has no TMDB id at all
+ *                among them
  *
  * It reports; it does not rewrite the feed. A row that is contradicted is the
  * one a person should look at, and the run log and the refresh report say
@@ -92,7 +93,7 @@ const verdicts = { confirmed: [], announced: [], contradicted: [] };
 
 const { results } = await mapPool(rows, 6, async (r) => {
   const ref = tmdbRef(r.id);
-  if (!ref) return { r, kind: 'contradicted', why: 'no TMDB id (hand-placed)' };
+  if (!ref) return { r, kind: 'announced', why: 'hand-placed, no TMDB id to check against' };
   let providers;
   let theatrical = false;
   try {

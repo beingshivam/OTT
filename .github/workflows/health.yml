@@ -27,6 +27,8 @@ on:
 
 permissions:
   contents: read
+  # Only to start the refresh when the live calendar has fallen behind.
+  actions: write
 
 concurrency:
   # A slow run must not stack up behind the next tick.
@@ -42,6 +44,34 @@ jobs:
         with:
           node-version: '22'
       - name: Check
+        id: check
         env:
           SITE: ${{ inputs.site || 'https://newonott.in' }}
         run: node scripts/health.mjs
+
+      # Self-repair. GitHub drops and delays scheduled runs, and the calendar
+      # went six days stale in November while every fix sat waiting for the
+      # next cron. If the live feed is more than 30 hours old, or does not
+      # cover today, start the refresh now, unless one is already queued or
+      # running. The refresh is safe to repeat: it rebuilds from TMDB and only
+      # publishes what passes its own gate.
+      - name: Restart a stalled refresh
+        if: always() && (steps.check.outputs.feed_has_today == 'false' || steps.check.outputs.feed_age_hours == 'unknown' || fromJSON(steps.check.outputs.feed_age_hours || '0') > 30)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPO: ${{ github.repository }}
+          AGE: ${{ steps.check.outputs.feed_age_hours }}
+        run: |
+          # Not while one is queued or running, and not within three hours of
+          # the last start: a refresh that fails on its own will not be fixed by
+          # starting it every fifteen minutes, and a fresh one needs a few
+          # minutes to deploy before this check can see it.
+          since=$(date -u -d '3 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+          recent=$(gh api "repos/$REPO/actions/workflows/refresh-releases.yml/runs?per_page=20" \
+            --jq "[.workflow_runs[] | select(.status != \"completed\" or .created_at > \"$since\")] | length")
+          if [ "$recent" != "0" ]; then
+            echo "Live feed is ${AGE}h old, but a refresh is running or started in the last 3 hours; leaving it."
+            exit 0
+          fi
+          gh workflow run refresh-releases.yml --repo "$REPO" --ref "${{ github.event.repository.default_branch }}"
+          echo "::warning title=Refresh restarted::The live calendar was ${AGE}h old or missing today, so the refresh was started from here."
