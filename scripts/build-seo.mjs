@@ -1097,7 +1097,34 @@ const liveIds = new Set(everything.map((r) => r.id));
 const titleCandidates = [
   ...everything,
   ...archived.filter((r) => !liveIds.has(r.id) && (r.regions ?? []).includes(REGION)).map(inThisRegion),
-];
+].filter(firstOfItsId());
+
+/**
+ * One title page per row id, however many weeks list that id.
+ *
+ * The feed can carry the same id in two weeks. The fetch collapses repeat
+ * cinema listings to their opening week, but only rows that are cinema-only,
+ * and a film that has since reached streaming has two platforms on every one
+ * of its rows. 418 did exactly that on 22 November: listed in cinemas on 16
+ * and 23 October, picked up by Netflix, so both rows gained a platform and
+ * neither collapsed. The slug loop then gave the second copy a year suffix and
+ * overwrote the first copy's slug with it, both copies built a page at
+ * /ott-release-date/418-2026, the duplicate-path check threw, and every daily
+ * refresh failed from then on because the refresh only commits a build that
+ * passes.
+ *
+ * Weeks are in chronological order, so the first copy is the film's opening
+ * week, which is the row the page should describe.
+ */
+function firstOfItsId() {
+  const seen = new Set();
+  return (r) => {
+    const id = String(r.id);
+    if (seen.has(id)) return false;
+    seen.add(id);
+    return true;
+  };
+}
 
 /**
  * And the back catalogue, which has been sitting here unpublished.
