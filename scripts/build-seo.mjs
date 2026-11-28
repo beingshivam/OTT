@@ -920,6 +920,11 @@ async function renderPage(page, pages) {
     .replace(/<meta\s+name="description"[\s\S]*?\/>/, `<meta name="description" content="${esc(description)}" />`)
     .replace(/<meta\s+property="og:title"[\s\S]*?\/>/, `<meta property="og:title" content="${esc(title)}" />`)
     .replace(/<meta\s+property="og:description"[\s\S]*?\/>/, `<meta property="og:description" content="${esc(description)}" />`)
+    /* A page the build keeps for readers but does not offer to Google. `follow`
+       so the links on it still count for the pages it points at. */
+    .replace(/<meta\s+name="robots"[\s\S]*?\/>/, page.index === false
+      ? '<meta name="robots" content="noindex, follow" />'
+      : (m) => m)
     .replace('</head>', `${head}  </head>`)
     .replace('<div id="root"></div>', `<div id="root">${prerendered}</div>`);
 
@@ -1042,6 +1047,8 @@ const everything = stockedWeeks.flatMap((w) =>
 );
 
 const TODAY = new Date().toISOString().slice(0, 10);
+/** How long after release a title page stays in the index. See the title pages. */
+const INDEX_DAYS = 180;
 
 /** The id suffix a streaming-date row carries, so it is a separate calendar
  *  entry from the same film's cinema listing. See fetch-releases.mjs. */
@@ -2478,6 +2485,26 @@ for (const r of allTitlePages) {
     group: 'title',
     crumb: r.title,
     rows: [r],
+    /**
+     * Offered to Google only while the film is news.
+     *
+     * Search Console, 28 Nov: about 3,500 title pages, 213 indexed, 3,282
+     * "Discovered, currently not indexed", and on 27 October impressions fell
+     * from about 1,500 a day to 25 with the indexed count unchanged and no
+     * manual action. That is a site-wide quality call, and the six-month page
+     * report says what it is about: every title page that earned a click was
+     * released within the previous three months, and 2,500 pages about films
+     * from before last year ("Golmaal 3 on Netflix") earned 1 to 9
+     * impressions each and nothing else. Those are the pages every listings
+     * site already has, and thousands of them is the shape Google demotes.
+     *
+     * So a title page is indexable from the day it is listed until
+     * INDEX_DAYS after release. After that it stays built, linked and useful
+     * to a reader who finds it from the site, with noindex and no sitemap
+     * entry. The window is generous on purpose: OTT dates for Indian films
+     * land six to ten weeks after cinemas, and the searches follow them.
+     */
+    index: ageDays <= INDEX_DAYS,
     /** Carried into the page so it still renders once this title has aged out
      *  of the feed the app loads. See the head assembly in renderPage. */
     embed: { ...r, slug, ...(ottEstimate ? { ottEstimate } : {}) },
@@ -2727,7 +2754,7 @@ const sitemap =
     /* A page may opt out while it has nothing to show. It stays built, linked
        and reachable; it is only the invitation that is withheld. Undefined
        means yes, so every page that has never thought about it is listed. */
-    .filter((pg) => pg.sitemap !== false)
+    .filter((pg) => pg.sitemap !== false && pg.index !== false)
     .map(
       (pg) =>
         `  <url><loc>${esc(`${SITE_URL}/${pg.path}`)}</loc><lastmod>${lastmodFor(pg)}</lastmod>` +
