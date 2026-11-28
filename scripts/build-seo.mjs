@@ -1504,6 +1504,20 @@ const restMarkup = (rows, heading) => {
 for (const p of platformsPresent) {
   const list = everything.filter((r) => r.platforms.includes(p.id));
   const theatres = p.id === 'theatres';
+  /*
+   * "New on Netflix this week" is how the question is asked, so the title
+   * says it, with the dates, and the description names what actually landed.
+   *
+   * Only when something did: a platform with nothing in the current week keeps
+   * the evergreen title, because a "this week" promise the page cannot keep is
+   * exactly the clickbait the site refuses. The titles named come from this
+   * week's section of the same page, so the snippet and the page agree.
+   */
+  const weekRows = list.filter((r) => r.weekId === week.id);
+  const named = weekRows.slice(0, 3).map((r) => r.title);
+  const namedLine = named.length
+    ? `${weekRows.length} new this week: ${named.join(', ')}${weekRows.length > named.length ? ' and more' : ''}. `
+    : '';
   pages.push({
     path: p.id,
     group: 'platform',
@@ -1512,10 +1526,12 @@ for (const p of platformsPresent) {
     rows: list,
     title: theatres
       ? `New movies in cinemas this week in India — ${BRAND}`
-      : `New on ${p.name} India — every new release, updated daily`,
+      : weekRows.length
+        ? `New on ${p.name} this week (${range}) — India, updated daily`
+        : `New on ${p.name} India — every new release, updated daily`,
     description: theatres
       ? `Every film opening in Indian cinemas this week and the weeks around it. ${list.length} titles, updated daily. No login.`
-      : `Everything new on ${p.name} in India — ${list.length} films, series and shows across ${stockedWeeks.length} weeks, updated daily. No app, no login.`,
+      : `${namedLine}Everything new on ${p.name} in India, with dates, updated daily. No app, no login.`,
     h1: theatres ? 'New in cinemas' : `New on ${p.name}`,
     lede: `${list.length} releases across ${stockedWeeks.length} weeks, updated daily.`,
     facts: factsMarkup({
