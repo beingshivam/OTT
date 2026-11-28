@@ -1462,9 +1462,28 @@ for (const { id, cinemaOnly } of weekIds()) {
  * a fortnight later is two real events, and both belong on the calendar.
  */
 const openedIn = new Set();
+/*
+ * The same row id is the same listing, whatever it has picked up since.
+ *
+ * The title check below only ever saw cinema-only rows, and the pass that asks
+ * again about old cinema listings adds a platform to every copy it finds. So
+ * 418, listed in cinemas on 16 and 23 October, reached Netflix, gained it on
+ * both rows, stopped being cinema-only on both, and neither collapsed: the feed
+ * carried m-1606527 twice and the grading step refused it from 22 November
+ * on. A streaming arrival that is a separate event has its own `~ott` id and
+ * never matches here.
+ */
+const openedIds = new Set();
 let repeats = 0;
 for (const week of weeks) {
   week.releases = week.releases.filter((r) => {
+    if (r.platforms.includes(theatricalId)) {
+      if (openedIds.has(r.id)) {
+        repeats++;
+        return false;
+      }
+      openedIds.add(r.id);
+    }
     const cinemaOnly = r.platforms.length === 1 && r.platforms[0] === theatricalId;
     if (!cinemaOnly) return true;
     const key = normTitle(r.title);
