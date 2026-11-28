@@ -158,6 +158,9 @@ async function collectPages(dir = DIST, base = '') {
   return out;
 }
 const pages = await stat(DIST).then(() => collectPages(), () => null);
+/** Every built page, including the noindex ones the page checks set aside below. A
+ *  noindex page still serves at its URL, so it still holds that URL. */
+const builtPaths = pages ? new Set(pages.keys()) : null;
 
 /*
  * Graded as the region sees them, which is how the build renders them.
@@ -892,7 +895,7 @@ const S10 = 'Crawl rules';
    */
   const redirectFile = await readFile(resolve(DIST, '_redirects'), 'utf8').catch(() => null);
   const built = new Set(
-    [...(pages?.keys() ?? [])]
+    [...(builtPaths ?? [])]
       .filter((p) => p.startsWith('/ott-release-date/'))
       .map((p) => p.slice('/ott-release-date/'.length)),
   );
