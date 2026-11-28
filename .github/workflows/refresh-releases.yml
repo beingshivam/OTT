@@ -163,10 +163,21 @@ jobs:
         env:
           TMDB_TOKEN: ${{ secrets.TMDB_TOKEN || secrets.TMDB_API_KEY }}
           REGIONS: ${{ vars.REGIONS || 'IN,US' }}
+        # Twice, a minute apart. TMDB's client already retries single calls;
+        # this covers the rarer whole-run failure (an outage, a DNS blip) that
+        # would otherwise cost a day, since the next scheduled run may be
+        # hours away or dropped altogether.
         run: |
-          node scripts/fetch-releases.mjs \
-            --weeks-back "${{ inputs.weeks_back || 3 }}" \
-            --weeks-ahead "${{ inputs.weeks_ahead || 4 }}"
+          for attempt in 1 2; do
+            if node scripts/fetch-releases.mjs \
+                --weeks-back "${{ inputs.weeks_back || 3 }}" \
+                --weeks-ahead "${{ inputs.weeks_ahead || 4 }}"; then
+              exit 0
+            fi
+            [ "$attempt" = 2 ] && exit 1
+            echo "::warning title=Feed rebuild failed once::Retrying in 60 seconds."
+            sleep 60
+          done
 
       # Separate pass so curated rows — which discover never returns — still get
       # posters, synopses, cast and runtimes attached.
@@ -444,6 +455,17 @@ jobs:
           npm run test:rail
           npm run test:fetch
 
+      # Is every platform this week's calendar names one TMDB says, for India?
+      # Reports, never blocks: a contradiction is a row for a person to look at,
+      # and the report below lists them. See scripts/verify-platforms.mjs.
+      - name: Check platforms against TMDB India
+        id: platforms
+        if: steps.validate.outcome == 'success'
+        continue-on-error: true
+        env:
+          TMDB_TOKEN: ${{ secrets.TMDB_TOKEN || secrets.TMDB_API_KEY }}
+        run: node scripts/verify-platforms.mjs | tee "$RUNNER_TEMP/platform-check.md"
+
       - name: Commit the updated calendar
         if: steps.fetch.outcome == 'success' && steps.validate.outcome == 'success'
         run: |
@@ -625,8 +647,10 @@ jobs:
             head="⚠️ **Refresh FAILED** — $(date -u '+%a %d %b %Y, %H:%M UTC')"
           fi
 
-          body=$(printf '%s\n\n%s\n\n**Coverage**\n\n%s\n\n[Full log](%s)\n\n@%s' \
-            "$head" "$summary" "$coverage" "$RUN_URL" "$OWNER")
+          platforms=$(cat "$RUNNER_TEMP/platform-check.md" 2>/dev/null || echo "- platform check did not run")
+
+          body=$(printf '%s\n\n%s\n\n**Coverage**\n\n%s\n\n%s\n\n[Full log](%s)\n\n@%s' \
+            "$head" "$summary" "$coverage" "$platforms" "$RUN_URL" "$OWNER")
 
           # One issue, reused. Found by title so the workflow needs nothing
           # stored anywhere; created on the first run that reports.
@@ -644,4 +668,44 @@ jobs:
             api -X POST "https://api.github.com/repos/$REPO/issues/$number/comments" \
               -d "$(jq -n --arg b "$body" '{ body: $b }')" > /dev/null
             echo "Reported to issue #$number."
+          fi
+
+      # ----------------------------------------------------------------- alert
+      #
+      # A failure that cannot be missed. The refresh log above gets a comment
+      # on every run, so in November six days of failures sat among a hundred
+      # "completed" notices. This keeps one separate issue open for exactly as
+      # long as the refresh is failing: opened (with a mention) on the first
+      # failure, commented on each further one, and closed by the first run
+      # that succeeds. An open issue with this title means the calendar needs
+      # a person; no open issue means it does not.
+      - name: Raise or clear the failure alert
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+          REPO: ${{ github.repository }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          OUTCOME: ${{ job.status }}
+        run: |
+          set -euo pipefail
+          TITLE="🚨 The release calendar refresh is failing"
+          number=$(gh api "repos/$REPO/issues?state=open&per_page=100" \
+            --jq "[.[] | select(.title == \"$TITLE\")][0].number // empty")
+          when=$(date -u '+%a %d %b, %H:%M UTC')
+          if [ "$OUTCOME" = "success" ]; then
+            if [ -n "$number" ]; then
+              gh api -X POST "repos/$REPO/issues/$number/comments" -f body="✅ Fixed: the refresh succeeded on $when. [Run]($RUN_URL)" > /dev/null
+              gh api -X PATCH "repos/$REPO/issues/$number" -f state=closed -f state_reason=completed > /dev/null
+              echo "Closed alert #$number."
+            fi
+            exit 0
+          fi
+          msg="The refresh failed on $when, so the live calendar has not been updated. The [run log]($RUN_URL) names the step that stopped. This issue closes itself when a refresh succeeds. @$OWNER"
+          if [ -z "$number" ]; then
+            gh api -X POST "repos/$REPO/issues" -f title="$TITLE" -f body="$msg" > /dev/null
+            echo "Opened the failure alert."
+          else
+            gh api -X POST "repos/$REPO/issues/$number/comments" -f body="Still failing. $msg" > /dev/null
+            echo "Updated alert #$number."
           fi
