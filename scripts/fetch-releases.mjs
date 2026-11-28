@@ -1523,6 +1523,45 @@ if (restoredTotal) {
   );
 }
 
+/*
+ * Last line of defence: one row per id, whatever put a second one there.
+ *
+ * Every duplicate so far has had its own cause and its own fix (repeat cinema
+ * listings, carried-forward curated rows, 418 gaining Netflix on two weeks),
+ * and each one stopped the whole refresh at the grading step, because a
+ * calendar that lists the same film twice is wrong. Wrong, but not worth six
+ * days of a frozen site: the grader refused 418 from 22 to 28 November and the
+ * board sat on the previous week the whole time.
+ *
+ * So the feed is made unique here, before anything grades it. The first
+ * sighting wins, since weeks run oldest first and that is the opening; any
+ * platform a later copy had is kept on it, so nothing the duplicate knew is
+ * lost. It is a warning, not a silent fix: the run log says which ids, so the
+ * cause still gets found, but the calendar keeps publishing meanwhile.
+ */
+{
+  const firstById = new Map();
+  const collapsed = [];
+  for (const week of weeks) {
+    week.releases = week.releases.filter((r) => {
+      const id = String(r.id);
+      const first = firstById.get(id);
+      if (!first) {
+        firstById.set(id, r);
+        return true;
+      }
+      for (const p of r.platforms ?? []) if (!first.platforms.includes(p)) first.platforms.push(p);
+      collapsed.push(`${id} (${r.title}) in week ${week.id}`);
+      return false;
+    });
+  }
+  if (collapsed.length) {
+    console.log(
+      `::warning title=Duplicate rows collapsed::${collapsed.length} row(s) shared an id with an earlier week and were folded into it: ${collapsed.slice(0, 5).join('; ')}`,
+    );
+  }
+}
+
 process.stdout.write('Building trending … ');
 const trending = await buildTrending(index);
 console.log(`${trending.length} titles`);
