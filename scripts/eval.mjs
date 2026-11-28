@@ -378,7 +378,9 @@ else {
   const utility = [...pages].filter(([, html]) => /name="robots"[^>]*noindex/.test(html));
   for (const [path] of utility) pages.delete(path);
   pass(S4, 'pages were generated', `${pages.size} indexable` +
-    (utility.length ? `, plus ${utility.length} noindex: ${utility.map(([p]) => p).join(', ')}` : ''));
+    (utility.length
+      ? `, plus ${utility.length} noindex: ${utility.slice(0, 5).map(([p]) => p).join(', ')}${utility.length > 5 ? ' and more' : ''}`
+      : ''));
 
   const noTitle = [...pages].filter(([, html]) => !/<title>[^<]{5,}<\/title>/.test(html));
   noTitle.length
