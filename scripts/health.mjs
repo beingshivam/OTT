@@ -82,10 +82,13 @@ if (asset) {
 const feed = await get('/data/releases.json');
 let rows = 0;
 let ageHours = Infinity;
+let hasToday = false;
+const todayIst = new Date(Date.now() + 5.5 * 3_600_000).toISOString().slice(0, 10);
 try {
   const parsed = JSON.parse(feed.body);
   rows = (parsed.weeks ?? []).flatMap((w) => w.releases ?? []).length;
   ageHours = (Date.now() - Date.parse(parsed.generatedAt)) / 3_600_000;
+  hasToday = (parsed.weeks ?? []).some((w) => w.start <= todayIst && todayIst <= w.end);
 } catch {
   /* Reported below. */
 }
@@ -93,6 +96,16 @@ ok(rows > 50, 'the feed has a calendar on it', `${rows} rows`);
 /* Two days, matching the audit: the refresh runs several times a day, so
    this is a stopped scheduler rather than a slow morning. */
 ok(ageHours < 48, 'and it is not stale', `${Number.isFinite(ageHours) ? ageHours.toFixed(1) : '?'}h old`);
+/* The week a reader lands in has to be on the board. A feed rebuilt
+   yesterday from a broken window would pass the age check and still show
+   last week as "this week". */
+ok(hasToday, 'the feed covers today', `no week in the live feed contains ${todayIst} (IST)`);
+/* Handed to the workflow, which re-runs the refresh when the live feed is
+   more than a day behind; see health.yml. */
+if (process.env.GITHUB_OUTPUT) {
+  const { appendFileSync } = await import('node:fs');
+  appendFileSync(process.env.GITHUB_OUTPUT, `feed_age_hours=${Number.isFinite(ageHours) ? ageHours.toFixed(1) : 'unknown'}\nfeed_has_today=${hasToday}\n`);
+}
 
 /*
  * 4. Search, which is the header's promise and the reason for the TMDB

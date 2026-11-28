@@ -1,0 +1,75 @@
+# The merge gate.
+#
+# Every pull request into production runs the whole check the owner asked for
+# before any merge: typecheck, every test:* script, the build, the grader and
+# the browser walk-through. All green or it does not merge.
+#
+# Until this existed the gate only ran inside the daily refresh, so a code
+# change could reach production having passed nothing but someone's word.
+# Nothing here deploys, commits or posts: it reads the branch and reports.
+name: Merge gate
+
+on:
+  pull_request:
+    branches: [claude/ott-content-aggregator-kp54em]
+  workflow_dispatch:
+
+concurrency:
+  group: gate-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      # Some tests read TMDB; a pull request from this repository has the
+      # secret, and a test that needs it and finds none fails loudly.
+      TMDB_TOKEN: ${{ secrets.TMDB_TOKEN || secrets.TMDB_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install
+        run: |
+          for attempt in 1 2 3; do
+            npm ci --no-audit --no-fund && exit 0
+            echo "npm ci failed (attempt $attempt of 3) — retrying"
+            sleep $((attempt * 10))
+          done
+          exit 1
+
+      - name: Typecheck
+        run: npm run typecheck
+
+      - name: Build
+        run: npm run build
+
+      # After the build: some tests read dist/ (the shipped feed).
+      - name: Every test script
+        run: |
+          failed=""
+          for s in $(node -e "for (const k of Object.keys(require('./package.json').scripts)) if (k.startsWith('test:')) console.log(k)"); do
+            echo "::group::npm run $s"
+            if ! npm run -s "$s"; then failed="$failed $s"; fi
+            echo "::endgroup::"
+          done
+          if [ -n "$failed" ]; then
+            echo "::error title=Tests failed::$failed"
+            exit 1
+          fi
+
+      - name: Grade the build
+        run: npm run eval
+
+      - name: Browser walk-through
+        run: |
+          npx playwright install --with-deps chromium
+          npm run e2e
