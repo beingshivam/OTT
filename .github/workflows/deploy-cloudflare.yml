@@ -35,7 +35,11 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: deploy-cloudflare
+  # A push to any other branch skips the deploy job below, but used to queue in
+  # this same group, and cancel-in-progress then cancelled a live deploy that
+  # was still running (twice on 29 Nov, both after a data refresh). Give those
+  # skipped runs a group of their own so only real deploys replace each other.
+  group: ${{ (github.event_name == 'push' && github.ref_name != github.event.repository.default_branch) && format('deploy-cloudflare-skip-{0}', github.ref_name) || 'deploy-cloudflare' }}
   cancel-in-progress: true
 
 permissions:
