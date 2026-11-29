@@ -1575,14 +1575,30 @@ for (const c of COLLECTIONS) {
     items: tally(list, (r) => r.platforms).slice(0, 4).map(([id, n]) => ({ text: pname(id), n })),
   };
 
+  /*
+   * The hubs get the treatment the platform pages got: say "this week", with
+   * the dates, and name what actually landed. /web-series is the site's best
+   * page in Search Console (most clicks, position about 10 for "new web
+   * series" and "web series this week"), and a dated, specific title is what
+   * earns the click at that position. The evergreen title stays for a week the
+   * hub has nothing in, so the page never promises a week it cannot show. The
+   * part after the dash keeps each hub's own words (the four South languages,
+   * "every OTT platform in India"), so no hub loses the terms it ranks for.
+   */
+  const hubWeek = list.filter((r) => r.weekId === week.id);
+  const hubTail = c.title.includes(' — ') ? c.title.split(' — ').slice(1).join(' — ') : 'OTT in India';
+  const hubNamed = hubWeek.slice(0, 3).map((r) => r.title);
   pages.push({
     path: c.slug,
     group: 'collection',
     crumb: c.label,
     linkText: c.chip,
     rows: list,
-    title: c.title,
-    description: c.description.replace('{n}', String(list.length)),
+    title: hubWeek.length ? `${c.label} this week (${range}) — ${hubTail}` : c.title,
+    description:
+      (hubNamed.length
+        ? `${hubWeek.length} new this week: ${hubNamed.join(', ')}${hubWeek.length > hubNamed.length ? ' and more' : ''}. `
+        : '') + c.description.replace('{n}', String(list.length)),
     h1: c.label,
     lede: `${list.length} titles across ${stockedWeeks.length} weeks, updated daily.`,
     facts: factsMarkup({
@@ -1599,14 +1615,23 @@ for (const c of COLLECTIONS) {
 
 for (const [code, name] of languagesPresent) {
   const list = everything.filter((r) => (r.languages ?? []).includes(code));
+  /** Same "this week" title as the platform and collection hubs, for the same reason. */
+  const langWeek = list.filter((r) => r.weekId === week.id);
+  const langNamed = langWeek.slice(0, 3).map((r) => r.title);
   pages.push({
     path: name.toLowerCase(),
     group: 'language',
     crumb: name,
     linkText: name,
     rows: list,
-    title: `New ${name} movies and series — every OTT platform, updated daily`,
-    description: `Every new ${name} film, series and show across streaming platforms and cinemas — ${list.length} titles, updated daily. No app, no login.`,
+    title: langWeek.length
+      ? `New ${name} movies and series this week (${range}) — every OTT platform`
+      : `New ${name} movies and series — every OTT platform, updated daily`,
+    description:
+      (langNamed.length
+        ? `${langWeek.length} new this week: ${langNamed.join(', ')}${langWeek.length > langNamed.length ? ' and more' : ''}. `
+        : '') +
+      `Every new ${name} film, series and show across streaming platforms and cinemas — ${list.length} titles, updated daily. No app, no login.`,
     h1: `New ${name} releases`,
     lede: `${list.length} ${name} titles across every platform and cinemas, updated daily.`,
     facts: factsMarkup({
