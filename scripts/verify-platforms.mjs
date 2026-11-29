@@ -49,7 +49,7 @@ const src = await readFile(resolve(ROOT, 'src/data/platforms.ts'), 'utf8');
 const platforms = [...src.matchAll(/\{\s*id:\s*'([^']+)'[\s\S]*?tmdb:\s*\[([^\]]*)\][\s\S]*?regions:\s*\[([^\]]*)\](.*)/g)].map(
   ([, id, ids, , rest]) => ({
     id,
-    tmdb: ids.split(',').map((n) => Number(n.trim())).filter(Number.isFinite),
+    tmdb: ids.split(',').map((n) => Number(n.trim())).filter(Boolean),
     theatrical: /theatrical:\s*true/.test(rest),
   }),
 );
