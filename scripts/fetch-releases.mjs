@@ -106,7 +106,7 @@ async function loadPlatforms() {
   const rows = [...src.matchAll(/\{\s*id:\s*'([^']+)'[\s\S]*?tmdb:\s*\[([^\]]*)\][\s\S]*?regions:\s*\[([^\]]*)\](.*)/g)];
   return rows.map(([, id, tmdb, regions, rest]) => ({
     id,
-    tmdb: tmdb.split(',').map((n) => Number(n.trim())).filter(Number.isFinite),
+    tmdb: tmdb.split(',').map((n) => Number(n.trim())).filter(Boolean),
     regions: [...regions.matchAll(/'([^']+)'/g)].map((m) => m[1]),
     // Cinema is not a watch provider, so it carries no TMDB ids and is filled
     // from the theatrical release dates instead.

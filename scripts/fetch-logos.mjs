@@ -32,7 +32,7 @@ const platforms = [
   ...src.matchAll(/\{\s*id:\s*'([^']+)'[\s\S]*?tmdb:\s*\[([^\]]*)\]/g),
 ].map(([, id, tmdbIds]) => ({
   id,
-  tmdb: tmdbIds.split(',').map((n) => Number(n.trim())).filter(Number.isFinite),
+  tmdb: tmdbIds.split(',').map((n) => Number(n.trim())).filter(Boolean),
 }));
 
 // One call per region per media type covers every provider we care about.
