@@ -137,6 +137,29 @@ for (const f of files.filter((n) => n.endsWith('.json'))) {
 }
 articles.sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 
+/*
+ * Point each article at the title page's URL as it is now, not as it was the
+ * day the article was written.
+ *
+ * An article keeps the slug it was drafted with, but a title page moves when
+ * TMDB renames the film: on 1 December "Aadarsha Kutumbam House No: 47 - AK47"
+ * became "Aadarsha Kutumbam House No 47", its page moved, and the article's
+ * "Where to watch" link pointed at the old URL. The grader rightly refused a
+ * build with a dead internal link, so two daily refreshes in a row published
+ * nothing. build-seo.mjs has already stamped the current slug onto
+ * data/archive.json by the time this runs, so look the article's title up by
+ * id there and fall back to the stored slug only when the id is unknown.
+ */
+const currentSlug = new Map(
+  (JSON.parse(await readFile(resolve(ROOT, 'data/archive.json'), 'utf8').catch(() => '{}')).titles ?? [])
+    .filter((r) => r?.id && r.slug)
+    .map((r) => [String(r.id), r.slug]),
+);
+for (const a of articles) {
+  const now = a.titleId && currentSlug.get(String(a.titleId));
+  if (now) a.titleSlug = now;
+}
+
 const byline = (a) => a.author ?? EDITOR ?? DESK;
 
 for (const a of articles) {

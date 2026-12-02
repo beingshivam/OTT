@@ -538,7 +538,13 @@ if (feed && rows.length) {
   for (const g of GENRES) {
     const page = sectionResults.find((r) => r.p === `/${g}`);
     if (!page || page.res.status !== 200) continue;
-    const claimed = Number((descOf(page.res.body) ?? '').match(/(\d[\d,]*)/)?.[1]?.replace(/,/g, '') ?? 0);
+    /* The total, not this week's count. Since 29 Nov the description opens
+       with "6 new this week: …" ahead of the total ("91 new comedies …"),
+       and reading the first number made every genre page look 85 titles
+       short. */
+    const claimed = Number(
+      (descOf(page.res.body) ?? '').match(/(\d[\d,]*) new (?!this week)/)?.[1]?.replace(/,/g, '') ?? 0,
+    );
     /* India only, which is what the page counts. The first run of this audit
        compared against every row in the feed, reported five genre pages as
        under-counting, and was wrong five times: /action says 41 because 41 of
