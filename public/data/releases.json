@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T17:46:48.604Z",
+  "generatedAt": "2026-12-02T22:04:10.649Z",
   "asOf": "2026-12-02",
   "source": "tmdb",
   "weeksBack": 3,
@@ -29,7 +29,7 @@
             "US"
           ],
           "rating": 6.4,
-          "votes": 470,
+          "votes": 478,
           "heat": 80,
           "synopsis": "In 1993, estranged Street Fighters Ryu and Ken Masters are thrown back into combat when the mysterious Chun-Li recruits them for the next World Warrior Tournament: a brutal clash of fists, fate, and fury. But behind this battle royale lies a deadly conspiracy that forces them to face off against each other and the demons of their past. And if they don't, it's GAME OVER!",
           "posterUrl": "https://image.tmdb.org/t/p/w500/dJPT2Uf12X6aFg8i5N67NTpIZ9t.jpg",
@@ -72,7 +72,7 @@
             "US"
           ],
           "rating": 8.4,
-          "votes": 337,
+          "votes": 338,
           "heat": 77,
           "synopsis": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
@@ -114,7 +114,7 @@
             "US"
           ],
           "rating": 7,
-          "votes": 236,
+          "votes": 246,
           "heat": 76,
           "synopsis": "Following the death of his father, Jay Gardiner goes diving off the central Coast of California in search of his remains, but is swallowed by a massive sperm whale. While trapped inside its belly with only one hour of oxygen left, Jay comes to realize that the hard-earned lessons his father imparted may be the key to his escape.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/vjTYUTgh9nO88i6HZ4YPRhiFL05.jpg",
@@ -238,7 +238,7 @@
             "US"
           ],
           "rating": 7.2,
-          "votes": 188,
+          "votes": 189,
           "heat": 52,
           "synopsis": "A charming, witty, and deeply relatable story of love and sisterhood.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/czsyPHosFNbh4PPqXfqWu1aBXnA.jpg",
@@ -1226,7 +1226,7 @@
             "IN"
           ],
           "rating": 6.9,
-          "votes": 828,
+          "votes": 830,
           "heat": 71,
           "synopsis": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
@@ -1530,7 +1530,7 @@
             "US"
           ],
           "rating": 7.2,
-          "votes": 114,
+          "votes": 116,
           "heat": 50,
           "synopsis": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
@@ -2443,7 +2443,7 @@
             "US"
           ],
           "rating": 7.5,
-          "votes": 151,
+          "votes": 154,
           "heat": 73,
           "synopsis": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
@@ -2736,7 +2736,7 @@
             "US"
           ],
           "rating": 6.7,
-          "votes": 28,
+          "votes": 29,
           "heat": 24,
           "synopsis": "After relocating with her family to the countryside, a renowned pianist uncovers a life-shattering truth that forces her to confront the complexities of love, trust, and deception.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/tZg30lLnTwXFayKbVdgtk69zMim.jpg",
@@ -3929,7 +3929,7 @@
             "US"
           ],
           "rating": 6.3,
-          "votes": 124,
+          "votes": 125,
           "heat": 59,
           "synopsis": "Rival publishing editors Ryan Mitchell and Hannah Hendricks are stranded by a holiday snowstorm and forced to share a rental car to New York, where a career-saving deal awaits them both. As roadside mishaps and small-town detours pile up, the holiday spirit begins to melt their fierce rivalry into something unexpected.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/95K1Y96ELBDL3M8kyTVb5wocCtX.jpg",
@@ -4011,7 +4011,7 @@
             "US"
           ],
           "rating": 7.9,
-          "votes": 365,
+          "votes": 367,
           "heat": 58,
           "synopsis": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
@@ -4297,8 +4297,8 @@
           "regions": [
             "US"
           ],
-          "rating": 8.1,
-          "votes": 897,
+          "rating": 8,
+          "votes": 898,
           "heat": 43,
           "synopsis": "In 1920s China, 19-year-old Songlian becomes a concubine of a powerful lord and is forced to compete with his three wives for the privileges gained.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/j6MGZpg55cTqlHHwahBtzI2qQg1.jpg",
@@ -5460,7 +5460,11 @@
           "imdbId": "tt41593493",
           "runtimeMinutes": 104,
           "cast": [
-            "Richard Avedon"
+            "Richard Avedon",
+            "Isabella Rossellini",
+            "Lauren Hutton",
+            "Beverly Johnson",
+            "Twiggy"
           ],
           "director": "Ron Howard",
           "trailerUrl": "https://www.youtube.com/watch?v=q5ZYcXzV1L0",
@@ -6903,7 +6907,7 @@
             "US"
           ],
           "rating": 7.2,
-          "votes": 114,
+          "votes": 116,
           "heat": 67,
           "synopsis": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/1ERGPNiKtnEcsvJS1ywsmqmcIDO.jpg",
@@ -7324,7 +7328,7 @@
             "US"
           ],
           "rating": 6.8,
-          "votes": 195,
+          "votes": 196,
           "heat": 67,
           "synopsis": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
@@ -7443,8 +7447,8 @@
           "regions": [
             "US"
           ],
-          "rating": 7.2,
-          "votes": 48,
+          "rating": 7.1,
+          "votes": 54,
           "heat": 53,
           "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
@@ -9871,7 +9875,7 @@
             "US"
           ],
           "rating": 6.7,
-          "votes": 28,
+          "votes": 29,
           "heat": 29,
           "synopsis": "After relocating with her family to the countryside, a renowned pianist uncovers a life-shattering truth that forces her to confront the complexities of love, trust, and deception.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/e6JypFBgG2Mv037ZxhnxkEO8fHa.jpg",
@@ -10283,6 +10287,7 @@
           "regions": [
             "IN"
           ],
+          "rating": 6.3,
           "votes": 5,
           "heat": 32,
           "synopsis": "Raman, who has had a shady record with staged encounters and police brutality, finds himself cornered as Ajooni challenges him on every step.",
@@ -10305,8 +10310,7 @@
             "IN"
           ],
           "slug": "daayra",
-          "namedBy": "note",
-          "rating": 6.3
+          "namedBy": "note"
         },
         {
           "id": "m-1389379~ott",
@@ -10506,7 +10510,7 @@
             "US"
           ],
           "rating": 7.7,
-          "votes": 524,
+          "votes": 529,
           "heat": 86,
           "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
@@ -10552,7 +10556,7 @@
             "US"
           ],
           "rating": 6.2,
-          "votes": 125,
+          "votes": 127,
           "heat": 78,
           "synopsis": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
@@ -10588,7 +10592,7 @@
             "US"
           ],
           "rating": 8,
-          "votes": 124,
+          "votes": 127,
           "heat": 74,
           "synopsis": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
@@ -10632,7 +10636,7 @@
             "US"
           ],
           "rating": 7.2,
-          "votes": 164,
+          "votes": 165,
           "heat": 71,
           "synopsis": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
@@ -10673,8 +10677,8 @@
           "regions": [
             "US"
           ],
-          "rating": 6.4,
-          "votes": 76,
+          "rating": 6.5,
+          "votes": 78,
           "heat": 70,
           "synopsis": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
@@ -11043,7 +11047,7 @@
             "IN",
             "US"
           ],
-          "votes": 2,
+          "votes": 3,
           "heat": 37,
           "synopsis": "Falsely blamed for a car fire, Chronic Motors Senior Manager Kang Yi-ji faces demotion. Can she find love and happiness amid office politics?",
           "posterUrl": "https://image.tmdb.org/t/p/w500/1iVlL2Prt9Q5BWMfeZQ6d1ZAZBy.jpg",
@@ -11172,6 +11176,43 @@
             "Oddgeir Thune"
           ],
           "trailerUrl": "https://www.youtube.com/watch?v=fqZR2dreobc"
+        },
+        {
+          "id": "t-292044",
+          "title": "The Story Untold",
+          "kind": "series",
+          "platforms": [
+            "netflix"
+          ],
+          "languages": [
+            "zh"
+          ],
+          "genres": [
+            "Drama"
+          ],
+          "releaseDate": "2026-11-26",
+          "regions": [
+            "US",
+            "IN"
+          ],
+          "votes": 2,
+          "heat": 31,
+          "synopsis": "A traumatized artifact restorer opens her heart to an undercover cop battling drug traffickers, whose ultimate sacrifice helps her overcome past wounds and embrace life courageously.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/a5Ee6X9jIXnRqcLttXq7hNFJw4J.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/gJXJn5Pzyk2AnHEgrJyYjBkFRlp.jpg",
+          "imdbId": "tt26658447",
+          "cast": [
+            "Huang Xuan",
+            "Jin Chen",
+            "Yue Man-lok",
+            "Qi Tianqing",
+            "Aarif Rahman"
+          ],
+          "director": "Lien Yi-chi",
+          "trailerUrl": "https://www.youtube.com/watch?v=FZHutQEc2YQ",
+          "origin": [
+            "CN"
+          ]
         },
         {
           "id": "m-1599329",
@@ -11917,6 +11958,42 @@
           "director": "Liu Yuan",
           "origin": [
             "CN"
+          ]
+        },
+        {
+          "id": "t-343711",
+          "title": "Bhedh: Sach Ki Keemat",
+          "kind": "series",
+          "platforms": [
+            "epicon"
+          ],
+          "languages": [
+            "hi"
+          ],
+          "genres": [
+            "Crime",
+            "Drama"
+          ],
+          "releaseDate": "2026-11-26",
+          "regions": [
+            "IN"
+          ],
+          "heat": 15,
+          "synopsis": "Set in Bhor, Maharashtra, the series follows a seasoned police officer investigating the brutal murder of a student from an elite college. He uncovers a web of bullying, blackmail, privilege and power, while influential families and the police hierarchy threaten to bury the truth. When the case implicates those he loves, he must choose between his duty as an officer and his instinct as a father.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/aTlGm7KR41bJFlTuQMpPvmBKUYd.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/rVqmnDmrPbB42XmNGilm8g5d50P.jpg",
+          "cast": [
+            "Sudhanshu Pandey",
+            "Urmilla Kothare",
+            "Siddharth Sethi",
+            "Mazel Vyas",
+            "Akshay Suri"
+          ],
+          "director": "Mir Mohsin Manzoor",
+          "trailerUrl": "https://www.youtube.com/watch?v=WtxWlKyGxi0",
+          "certification": "U/A 16+",
+          "origin": [
+            "IN"
           ]
         },
         {
@@ -13114,8 +13191,8 @@
             "IN",
             "US"
           ],
-          "rating": 5.2,
-          "votes": 18,
+          "rating": 5.8,
+          "votes": 23,
           "heat": 52,
           "synopsis": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
@@ -13350,23 +13427,23 @@
             "en"
           ],
           "genres": [
-            "Fantasy",
-            "Comedy",
             "Family",
-            "Action"
+            "Comedy",
+            "Action",
+            "Fantasy"
           ],
           "releaseDate": "2026-12-02",
           "regions": [
             "US"
           ],
-          "rating": 5.6,
-          "votes": 5,
+          "rating": 6.6,
+          "votes": 14,
           "heat": 34,
           "synopsis": "After Santa's magic bag is stolen, he turns to his naughty list to find Vance, a thief, to help him get it back. Along with his daughter, Santa, and a group of misfits, Vance will have to pull off the greatest heist of his life to save Christmas.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/7SGz2lSS2JC2vIsoyfjX9ubYntD.jpg",
           "imdbId": "tt16995302",
-          "runtimeMinutes": 113,
+          "runtimeMinutes": 111,
           "cast": [
             "Arnold Schwarzenegger",
             "Alan Ritchson",
@@ -14061,10 +14138,11 @@
           "regions": [
             "US"
           ],
-          "votes": 3,
+          "rating": 7.1,
+          "votes": 5,
           "heat": 19,
           "synopsis": "After making a romantic mistake of epic proportions, an aimless twentysomething finds herself trapped in a holiday time-loop, forced to relive the same Christmas at her family’s cabin until she discovers what truly makes her happy.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/7B4pJ0sZNJgIdFn4q5SiRnOIflZ.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/umvhsREOf98f4T6F1MIa6XlSJz6.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg",
           "imdbId": "tt34691287",
           "runtimeMinutes": 107,
@@ -14319,6 +14397,36 @@
           "backdropUrl": "https://image.tmdb.org/t/p/w780/kH479S3dtN82lhlI5llVxy2qASs.jpg",
           "runtimeMinutes": 44,
           "director": "Brian Volk-Weiss"
+        },
+        {
+          "id": "t-344186",
+          "title": "Melbourne Mates",
+          "kind": "series",
+          "platforms": [
+            "netflix"
+          ],
+          "languages": [
+            "te"
+          ],
+          "genres": [
+            "Drama"
+          ],
+          "releaseDate": "2026-11-30",
+          "regions": [
+            "IN",
+            "US"
+          ],
+          "heat": 16,
+          "synopsis": "When two couples become housemates in Melbourne, their personalities clash as they navigate the ups and downs of relationships, money and their dreams.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/nk6rU7Nn0UjEsioAV8zh2O5MGgY.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/A19f7lmCRkBc7SNxXUoAhXQTsnu.jpg",
+          "cast": [
+            "Kaushik Ghantasala",
+            "Divya Sripada",
+            "Abhignya Vuthaluru"
+          ],
+          "trailerUrl": "https://www.youtube.com/watch?v=pxu40-Yh7O4",
+          "certification": "U/A 13+"
         },
         {
           "id": "m-1316999",
@@ -15702,7 +15810,7 @@
             "US"
           ],
           "rating": 8.4,
-          "votes": 7271,
+          "votes": 7283,
           "heat": 86,
           "synopsis": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
@@ -15746,7 +15854,7 @@
             "US"
           ],
           "rating": 7.9,
-          "votes": 264,
+          "votes": 265,
           "heat": 44,
           "synopsis": "While World War II is raging, General De Gaulle seeks to convince the world that the battle for France not lost. Reality seems determined to prove him wrong. Yet, little by little, resistance fighters, rebellious students and determined soldiers rise up. Their faith, audacity and thirst for freedom defy what history seemed to have written in advance.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/297x0HIqSCp19pN9wlduK9PONRv.jpg",
@@ -15870,7 +15978,8 @@
           "regions": [
             "US"
           ],
-          "votes": 2,
+          "rating": 6.4,
+          "votes": 7,
           "heat": 32,
           "synopsis": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
@@ -15910,7 +16019,7 @@
           "regions": [
             "US"
           ],
-          "votes": 2,
+          "votes": 4,
           "heat": 30,
           "synopsis": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
@@ -16187,7 +16296,7 @@
           ],
           "heat": 19,
           "synopsis": "Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/jKfdaZm6UmciTygqkZwRXSVURUj.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
           "imdbId": "tt28756872",
           "cast": [
@@ -16226,7 +16335,7 @@
           "votes": 2,
           "heat": 18,
           "synopsis": "Prior to the election of John F. Kennedy in 1960, his father Joe Kennedy asked for a favor from mob boss Sam Giancana and the Chicago Outfit to ensure a win for the younger Kennedy. However, during the presidency, the national organized crime syndicate came under heavy fire from Attorney General Bobby Kennedy. The mob answered this perceived betrayal with the ultimate revenge: the assassination of the 35th President of the United States on November 22, 1963. The events are depicted through the perspective of Sam Giancana's brother, Pepe, who was present during the critical planning stages, detailing the intricate circumstances and the mob's direct involvement in setting up the assassination.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/ujp2aHu1lWMjAGoletnsmv3mcMn.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/aJdGySccVwjH0F4QMbNziOnIukZ.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/ppQKMpC4WhEumnzu4aAcWjAr7WU.jpg",
           "imdbId": "tt9219630",
           "runtimeMinutes": 120,
@@ -16419,6 +16528,7 @@
           "regions": [
             "US"
           ],
+          "votes": 1,
           "heat": 15,
           "synopsis": "In this timeless romance, Cass (Naomi Scott) is resigned to a life without love until she meets Virgil (Kit Harington), a mapmaker who charts courses to imaginary places. Their fantastical adventure through London compels Cass to choose between the past she left behind and a future she never saw coming",
           "posterUrl": "https://image.tmdb.org/t/p/w500/2uifxB5QsZoxgy1keRHTXJh1rwt.jpg",
@@ -16627,6 +16737,44 @@
           ],
           "imdbRating": 7.1,
           "imdbVotes": 10
+        },
+        {
+          "id": "m-1596282",
+          "title": "The Friend's House is Here",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Drama"
+          ],
+          "releaseDate": "2026-12-04",
+          "regions": [
+            "US"
+          ],
+          "heat": 13,
+          "synopsis": "In Tehran’s underground art scene, Pari, a theater director, and Hanna, a dancer, are roommates, best friends, actors, and professional partners, navigating rehearsals, performances, and the quiet rituals of everyday life—until their secret circle is discovered. Shot covertly but far removed from familiar portrayals of Iran, directors Maryam Ataei and Hossein Keshavarz blur the boundaries between theatrical performance and lived experience, crafting a luminous portrait of sisterhood where art becomes inseparable from life and even the smallest creative choices can become acts of resistance.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/zo4rofwJQqdQPrjzA3bA4UVXCIK.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/7bzDjzSAXifVddAt2v85PtYQ7eg.jpg",
+          "imdbId": "tt38980819",
+          "runtimeMinutes": 97,
+          "cast": [
+            "Mahshad Bahram",
+            "Hana Mana",
+            "Farzad Karen",
+            "Zohreh Pirnia",
+            "Parham Ghanavat"
+          ],
+          "director": "Hossein Keshavarz",
+          "trailerUrl": "https://www.youtube.com/watch?v=ld465IU0NGY",
+          "origin": [
+            "US"
+          ],
+          "imdbRating": 7.8,
+          "imdbVotes": 45
         },
         {
           "id": "t-343253",
@@ -20057,9 +20205,7 @@
           "origin": [
             "FR",
             "IT"
-          ],
-          "imdbRating": 6.3,
-          "imdbVotes": 26
+          ]
         },
         {
           "id": "m-75629~ott",
@@ -20101,9 +20247,7 @@
           "trailerUrl": "https://www.youtube.com/watch?v=pwLw2hNNz2M",
           "origin": [
             "JP"
-          ],
-          "imdbRating": 6.9,
-          "imdbVotes": 22637
+          ]
         },
         {
           "id": "m-1405769~ott",
@@ -20143,9 +20287,7 @@
           "trailerUrl": "https://www.youtube.com/watch?v=8MLqWdUOZYQ",
           "origin": [
             "US"
-          ],
-          "imdbRating": 7.1,
-          "imdbVotes": 1786
+          ]
         },
         {
           "id": "m-1300926",
@@ -20517,9 +20659,7 @@
           "posterUrl": "https://image.tmdb.org/t/p/w500/mI0LygMjn0ke4tZi3kpgJiqaxGW.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg",
           "imdbId": "tt43659288",
-          "trailerUrl": "https://www.youtube.com/watch?v=Kbqd8r-7oRY",
-          "imdbRating": 7.4,
-          "imdbVotes": 11
+          "trailerUrl": "https://www.youtube.com/watch?v=Kbqd8r-7oRY"
         },
         {
           "id": "t-305520",
@@ -21628,9 +21768,7 @@
           "trailerUrl": "https://www.youtube.com/watch?v=DeIUm7m_4q4",
           "origin": [
             "JP"
-          ],
-          "imdbRating": 7.6,
-          "imdbVotes": 1152
+          ]
         },
         {
           "id": "t-224377",
@@ -21867,9 +22005,7 @@
             "FR",
             "NL",
             "GB"
-          ],
-          "imdbRating": 6.9,
-          "imdbVotes": 36
+          ]
         },
         {
           "id": "m-1372443",
@@ -22714,7 +22850,7 @@
         "IN"
       ],
       "rating": 8.4,
-      "votes": 7277,
+      "votes": 7283,
       "heat": 86,
       "synopsis": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
@@ -22741,7 +22877,7 @@
         "US"
       ],
       "rating": 6.2,
-      "votes": 125,
+      "votes": 129,
       "heat": 78,
       "synopsis": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
@@ -22766,7 +22902,7 @@
         "US"
       ],
       "rating": 8,
-      "votes": 125,
+      "votes": 127,
       "heat": 74,
       "synopsis": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
@@ -22792,11 +22928,37 @@
         "US"
       ],
       "rating": 7.5,
-      "votes": 151,
+      "votes": 154,
       "heat": 73,
       "synopsis": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w780/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg"
+    },
+    {
+      "id": "trend-t-291507",
+      "title": "The Body",
+      "kind": "series",
+      "platforms": [
+        "netflix"
+      ],
+      "languages": [
+        "en"
+      ],
+      "genres": [
+        "Mystery",
+        "Drama"
+      ],
+      "releaseDate": "2026-11-11",
+      "regions": [
+        "IN",
+        "US"
+      ],
+      "rating": 8.1,
+      "votes": 180,
+      "heat": 73,
+      "synopsis": "On Halloween night, an all-girls dance squad tumbles into Catholic guilt, unholy desires and ghostly visions when an initiation goes to hell.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/195kCuy2RqGaEAZDDpGTx7gBUBZ.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/hYJqUoXRZnodGxgVZTM8uwr5kbC.jpg"
     },
     {
       "id": "trend-m-1480665",
@@ -22817,37 +22979,11 @@
         "US"
       ],
       "rating": 6.5,
-      "votes": 102,
+      "votes": 103,
       "heat": 69,
       "synopsis": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/ohAHJlZqmvoRBrJ3Cnfx66GSlZp.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w780/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg"
-    },
-    {
-      "id": "trend-t-130853",
-      "title": "Bad Monkey",
-      "kind": "series",
-      "platforms": [
-        "appletv"
-      ],
-      "languages": [
-        "en"
-      ],
-      "genres": [
-        "Comedy",
-        "Crime"
-      ],
-      "releaseDate": "2024-08-13",
-      "regions": [
-        "IN",
-        "US"
-      ],
-      "rating": 7.2,
-      "votes": 246,
-      "heat": 56,
-      "synopsis": "A detective turned restaurant inspector in Southern Florida is pulled into a world of greed and corruption after a tourist finds a severed arm while fishing. And yes, there's a monkey.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/6M74FnsJEB2cl6w5tUMKgxvmUSm.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/bJWp7qjkzXEicqZl09N4BdFQhNt.jpg"
     },
     {
       "id": "trend-t-294607",
@@ -22869,14 +23005,14 @@
         "IN",
         "US"
       ],
-      "rating": 5.8,
-      "votes": 23,
+      "rating": 5.9,
+      "votes": 25,
       "heat": 52,
       "synopsis": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w780/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg"
     }
   ],
-  "enrichedAt": "2026-12-02T17:47:19.075Z",
-  "ratedAt": "2026-12-02T17:47:43.846Z"
+  "enrichedAt": "2026-12-02T22:04:44.376Z",
+  "ratedAt": "2026-12-02T22:05:10.006Z"
 }
