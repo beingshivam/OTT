@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T12:12:48.992Z",
+  "generatedAt": "2026-12-04T17:12:50.021Z",
   "asOf": "2026-12-04",
   "source": "tmdb",
   "weeksBack": 3,
@@ -30,7 +30,7 @@
             "US"
           ],
           "rating": 7.5,
-          "votes": 588,
+          "votes": 590,
           "heat": 77,
           "synopsis": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
@@ -158,7 +158,7 @@
             "US"
           ],
           "rating": 7.5,
-          "votes": 114,
+          "votes": 116,
           "heat": 65,
           "synopsis": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
@@ -172,7 +172,7 @@
             "Elizabeth Debicki",
             "Marli Siu"
           ],
-          "director": "Eleanor Wilson",
+          "director": "Alex Huston Fischer",
           "trailerUrl": "https://www.youtube.com/watch?v=kA9NfV4pM_Q",
           "origin": [
             "GB",
@@ -466,7 +466,7 @@
             "US"
           ],
           "rating": 5.6,
-          "votes": 230,
+          "votes": 231,
           "heat": 41,
           "synopsis": "After twenty years spent \"chillin', tokin' and bonin'\", Ali G is shocked to discover that his long-term girlfriend, Julie, is 8 months pregnant. Faced with an extra mouth to feed, he gets off his batty and heads to America to reclaim his former glory… but soon encounters adversaries who will ultimately threaten his and his child's very existence.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/uTyVxPeWX8Ai30IQoyDDQONNcq.jpg",
@@ -1375,7 +1375,7 @@
             "US"
           ],
           "rating": 7.5,
-          "votes": 170,
+          "votes": 174,
           "heat": 69,
           "synopsis": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
@@ -1543,7 +1543,7 @@
             "US"
           ],
           "rating": 6.6,
-          "votes": 294,
+          "votes": 296,
           "heat": 57,
           "synopsis": "A falsely accused war hero with nothing to lose leads police on an epic televised cross-country car chase, helped by members of his former Special Forces Army battalion and closely monitored by a fascinated public rooting for his safe getaway.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg",
@@ -1948,6 +1948,7 @@
           "kind": "film",
           "platforms": [
             "theatres",
+            "prime",
             "sunnxt"
           ],
           "languages": [
@@ -2357,42 +2358,6 @@
           ]
         },
         {
-          "id": "m-1813886",
-          "title": "Geriga",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "ml"
-          ],
-          "genres": [
-            "Horror",
-            "Thriller",
-            "Science Fiction"
-          ],
-          "releaseDate": "2026-10-30",
-          "regions": [
-            "IN"
-          ],
-          "heat": 4,
-          "synopsis": "In the remote village of Naivad, Kerala, villagers follow GERIGA, a sacred ritual to summon the dead. Desperate for viral fame, Vijay and his four YouTuber friends stage the ritual as a hoax, but horror strikes when Vijay is possessed just as news breaks of his father's sudden death. Now, the group must fight supernatural forces and finish the ritual in twelve days to free him before time runs out.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/x0NHciABzpgPnfQuQoXJqdzsWa4.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/nz0gXaox6O5bAGSAf1MKx4UApPu.jpg",
-          "runtimeMinutes": 126,
-          "cast": [
-            "Rishan Sha",
-            "Neebha Bala",
-            "Anjana Nair",
-            "Sundhar Pandyan"
-          ],
-          "director": "Bhaskar Bantupalli",
-          "theatrical": "wide",
-          "origin": [
-            "IN"
-          ]
-        },
-        {
           "id": "m-1812810",
           "title": "Pani Vizhum Iravu",
           "kind": "film",
@@ -2459,6 +2424,42 @@
           "director": "Sreelal Narayanan",
           "trailerUrl": "https://www.youtube.com/watch?v=yFuKiYPjj7k",
           "certification": "A",
+          "theatrical": "wide",
+          "origin": [
+            "IN"
+          ]
+        },
+        {
+          "id": "m-1813886",
+          "title": "Geriga",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "ml"
+          ],
+          "genres": [
+            "Horror",
+            "Thriller",
+            "Science Fiction"
+          ],
+          "releaseDate": "2026-10-30",
+          "regions": [
+            "IN"
+          ],
+          "heat": 4,
+          "synopsis": "In the remote village of Naivad, Kerala, villagers follow GERIGA, a sacred ritual to summon the dead. Desperate for viral fame, Vijay and his four YouTuber friends stage the ritual as a hoax, but horror strikes when Vijay is possessed just as news breaks of his father's sudden death. Now, the group must fight supernatural forces and finish the ritual in twelve days to free him before time runs out.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/x0NHciABzpgPnfQuQoXJqdzsWa4.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/nz0gXaox6O5bAGSAf1MKx4UApPu.jpg",
+          "runtimeMinutes": 126,
+          "cast": [
+            "Rishan Sha",
+            "Neebha Bala",
+            "Anjana Nair",
+            "Sundhar Pandyan"
+          ],
+          "director": "Bhaskar Bantupalli",
           "theatrical": "wide",
           "origin": [
             "IN"
@@ -2606,38 +2607,6 @@
           ]
         },
         {
-          "id": "m-1819256",
-          "title": "Kadhal Bodhai",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "ta"
-          ],
-          "genres": [
-            "Crime",
-            "Family",
-            "Drama"
-          ],
-          "releaseDate": "2026-10-30",
-          "regions": [
-            "IN"
-          ],
-          "heat": 1,
-          "synopsis": "Saravanan, a simple villager, faces tragedy when his friends and fellow villagers die after consuming alcohol during a festival. With his daughter's help, he confronts his mistakes and resolves to give up drinking.",
-          "runtimeMinutes": 91,
-          "cast": [
-            "Mukesh OMR"
-          ],
-          "director": "Mahinkar Kecheri",
-          "certification": "U/A 16+",
-          "theatrical": "wide",
-          "origin": [
-            "IN"
-          ]
-        },
-        {
           "id": "m-1806780",
           "title": "Mr. Lucky",
           "kind": "film",
@@ -2669,6 +2638,38 @@
           ],
           "director": "Harshith Rangaswamy",
           "trailerUrl": "https://www.youtube.com/watch?v=qkIUq5zUPPs",
+          "certification": "U/A 16+",
+          "theatrical": "wide",
+          "origin": [
+            "IN"
+          ]
+        },
+        {
+          "id": "m-1819256",
+          "title": "Kadhal Bodhai",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "ta"
+          ],
+          "genres": [
+            "Crime",
+            "Family",
+            "Drama"
+          ],
+          "releaseDate": "2026-10-30",
+          "regions": [
+            "IN"
+          ],
+          "heat": 1,
+          "synopsis": "Saravanan, a simple villager, faces tragedy when his friends and fellow villagers die after consuming alcohol during a festival. With his daughter's help, he confronts his mistakes and resolves to give up drinking.",
+          "runtimeMinutes": 91,
+          "cast": [
+            "Mukesh OMR"
+          ],
+          "director": "Mahinkar Kecheri",
           "certification": "U/A 16+",
           "theatrical": "wide",
           "origin": [
@@ -2744,7 +2745,7 @@
             "US"
           ],
           "rating": 8.3,
-          "votes": 117,
+          "votes": 118,
           "heat": 59,
           "synopsis": "The electrifying true story about an unknown actor with an unshakable belief that he wasn't just meant to write Rocky—he was meant to be Rocky Balboa. Told \"no\" at every turn, Sylvester Stallone bets everything on himself, holding the line on playing the lead against seemingly impossible odds.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/gAVfLoxLt1RXDLVmboyISrSDICO.jpg",
@@ -2827,10 +2828,10 @@
             "US"
           ],
           "rating": 7.9,
-          "votes": 62,
+          "votes": 63,
           "heat": 55,
           "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/qqkYZHi7dQDSqY2WkJQ4tDhIWTf.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/767ZDrZk48YlKM4cmOvdQF9yFHn.jpg",
           "imdbId": "tt38058097",
           "runtimeMinutes": 122,
@@ -3029,7 +3030,8 @@
           "title": "Mookuthi Amman 2",
           "kind": "film",
           "platforms": [
-            "theatres"
+            "theatres",
+            "jiohotstar"
           ],
           "languages": [
             "ta"
@@ -3217,7 +3219,7 @@
             "David Hyde Pierce",
             "Tara Mallen"
           ],
-          "director": "Kelly O'Sullivan",
+          "director": "Alex Thompson",
           "trailerUrl": "https://www.youtube.com/watch?v=sfvh4VZsFuY",
           "origin": [
             "US"
@@ -3265,6 +3267,43 @@
           "imdbVotes": 1240
         },
         {
+          "id": "m-1578488",
+          "title": "Merry Christmas Aubrey Flint",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Comedy"
+          ],
+          "releaseDate": "2026-11-06",
+          "regions": [
+            "US"
+          ],
+          "votes": 1,
+          "heat": 16,
+          "synopsis": "An amateur production of A Christmas Carol at a retirement home is reluctantly directed by reclusive man on community service.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/taVz0AaGDTKIZ8GWYvbsLW5ueWW.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/y1qwFKNJhdlsknjpTI3Eob8yLvd.jpg",
+          "imdbId": "tt19499670",
+          "runtimeMinutes": 98,
+          "cast": [
+            "John Bradley",
+            "Celia Imrie",
+            "Sophia Di Martino",
+            "Kiell Smith-Bynoe",
+            "Adjoa Andoh"
+          ],
+          "director": "Jack Spring",
+          "trailerUrl": "https://www.youtube.com/watch?v=7gVGPuCA_gE",
+          "origin": [
+            "GB"
+          ]
+        },
+        {
           "id": "m-1584855",
           "title": "Paradise Lost",
           "kind": "film",
@@ -3307,8 +3346,8 @@
           "imdbVotes": 40
         },
         {
-          "id": "m-1578488",
-          "title": "Merry Christmas Aubrey Flint",
+          "id": "m-1772726",
+          "title": "Confession",
           "kind": "film",
           "platforms": [
             "theatres"
@@ -3317,70 +3356,31 @@
             "en"
           ],
           "genres": [
-            "Comedy"
+            "Drama"
           ],
-          "releaseDate": "2026-11-06",
+          "releaseDate": "2026-11-11",
           "regions": [
             "US"
           ],
-          "votes": 1,
+          "rating": 6,
+          "votes": 5,
           "heat": 16,
-          "synopsis": "An amateur production of A Christmas Carol at a retirement home is reluctantly directed by reclusive man on community service.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/taVz0AaGDTKIZ8GWYvbsLW5ueWW.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/y1qwFKNJhdlsknjpTI3Eob8yLvd.jpg",
-          "imdbId": "tt19499670",
-          "runtimeMinutes": 98,
+          "synopsis": "In 1938, in Stalin's Moscow, a disillusioned professor, Alexei, faces brutal interrogation by his former student, Vladimir, in Lubyanka Prison. Refusing to confess, he confronts his past sins and finds redemption through faith, sacrificing himself to save others in a haunting tale of morality and resistance.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/kPId5qdaCPVOSeZYHaYXFYQmEFy.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/kLs8iYrujY0IhTSag1wkiiAFpKl.jpg",
+          "imdbId": "tt46082332",
+          "runtimeMinutes": 132,
           "cast": [
-            "John Bradley",
-            "Celia Imrie",
-            "Sophia Di Martino",
-            "Kiell Smith-Bynoe",
-            "Adjoa Andoh"
+            "Rob Lowe",
+            "James Franco",
+            "Jennifer Jason Leigh",
+            "Kodi Smit-McPhee",
+            "Nick Nolte"
           ],
-          "director": "Jack Spring",
-          "trailerUrl": "https://www.youtube.com/watch?v=7gVGPuCA_gE",
+          "director": "Václav Marhoul",
+          "trailerUrl": "https://www.youtube.com/watch?v=IH5e1E3XXF4",
           "origin": [
-            "GB"
-          ]
-        },
-        {
-          "id": "m-1287365",
-          "title": "The Liberation",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Drama",
-            "Thriller"
-          ],
-          "releaseDate": "2026-11-06",
-          "regions": [
             "US"
-          ],
-          "votes": 1,
-          "heat": 16,
-          "synopsis": "Rita is entranced by the mesmeric Leader and renounces her family to embrace the world of the enigmatic Harmonia commune. Her daughters Ella and Jo put everything on the line to infiltrate the cult and bring their mother home. Yet, once immersed in the commune, they find themselves inexorably drawn into the Leader’s labyrinthine web of psycho-spiritual manipulation.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/dZC9oWiakzwuh2Sce3Fdh9jz0mf.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/9hrTg5I0cH4kCtlEfdtsb9krxtS.jpg",
-          "imdbId": "tt8613988",
-          "runtimeMinutes": 124,
-          "cast": [
-            "Carrie Coon",
-            "Lily James",
-            "Bella Ramsey",
-            "Odessa Young",
-            "Tracy Letts"
-          ],
-          "director": "Guy Nattiv",
-          "trailerUrl": "https://www.youtube.com/watch?v=L3FUDA_I-BQ",
-          "origin": [
-            "US",
-            "AE",
-            "HK"
           ]
         },
         {
@@ -3564,37 +3564,28 @@
           "theatrical": "limited"
         },
         {
-          "id": "m-1750042",
-          "title": "Ah",
+          "id": "m-1852355",
+          "title": "Notice",
           "kind": "film",
           "platforms": [
             "theatres"
           ],
           "languages": [
-            "te"
+            "hi"
           ],
           "genres": [
-            "Crime",
-            "Thriller"
+            "Drama"
           ],
-          "releaseDate": "2026-11-12",
+          "releaseDate": "2026-11-06",
           "regions": [
             "IN"
           ],
           "heat": 4,
-          "posterUrl": "https://image.tmdb.org/t/p/w500/yNbSJuN0NinJ3IXhxsXR89w9moG.jpg",
-          "cast": [
-            "Rahul Vijay",
-            "Archana Iyer",
-            "Dayanand Reddy",
-            "Bitthiri Satthi",
-            "Mirchi Kiran"
-          ],
-          "director": "Sai Baali",
-          "theatrical": "wide",
-          "origin": [
-            "IN"
-          ]
+          "synopsis": "An ordinary family vs. a corrupt system: A battle fought with power, but won by truth.\" \"This story is an emotional drama that captures the struggle and pain of an ordinary man, showcasing a courageous journey that is truly motivational.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/yEZr0GBWvt7hyQRNTRJ6MTETRB8.jpg",
+          "imdbId": "tt39674570",
+          "runtimeMinutes": 103,
+          "theatrical": "wide"
         },
         {
           "id": "m-1825111",
@@ -3634,28 +3625,37 @@
           ]
         },
         {
-          "id": "m-1852355",
-          "title": "Notice",
+          "id": "m-1750042",
+          "title": "Ah",
           "kind": "film",
           "platforms": [
             "theatres"
           ],
           "languages": [
-            "hi"
+            "te"
           ],
           "genres": [
-            "Drama"
+            "Crime",
+            "Thriller"
           ],
-          "releaseDate": "2026-11-06",
+          "releaseDate": "2026-11-12",
           "regions": [
             "IN"
           ],
           "heat": 4,
-          "synopsis": "An ordinary family vs. a corrupt system: A battle fought with power, but won by truth.\" \"This story is an emotional drama that captures the struggle and pain of an ordinary man, showcasing a courageous journey that is truly motivational.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/yEZr0GBWvt7hyQRNTRJ6MTETRB8.jpg",
-          "imdbId": "tt39674570",
-          "runtimeMinutes": 103,
-          "theatrical": "wide"
+          "posterUrl": "https://image.tmdb.org/t/p/w500/yNbSJuN0NinJ3IXhxsXR89w9moG.jpg",
+          "cast": [
+            "Rahul Vijay",
+            "Archana Iyer",
+            "Dayanand Reddy",
+            "Bitthiri Satthi",
+            "Mirchi Kiran"
+          ],
+          "director": "Sai Baali",
+          "theatrical": "wide",
+          "origin": [
+            "IN"
+          ]
         },
         {
           "id": "m-1820073",
@@ -3722,7 +3722,7 @@
             "US"
           ],
           "rating": 6.7,
-          "votes": 209,
+          "votes": 211,
           "heat": 64,
           "synopsis": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
@@ -3764,7 +3764,7 @@
           "votes": 251,
           "heat": 64,
           "synopsis": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/aIa9MXUMp0kfyVjD9AokUfaOsgA.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
           "imdbId": "tt38773219",
           "runtimeMinutes": 115,
@@ -3892,7 +3892,7 @@
             "US"
           ],
           "rating": 6.2,
-          "votes": 146,
+          "votes": 147,
           "heat": 50,
           "synopsis": "Former country music legend Misty Jones returns to Nashville to unravel the truth behind her rising-star niece's disappearance.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/azArOQaVxKa3367XJv2l4ewjsdB.jpg",
@@ -5420,45 +5420,6 @@
           ]
         },
         {
-          "id": "m-1636756",
-          "title": "Mrigaya 1.5: The Hunt Continues",
-          "kind": "film",
-          "platforms": [
-            "zee5"
-          ],
-          "languages": [
-            "bn"
-          ],
-          "genres": [
-            "Action",
-            "Crime",
-            "Thriller"
-          ],
-          "releaseDate": "2026-11-13",
-          "regions": [
-            "IN"
-          ],
-          "heat": 8,
-          "synopsis": "Officer-in-Charge Debanjan Dutta of the Kolkata Police and his team face mounting danger while investigating a gruesome crime that shakes their neighborhood. As twists derail the probe, a ruthless gang spreads chaos across the city. With tensions rising and violence erupting, the hunt intensifies.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/xGATAJvy0pWeJ1Y05s92ljL8Q.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/8wV3UziTmBLlimQEwvD6JSF4caA.jpg",
-          "imdbId": "tt39973370",
-          "runtimeMinutes": 114,
-          "cast": [
-            "Ritwick Chakraborty",
-            "Koushani Mukherjee",
-            "Mir Afsar Ali",
-            "Ananya Bhattacharya",
-            "Arpan Ghoshal"
-          ],
-          "director": "Abhirup Ghosh",
-          "trailerUrl": "https://www.youtube.com/watch?v=EMVEGgnXWD0",
-          "certification": "U/A 16+",
-          "origin": [
-            "IN"
-          ]
-        },
-        {
           "id": "m-1822873",
           "title": "Darius Rucker: They Called Me Hootie",
           "kind": "documentary",
@@ -5499,6 +5460,45 @@
           ],
           "imdbRating": 7.5,
           "imdbVotes": 37
+        },
+        {
+          "id": "m-1636756",
+          "title": "Mrigaya 1.5: The Hunt Continues",
+          "kind": "film",
+          "platforms": [
+            "zee5"
+          ],
+          "languages": [
+            "bn"
+          ],
+          "genres": [
+            "Action",
+            "Crime",
+            "Thriller"
+          ],
+          "releaseDate": "2026-11-13",
+          "regions": [
+            "IN"
+          ],
+          "heat": 8,
+          "synopsis": "Officer-in-Charge Debanjan Dutta of the Kolkata Police and his team face mounting danger while investigating a gruesome crime that shakes their neighborhood. As twists derail the probe, a ruthless gang spreads chaos across the city. With tensions rising and violence erupting, the hunt intensifies.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/xGATAJvy0pWeJ1Y05s92ljL8Q.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/8wV3UziTmBLlimQEwvD6JSF4caA.jpg",
+          "imdbId": "tt39973370",
+          "runtimeMinutes": 114,
+          "cast": [
+            "Ritwick Chakraborty",
+            "Koushani Mukherjee",
+            "Mir Afsar Ali",
+            "Ananya Bhattacharya",
+            "Arpan Ghoshal"
+          ],
+          "director": "Abhirup Ghosh",
+          "trailerUrl": "https://www.youtube.com/watch?v=EMVEGgnXWD0",
+          "certification": "U/A 16+",
+          "origin": [
+            "IN"
+          ]
         },
         {
           "id": "t-341603",
@@ -5671,32 +5671,6 @@
           "origin": [
             "IN"
           ]
-        },
-        {
-          "id": "t-341950",
-          "title": "Clangold",
-          "kind": "documentary",
-          "platforms": [
-            "hbomax"
-          ],
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Documentary",
-            "Crime"
-          ],
-          "releaseDate": "2026-11-13",
-          "regions": [
-            "US"
-          ],
-          "votes": 2,
-          "heat": 7,
-          "synopsis": "A 100-kilogram gold coin called the Big Maple Leaf is stolen from Berlin's Bode Museum, leading investigators into the city's clan gang milieu in a cat-and-mouse pursuit of the perpetrators.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/9Y8DXNSG0NfTL98S9b9qiqaIzzw.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/lE116QoDQZTAVsRvSafIJtYnqDG.jpg",
-          "imdbId": "tt45643443",
-          "director": "Jan Zabeil"
         },
         {
           "id": "m-1676647",
@@ -6942,7 +6916,7 @@
             "US"
           ],
           "rating": 7.7,
-          "votes": 557,
+          "votes": 558,
           "heat": 85,
           "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
@@ -7030,7 +7004,7 @@
             "US"
           ],
           "rating": 6.2,
-          "votes": 136,
+          "votes": 137,
           "heat": 73,
           "synopsis": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
@@ -7066,7 +7040,7 @@
             "US"
           ],
           "rating": 8,
-          "votes": 137,
+          "votes": 138,
           "heat": 71,
           "synopsis": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
@@ -7446,8 +7420,8 @@
             "IN",
             "US"
           ],
-          "rating": 5.7,
-          "votes": 23,
+          "rating": 5.9,
+          "votes": 24,
           "heat": 39,
           "synopsis": "Follow four women who work at an archeological dig in Greece. When the team uncovers a long-buried secret with the potential to rewrite history, they find themselves at the center of a high-stakes international conspiracy.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/eyW6V0R0SzG3BqtYKhlZKGBaUCn.jpg",
@@ -7686,50 +7660,11 @@
             "Thorbjørn Harr",
             "Jan Gunnar Røise",
             "Silje Storstein",
-            "Oddgeir Thune"
+            "Ania Nova"
           ],
           "trailerUrl": "https://www.youtube.com/watch?v=fqZR2dreobc",
           "origin": [
             "NO"
-          ]
-        },
-        {
-          "id": "m-1299329",
-          "title": "Josephine",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Drama",
-            "Crime"
-          ],
-          "releaseDate": "2026-11-20",
-          "regions": [
-            "US"
-          ],
-          "rating": 9,
-          "votes": 9,
-          "heat": 27,
-          "synopsis": "After eight-year-old Josephine accidentally witnesses a brutal assault, she begins acting out violently to protect herself. This emotional trauma leads to conflicts between her parents as they search for justice and a way to feel safe again.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
-          "imdbId": "tt32321285",
-          "runtimeMinutes": 120,
-          "cast": [
-            "Channing Tatum",
-            "Gemma Chan",
-            "Mason Reeves",
-            "Philip Ettinger",
-            "Syra McCarthy"
-          ],
-          "director": "Beth de Araújo",
-          "trailerUrl": "https://www.youtube.com/watch?v=d7NLG3IfowQ",
-          "origin": [
-            "US"
           ]
         },
         {
@@ -7769,6 +7704,45 @@
           "origin": [
             "IT",
             "GB",
+            "US"
+          ]
+        },
+        {
+          "id": "m-1299329",
+          "title": "Josephine",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Drama",
+            "Crime"
+          ],
+          "releaseDate": "2026-11-20",
+          "regions": [
+            "US"
+          ],
+          "rating": 9,
+          "votes": 9,
+          "heat": 27,
+          "synopsis": "After eight-year-old Josephine accidentally witnesses a brutal assault, she begins acting out violently to protect herself. This emotional trauma leads to conflicts between her parents as they search for justice and a way to feel safe again.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/6pUSCeInGp4Ut3rqgPNWUrmKBUi.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/mFC8CT6L6PaoPc3s8WpvALPNLRD.jpg",
+          "imdbId": "tt32321285",
+          "runtimeMinutes": 120,
+          "cast": [
+            "Channing Tatum",
+            "Gemma Chan",
+            "Mason Reeves",
+            "Philip Ettinger",
+            "Syra McCarthy"
+          ],
+          "director": "Beth de Araújo",
+          "trailerUrl": "https://www.youtube.com/watch?v=d7NLG3IfowQ",
+          "origin": [
             "US"
           ]
         },
@@ -9599,7 +9573,7 @@
             "US"
           ],
           "rating": 6.1,
-          "votes": 90,
+          "votes": 97,
           "heat": 75,
           "synopsis": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
@@ -9761,7 +9735,7 @@
           "rating": 5.3,
           "votes": 10,
           "heat": 46,
-          "synopsis": "When wealthy bachelors arrive in their neighborhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr. Bingley, while Elizabeth clashes with Bingley's proud friend Mr. Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
+          "synopsis": "When wealthy bachelors arrive in their neighbourhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr Bingley, while Elizabeth clashes with Bingley's proud friend, Mr Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg",
           "imdbId": "tt36475261",
@@ -9877,7 +9851,7 @@
             "US"
           ],
           "rating": 6.6,
-          "votes": 9,
+          "votes": 10,
           "heat": 34,
           "synopsis": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/yOH3ZlaOSEGRlO0rLNR6TXuspNb.jpg",
@@ -9964,6 +9938,41 @@
           "theatrical": "wide",
           "origin": [
             "IN"
+          ]
+        },
+        {
+          "id": "t-334379",
+          "title": "Empress of Flames",
+          "kind": "series",
+          "platforms": [
+            "netflix"
+          ],
+          "languages": [
+            "th"
+          ],
+          "genres": [
+            "Drama"
+          ],
+          "releaseDate": "2026-12-03",
+          "regions": [
+            "IN",
+            "US"
+          ],
+          "votes": 1,
+          "heat": 33,
+          "synopsis": "Born of royal blood, a fallen princess weaves through treachery and betrayal, trading her virtue for vengeance in a bid to reclaim her throne.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/azy2P8gZm3SefQq3s88T3NH1dgu.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/q0O8WwrHBWB6qvM4KpIDvgk6CJC.jpg",
+          "imdbId": "tt39749939",
+          "cast": [
+            "Pimchanok Luevisadpaibul",
+            "Narilya Gulmongkolpech",
+            "Khemanit Jamikorn",
+            "Prin Suparat",
+            "Pakorn Chatborirak"
+          ],
+          "origin": [
+            "TH"
           ]
         },
         {
@@ -10366,6 +10375,42 @@
           ]
         },
         {
+          "id": "t-322961",
+          "title": "Caldas: El último barco",
+          "kind": "series",
+          "platforms": [
+            "disney"
+          ],
+          "namedBy": "network",
+          "languages": [
+            "es"
+          ],
+          "genres": [
+            "Crime"
+          ],
+          "releaseDate": "2026-12-02",
+          "regions": [
+            "IN",
+            "US"
+          ],
+          "votes": 1,
+          "heat": 21,
+          "synopsis": "Inspector Leo Caldas and his new assistant, Estévez, are in charge of the investigation into the disappearance of Mónica Andrade, the daughter of a prominent surgeon from Vigo.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/vwLbBGwSaSOCBrQPJesd4gocn3i.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/fbujjLUgnRRolcWeLS0o9T56SO2.jpg",
+          "imdbId": "tt39000685",
+          "cast": [
+            "Javier Gutiérrez",
+            "Hovik Keuchkerian",
+            "María Pujalte",
+            "Antonio Mourelos",
+            "Alejandra Onieva"
+          ],
+          "origin": [
+            "ES"
+          ]
+        },
+        {
           "id": "t-343955",
           "title": "The Tupac Tapes with Angie Martinez",
           "kind": "series",
@@ -10439,8 +10484,7 @@
           ],
           "releaseDate": "2026-11-27",
           "regions": [
-            "US",
-            "IN"
+            "US"
           ],
           "votes": 2,
           "heat": 19,
@@ -10503,8 +10547,7 @@
           ],
           "releaseDate": "2026-11-27",
           "regions": [
-            "US",
-            "IN"
+            "US"
           ],
           "votes": 1,
           "heat": 18,
@@ -13098,44 +13141,6 @@
           ]
         },
         {
-          "id": "m-1732479~ott",
-          "title": "14TH",
-          "kind": "documentary",
-          "platforms": [
-            "netflix"
-          ],
-          "namedBy": "note",
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Documentary",
-            "History"
-          ],
-          "releaseDate": "2026-12-04",
-          "regions": [
-            "US"
-          ],
-          "heat": 18,
-          "synopsis": "Revolves around the equal protection and citizenship-focused 14th amendment, which was ratified in 1868 in the turbulent era of Reconstruction and has been a contentious part of the American body politic ever since.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/r40Ez6NORhNfjzcnsbpb1xDycuF.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/jd7mhAT811iCpipXZNgq6sLRPgJ.jpg",
-          "imdbId": "tt43682722",
-          "runtimeMinutes": 108,
-          "cast": [
-            "Sherrilyn Ifill",
-            "Stacey Abrams",
-            "Alexandria Ocasio-Cortez",
-            "Jeff Flake",
-            "Hasan Piker"
-          ],
-          "director": "Ava DuVernay",
-          "trailerUrl": "https://www.youtube.com/watch?v=xO92LnyDxQg",
-          "origin": [
-            "US"
-          ]
-        },
-        {
           "id": "m-1395627",
           "title": "Vrushakarma",
           "kind": "film",
@@ -13173,6 +13178,43 @@
           "theatrical": "wide",
           "origin": [
             "IN"
+          ]
+        },
+        {
+          "id": "t-336787",
+          "title": "Quiz from God",
+          "kind": "series",
+          "platforms": [
+            "prime"
+          ],
+          "languages": [
+            "ja"
+          ],
+          "genres": [
+            "Drama",
+            "Crime",
+            "Mystery"
+          ],
+          "releaseDate": "2026-12-04",
+          "regions": [
+            "IN",
+            "US"
+          ],
+          "heat": 16,
+          "synopsis": "Having left surgery behind for deeply personal reasons, genius forensic pathologist and former neurosurgeon Haruto Hatsushima has dedicated himself to reading the silent cries of the dead, taking a position at the National Forensic Autopsy Center. Each day, the center receives the bodies of those who have met mysterious deaths, behind which lies a rare disease undetectable by conventional means - a riddle concealed within death itself, a \"Quiz from God\" that Haruto is determined to solve.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/2AOFnbXFzqOFhf9Hi8WPSEeRgym.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/whz3C5UA6spIVoZTDGCKAvL2VAa.jpg",
+          "imdbId": "tt47596904",
+          "cast": [
+            "Shotaro Mamiya",
+            "Marie Iitoyo",
+            "Asaka Seto",
+            "Daisuke Nakagawa",
+            "Shiori Kubo"
+          ],
+          "trailerUrl": "https://www.youtube.com/watch?v=QTPhT68_pC0",
+          "origin": [
+            "JP"
           ]
         },
         {
@@ -13244,9 +13286,10 @@
             "Nithiin",
             "Aafiya Sayed",
             "Sai Kumar",
-            "Harsha Vardhan"
+            "Harsha Vardhan",
+            "Raichal Rabecca Philip"
           ],
-          "director": "Murali Kanth Devasoth",
+          "director": "Muralikanth Devasoth",
           "theatrical": "wide",
           "origin": [
             "IN"
@@ -13289,44 +13332,6 @@
           "origin": [
             "GB",
             "US"
-          ]
-        },
-        {
-          "id": "t-336787",
-          "title": "Quiz from God",
-          "kind": "series",
-          "platforms": [
-            "prime"
-          ],
-          "namedBy": "network",
-          "languages": [
-            "ja"
-          ],
-          "genres": [
-            "Drama",
-            "Crime",
-            "Mystery"
-          ],
-          "releaseDate": "2026-12-04",
-          "regions": [
-            "IN",
-            "US"
-          ],
-          "heat": 16,
-          "synopsis": "Having left surgery behind for deeply personal reasons, genius forensic pathologist and former neurosurgeon Haruto Hatsushima has dedicated himself to reading the silent cries of the dead, taking a position at the National Forensic Autopsy Center. Each day, the center receives the bodies of those who have met mysterious deaths, behind which lies a rare disease undetectable by conventional means - a riddle concealed within death itself, a \"Quiz from God\" that Haruto is determined to solve.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/2AOFnbXFzqOFhf9Hi8WPSEeRgym.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/whz3C5UA6spIVoZTDGCKAvL2VAa.jpg",
-          "imdbId": "tt47596904",
-          "cast": [
-            "Shotaro Mamiya",
-            "Marie Iitoyo",
-            "Asaka Seto",
-            "Daisuke Nakagawa",
-            "Shiori Kubo"
-          ],
-          "trailerUrl": "https://www.youtube.com/watch?v=QTPhT68_pC0",
-          "origin": [
-            "JP"
           ]
         },
         {
@@ -13649,7 +13654,7 @@
           "imdbId": "tt38980819",
           "runtimeMinutes": 97,
           "cast": [
-            "Mahshad Bahram",
+            "Mahshad Bahraminejad",
             "Hana Mana",
             "Farzad Karen",
             "Zohreh Pirnia",
@@ -13697,6 +13702,43 @@
           "director": "Claudia Pedraza",
           "origin": [
             "CO"
+          ]
+        },
+        {
+          "id": "t-328925",
+          "title": "Chaalchitro: The Ekchala Murders",
+          "kind": "series",
+          "platforms": [
+            "hoichoi"
+          ],
+          "languages": [
+            "bn"
+          ],
+          "genres": [
+            "Crime"
+          ],
+          "releaseDate": "2026-12-04",
+          "regions": [
+            "IN",
+            "US"
+          ],
+          "heat": 12,
+          "synopsis": "Kolkata in 2011 witnesses a horrific murder mystery. The pattern of the murders is the same, and Devi's attire is involved in each incident. This time, the three detectives face a mysterious killer whose intelligence is not easy to match.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/8InzascY5JnUKayBUbi3lhaCFmh.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/mCNOnmUVzDqYwUFV7oZN3hktC5Q.jpg",
+          "imdbId": "tt51129935",
+          "cast": [
+            "Tota Roy Chowdhury",
+            "Chanchal Chowdhury",
+            "Anirban Chakrabarti",
+            "Shweta Mishra",
+            "Anjana Basu"
+          ],
+          "director": "Pratim D. Gupta",
+          "trailerUrl": "https://www.youtube.com/watch?v=CtFuMMzSgyg",
+          "certification": "U/A 16+",
+          "origin": [
+            "IN"
           ]
         },
         {
@@ -13791,8 +13833,8 @@
           ],
           "genres": [
             "Action",
-            "Drama",
-            "Romance"
+            "Romance",
+            "Drama"
           ],
           "releaseDate": "2026-12-04",
           "regions": [
@@ -13815,43 +13857,6 @@
           "trailerUrl": "https://www.youtube.com/watch?v=ZRW6h0mzqNw",
           "certification": "U/A 16+",
           "theatrical": "wide",
-          "origin": [
-            "IN"
-          ]
-        },
-        {
-          "id": "t-328925",
-          "title": "Chaalchitro: The Ekchala Murders",
-          "kind": "series",
-          "platforms": [
-            "hoichoi"
-          ],
-          "namedBy": "network",
-          "languages": [
-            "bn"
-          ],
-          "genres": [
-            "Crime"
-          ],
-          "releaseDate": "2026-12-04",
-          "regions": [
-            "IN"
-          ],
-          "heat": 12,
-          "synopsis": "Kolkata in 2011 witnesses a horrific murder mystery. The pattern of the murders is the same, and Devi's attire is involved in each incident. This time, the three detectives face a mysterious killer whose intelligence is not easy to match.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/8InzascY5JnUKayBUbi3lhaCFmh.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/mCNOnmUVzDqYwUFV7oZN3hktC5Q.jpg",
-          "imdbId": "tt51129935",
-          "cast": [
-            "Tota Roy Chowdhury",
-            "Chanchal Chowdhury",
-            "Anirban Chakrabarti",
-            "Shweta Mishra",
-            "Anjana Basu"
-          ],
-          "director": "Pratim D. Gupta",
-          "trailerUrl": "https://www.youtube.com/watch?v=CtFuMMzSgyg",
-          "certification": "U/A 16+",
           "origin": [
             "IN"
           ]
@@ -13957,6 +13962,42 @@
           "certification": "U/A 13+",
           "origin": [
             "IN"
+          ]
+        },
+        {
+          "id": "m-1386749",
+          "title": "The Perfect Christmas Date",
+          "kind": "film",
+          "platforms": [
+            "netflix"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "TV Movie",
+            "Romance"
+          ],
+          "releaseDate": "2026-12-10",
+          "regions": [
+            "US"
+          ],
+          "heat": 10,
+          "synopsis": "Marie accidentally swaps diaries with a stranger at speed dating. As Christmas approaches, the holiday magic helps her find the right diary, and the right man, to make her Christmas season truly unforgettable.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/qoLCxXu3di0bHxwsTMxzcpRoq9s.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/7MPeSTZk4xF7271i9coWyVbqfYZ.jpg",
+          "imdbId": "tt34006829",
+          "runtimeMinutes": 85,
+          "cast": [
+            "Emily Alatalo",
+            "Andrew Bushell",
+            "Julia Knope",
+            "Paula Boudreau",
+            "Noah Berc"
+          ],
+          "director": "Michael Kennedy",
+          "origin": [
+            "CA"
           ]
         },
         {
@@ -14271,7 +14312,8 @@
           "backdropUrl": "https://image.tmdb.org/t/p/w780/vD3ELF27hDSk7ttrj6j5mX0oeZW.jpg",
           "imdbId": "tt50819963",
           "runtimeMinutes": 99,
-          "director": "Maxi González"
+          "director": "Maxi González",
+          "trailerUrl": "https://www.youtube.com/watch?v=DETBsFN1iqg"
         },
         {
           "id": "m-1662183~ott",
@@ -14727,7 +14769,7 @@
             "US"
           ],
           "rating": 8.6,
-          "votes": 9127,
+          "votes": 9131,
           "heat": 70,
           "synopsis": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
@@ -14772,7 +14814,7 @@
           ],
           "heat": 66,
           "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/sLYCyO58UvBuBtbHTQjPCCgJ4dG.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
           "imdbId": "tt21357150",
           "runtimeMinutes": 152,
@@ -15831,7 +15873,7 @@
           "heat": 11,
           "synopsis": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/90DQ2n1DbTsJSYowJAVynB0Kmtd.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/4DqrbOv2NFHh0J5W4y4e2FYN2sr.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
           "imdbId": "tt38973703",
           "runtimeMinutes": 126,
           "cast": [
@@ -15949,41 +15991,6 @@
           ]
         },
         {
-          "id": "m-1752428",
-          "title": "Paathira Kurukkan",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "ml"
-          ],
-          "genres": [
-            "Comedy",
-            "Drama"
-          ],
-          "releaseDate": "2026-12-11",
-          "regions": [
-            "IN"
-          ],
-          "heat": 8,
-          "synopsis": "When a bizarre crisis traps two police officers, a Hindu monk, and a traditional Muslim man together, their unlikely alliance sparks a chain of humorous misadventures as they try to escape.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/tru2W9xDeHLejVNRCwoLv1Umw38.jpg",
-          "imdbId": "tt42010924",
-          "cast": [
-            "Mukesh",
-            "Jagadish",
-            "Ashokan",
-            "Siddique",
-            "Indrans"
-          ],
-          "director": "Jayesh Venugopal",
-          "theatrical": "wide",
-          "origin": [
-            "IN"
-          ]
-        },
-        {
           "id": "m-1815854",
           "title": "Mr & Mrs Grey",
           "kind": "film",
@@ -16015,6 +16022,41 @@
           ],
           "director": "Ankur Pajni",
           "trailerUrl": "https://www.youtube.com/watch?v=NyrDdC9stsQ",
+          "theatrical": "wide",
+          "origin": [
+            "IN"
+          ]
+        },
+        {
+          "id": "m-1752428",
+          "title": "Paathira Kurukkan",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "ml"
+          ],
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "releaseDate": "2026-12-11",
+          "regions": [
+            "IN"
+          ],
+          "heat": 8,
+          "synopsis": "When a bizarre crisis traps two police officers, a Hindu monk, and a traditional Muslim man together, their unlikely alliance sparks a chain of humorous misadventures as they try to escape.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/tru2W9xDeHLejVNRCwoLv1Umw38.jpg",
+          "imdbId": "tt42010924",
+          "cast": [
+            "Mukesh",
+            "Jagadish",
+            "Ashokan",
+            "Siddique",
+            "Indrans"
+          ],
+          "director": "Jayesh Venugopal",
           "theatrical": "wide",
           "origin": [
             "IN"
@@ -16127,6 +16169,40 @@
           ]
         },
         {
+          "id": "m-1849729",
+          "title": "Geng Gila Gila",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "ml"
+          ],
+          "genres": [
+            "Comedy",
+            "Thriller",
+            "Family"
+          ],
+          "releaseDate": "2026-12-11",
+          "regions": [
+            "IN"
+          ],
+          "heat": 7,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/v5Z2VjefATnB98zmM254C4TLwxx.jpg",
+          "cast": [
+            "Santhosh Keezhattoor",
+            "Pramod Veliyanad",
+            "Akshara Kishor",
+            "Manoj Guinness"
+          ],
+          "director": "Surendran tharoor",
+          "certification": "UA",
+          "theatrical": "wide",
+          "origin": [
+            "IN"
+          ]
+        },
+        {
           "id": "m-1619638",
           "title": "Idupu Kayitham",
           "kind": "film",
@@ -16156,40 +16232,6 @@
             "Mime Madhu"
           ],
           "director": "Vamsi Reddy",
-          "theatrical": "wide",
-          "origin": [
-            "IN"
-          ]
-        },
-        {
-          "id": "m-1849729",
-          "title": "Geng Gila Gila",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "ml"
-          ],
-          "genres": [
-            "Comedy",
-            "Thriller",
-            "Family"
-          ],
-          "releaseDate": "2026-12-11",
-          "regions": [
-            "IN"
-          ],
-          "heat": 7,
-          "posterUrl": "https://image.tmdb.org/t/p/w500/v5Z2VjefATnB98zmM254C4TLwxx.jpg",
-          "cast": [
-            "Santhosh Keezhattoor",
-            "Pramod Veliyanad",
-            "Akshara Kishor",
-            "Manoj Guinness"
-          ],
-          "director": "Surendran tharoor",
-          "certification": "UA",
           "theatrical": "wide",
           "origin": [
             "IN"
@@ -16374,36 +16416,6 @@
           ]
         },
         {
-          "id": "m-1822888~ott",
-          "title": "The Chosen: The Three Kings",
-          "kind": "film",
-          "platforms": [
-            "hulu"
-          ],
-          "namedBy": "note",
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Drama"
-          ],
-          "releaseDate": "2026-12-15",
-          "regions": [
-            "US"
-          ],
-          "heat": 6,
-          "synopsis": "An impossible bright light over the tiny town of Bethlehem astonishes even distant lands. But for three kings, it fulfills a prophecy signaling the birth of a new ruler. Terrified of regime change or even death, they set out on a high-stakes journey to pay tribute to the newborn king. But when they arrive, their shocking discovery changes their lives, and the entire world, forever.",
-          "cast": [
-            "Taye Diggs",
-            "Piter Marek",
-            "Rahul Rai"
-          ],
-          "trailerUrl": "https://www.youtube.com/watch?v=t5CHJRKBYIA",
-          "origin": [
-            "US"
-          ]
-        },
-        {
           "id": "m-1841136~ott",
           "title": "the eternal sunshine tour",
           "kind": "film",
@@ -16579,6 +16591,40 @@
           ]
         },
         {
+          "id": "m-1827344",
+          "title": "Pyaade",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "hi"
+          ],
+          "genres": [
+            "Thriller"
+          ],
+          "releaseDate": "2026-12-11",
+          "regions": [
+            "IN"
+          ],
+          "heat": 4,
+          "synopsis": "In a game where everyone believes they are in control, invisible forces are quietly moving the pieces. Every player pulling the strings is being pulled by someone else, and the true architect behind the entire system has always remained unknown.",
+          "imdbId": "tt51200460",
+          "cast": [
+            "Jimmy Shergill",
+            "Adhyayan Suman",
+            "Pranutan Bahl",
+            "Gyanendra Tripathi",
+            "Gulshan Pandey"
+          ],
+          "director": "Shekhar S. Jha",
+          "trailerUrl": "https://www.youtube.com/watch?v=5M9LkuZ7Uhk",
+          "theatrical": "wide",
+          "origin": [
+            "IN"
+          ]
+        },
+        {
           "id": "m-1648189",
           "title": "Arivu",
           "kind": "film",
@@ -16611,34 +16657,36 @@
           ]
         },
         {
-          "id": "m-1827344",
-          "title": "Pyaade",
+          "id": "m-1856544",
+          "title": "Vadamanjuviratu",
           "kind": "film",
           "platforms": [
             "theatres"
           ],
           "languages": [
-            "hi"
+            "ta"
           ],
           "genres": [
-            "Thriller"
+            "Action",
+            "Drama"
           ],
           "releaseDate": "2026-12-11",
           "regions": [
             "IN"
           ],
           "heat": 4,
-          "synopsis": "In a game where everyone believes they are in control, invisible forces are quietly moving the pieces. Every player pulling the strings is being pulled by someone else, and the true architect behind the entire system has always remained unknown.",
-          "imdbId": "tt51200460",
+          "synopsis": "When the killing of a temple cow sparks a bitter feud between Veerapatti and Valayapatti, Sangili and his friends organize a Vadamanju Virattu festival to restore peace. After rivals dismiss their initial win, Sangili is challenged to conquer the arena using a bull from Veerapatti.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/v3LpkyD1PDwMl7VXC4Xtnx2YgJd.jpg",
+          "imdbId": "tt43660863",
+          "runtimeMinutes": 120,
           "cast": [
-            "Jimmy Shergill",
-            "Adhyayan Suman",
-            "Pranutan Bahl",
-            "Gyanendra Tripathi",
-            "Gulshan Pandey"
+            "Ashok Kumar",
+            "Yazhini Murugan",
+            "Namo Narayana",
+            "Tamizh",
+            "Fine John"
           ],
-          "director": "Shekhar S. Jha",
-          "trailerUrl": "https://www.youtube.com/watch?v=5M9LkuZ7Uhk",
+          "director": "Sangili CPA",
           "theatrical": "wide",
           "origin": [
             "IN"
@@ -16674,72 +16722,37 @@
           ]
         },
         {
-          "id": "m-1847976",
-          "title": "Love Cocktail",
+          "id": "m-1821985",
+          "title": "Arikomban",
           "kind": "film",
           "platforms": [
             "theatres"
           ],
           "languages": [
-            "kn"
-          ],
-          "genres": [],
-          "releaseDate": "2026-12-11",
-          "regions": [
-            "IN"
-          ],
-          "heat": 3,
-          "posterUrl": "https://image.tmdb.org/t/p/w500/mALY9XgfWcqoAclEOIrIxv0ebER.jpg",
-          "cast": [
-            "Harish Raj",
-            "Prakruthi Prasad",
-            "Umashree",
-            "Tabla Nani",
-            "Chitkala Biradar"
-          ],
-          "director": "Harish Raj",
-          "certification": "A",
-          "theatrical": "wide",
-          "origin": [
-            "IN"
-          ]
-        },
-        {
-          "id": "m-1614114",
-          "title": "The Name of the Song",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "tr"
+            "ta"
           ],
           "genres": [
-            "Drama",
-            "Music",
-            "Comedy"
+            "Drama"
           ],
           "releaseDate": "2026-12-11",
           "regions": [
             "IN"
           ],
           "heat": 3,
-          "synopsis": "When her stubborn grandfather refuses medical treatment, Leyla travels to his rural Anatolian village to bring him back to the city. As his reluctance turns her quick visit into an extended stay, two different generations gradually adapt to each other's pace through shared routines and music.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/eYodluI7kCqnbISzldiuhUYjmdE.jpg",
-          "imdbId": "tt39332049",
-          "runtimeMinutes": 84,
+          "synopsis": "Deep in the wilderness, a tribal village faces an unexpected battle for survival when a mighty wild elephant enters their world.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/nFJGL9P1UZeYY3JPWqBrx8FvBUx.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/lR4B91hAdOAuTlYRVLCuFCgfUQf.jpg",
           "cast": [
-            "Nihat Mürşitpınar",
-            "Begüm Alınca",
-            "Alp Sunaoğlu",
-            "Enis Yıldız",
-            "Mahir Akgündoğdu"
+            "Mithun Maheshwaran",
+            "Devika Krishnan",
+            "Subramaniam Siva",
+            "Ajay",
+            "Appukutty"
           ],
-          "director": "Oğuz Anbarlı",
-          "trailerUrl": "https://www.youtube.com/watch?v=mSlojHtueE4",
+          "director": "Mithun Maheshwaran",
           "theatrical": "wide",
           "origin": [
-            "TR"
+            "IN"
           ]
         },
         {
@@ -16780,8 +16793,8 @@
           ]
         },
         {
-          "id": "m-1636866",
-          "title": "Take Care Bhalobasha",
+          "id": "m-988488",
+          "title": "Dear D",
           "kind": "film",
           "platforms": [
             "theatres"
@@ -16789,24 +16802,26 @@
           "languages": [
             "bn"
           ],
-          "genres": [
-            "Romance"
-          ],
+          "genres": [],
           "releaseDate": "2026-12-11",
           "regions": [
             "IN"
           ],
-          "heat": 2,
-          "synopsis": "Upcoming Bengali movie slated for 2026 release.",
+          "heat": 3,
+          "synopsis": "The film is shot in Windsor Castle.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/70xnapHbgEu50PE5qKaufDrA9xp.jpg",
+          "imdbId": "tt30490034",
           "cast": [
-            "Solanki Roy",
-            "Soumya Mukherjee",
-            "Shreema Bhattacherjee",
-            "Rahul Mazumdar",
-            "Pallavi Chatterjee"
+            "Srabanti Chatterjee",
+            "Ditipriya Roy",
+            "Krushal Ahuja",
+            "Priyanka Mondal"
           ],
-          "director": "Soumojeet Adak",
-          "theatrical": "wide"
+          "director": "Rabindra Nambiar",
+          "theatrical": "wide",
+          "origin": [
+            "IN"
+          ]
         }
       ]
     },
@@ -16873,7 +16888,7 @@
             "US"
           ],
           "rating": 7.2,
-          "votes": 68,
+          "votes": 69,
           "heat": 40,
           "synopsis": "Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
@@ -17277,6 +17292,8 @@
           "regions": [
             "US"
           ],
+          "rating": 4.5,
+          "votes": 6,
           "heat": 12,
           "synopsis": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, all attempt to eliminate him by any means necessary.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
@@ -18115,40 +18132,6 @@
           "theatrical": "wide",
           "origin": [
             "IN"
-          ]
-        },
-        {
-          "id": "m-1620334~ott",
-          "title": "Revenge",
-          "kind": "film",
-          "platforms": [
-            "netflix"
-          ],
-          "namedBy": "note",
-          "languages": [
-            "pl"
-          ],
-          "genres": [
-            "Comedy",
-            "Thriller"
-          ],
-          "releaseDate": "2026-12-23",
-          "regions": [
-            "US"
-          ],
-          "heat": 4,
-          "synopsis": "A detective agency run by women helps others accusing their partners of betrayal.",
-          "imdbId": "tt39384188",
-          "cast": [
-            "Vanessa Aleksander",
-            "Izabela Kuna",
-            "Michał Żebrowski",
-            "Dawid Ptak",
-            "Adam Szustak"
-          ],
-          "director": "Kalina Alabrudzińska",
-          "origin": [
-            "PL"
           ]
         },
         {
@@ -19353,6 +19336,35 @@
           ]
         },
         {
+          "id": "t-344155",
+          "title": "5 Points",
+          "kind": "reality",
+          "platforms": [
+            "prime"
+          ],
+          "namedBy": "network",
+          "languages": [
+            "de"
+          ],
+          "genres": [
+            "Action & Adventure",
+            "Reality"
+          ],
+          "releaseDate": "2026-12-28",
+          "regions": [
+            "IN"
+          ],
+          "heat": 4,
+          "posterUrl": "https://image.tmdb.org/t/p/w500/dJOpHxfczSH3uYK4wC9HsHyIBpN.jpg",
+          "cast": [
+            "TheLordJohny",
+            "David Martin",
+            "Kaan.Etm",
+            "Lézan Shrif",
+            "Willi Banner"
+          ]
+        },
+        {
           "id": "m-1635312",
           "title": "Red Flag Bhalobasha Beshi",
           "kind": "film",
@@ -19667,6 +19679,40 @@
           ]
         },
         {
+          "id": "t-249037",
+          "title": "The Twin",
+          "kind": "series",
+          "platforms": [
+            "netflix"
+          ],
+          "namedBy": "network",
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Crime"
+          ],
+          "releaseDate": "2027-01-01",
+          "regions": [
+            "IN",
+            "US"
+          ],
+          "heat": 17,
+          "synopsis": "Suffocating in a loveless marriage to Adam, Nicola’s life takes a dramatic turn when Adam’s long-estranged identical twin brother Lee comes crashing back into her life, and their tangled romantic past threatens to destroy the present. A split-second decision and a terrible accident drives Nicola to protect her children, and over the course of one week, Lee and Nicola are forced together, struggling to maintain a web of secrets and lies. Though they can’t ignore their feelings for each other, they both know they’re living on borrowed time.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/vX9C9AYOFcEsQ1GxkOPhdS0QLph.jpg",
+          "imdbId": "tt30495117",
+          "cast": [
+            "Jamie Dornan",
+            "Mackenzie Davis",
+            "Iain De Caestecker",
+            "Gary Lewis"
+          ],
+          "origin": [
+            "GB",
+            "US"
+          ]
+        },
+        {
           "id": "t-322079",
           "title": "The Rookie: North",
           "kind": "series",
@@ -19699,39 +19745,6 @@
             "Karen Fukuhara"
           ],
           "origin": [
-            "US"
-          ]
-        },
-        {
-          "id": "t-249037",
-          "title": "The Twin",
-          "kind": "series",
-          "platforms": [
-            "netflix"
-          ],
-          "namedBy": "network",
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Crime"
-          ],
-          "releaseDate": "2027-01-01",
-          "regions": [
-            "IN",
-            "US"
-          ],
-          "heat": 17,
-          "synopsis": "Suffocating in a loveless marriage to Adam, Nicola’s life takes a dramatic turn when Adam’s long-estranged identical twin brother Lee comes crashing back into her life, and their tangled romantic past threatens to destroy the present. A split-second decision and a terrible accident drives Nicola to protect her children, and over the course of one week, Lee and Nicola are forced together, struggling to maintain a web of secrets and lies. Though they can’t ignore their feelings for each other, they both know they’re living on borrowed time.",
-          "imdbId": "tt30495117",
-          "cast": [
-            "Jamie Dornan",
-            "Mackenzie Davis",
-            "Iain De Caestecker",
-            "Gary Lewis"
-          ],
-          "origin": [
-            "GB",
             "US"
           ]
         },
@@ -20354,6 +20367,33 @@
   ],
   "trending": [
     {
+      "id": "trend-t-84773",
+      "title": "The Lord of the Rings: The Rings of Power",
+      "kind": "series",
+      "platforms": [
+        "prime",
+        "mxplayer"
+      ],
+      "languages": [
+        "en"
+      ],
+      "genres": [
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "releaseDate": "2022-09-01",
+      "regions": [
+        "IN",
+        "US"
+      ],
+      "rating": 7.2,
+      "votes": 4189,
+      "heat": 98,
+      "synopsis": "Beginning in a time of relative peace, we follow an ensemble cast of characters as they confront the re-emergence of evil to Middle-earth. From the darkest depths of the Misty Mountains, to the majestic forests of Lindon, to the breathtaking island kingdom of Númenor, to the furthest reaches of the map, these kingdoms and characters will carve out legacies that live on long after they are gone.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/bMXWXKM9ydUmMTNvDnYo9QtCBRt.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/uVOcz7JBOuZxsx9IYpx6Ah174LX.jpg"
+    },
+    {
       "id": "trend-m-969681",
       "title": "Spider-Man: Brand New Day",
       "kind": "film",
@@ -20373,7 +20413,7 @@
         "IN"
       ],
       "rating": 8.4,
-      "votes": 7325,
+      "votes": 7328,
       "heat": 86,
       "synopsis": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
@@ -20401,7 +20441,7 @@
         "US"
       ],
       "rating": 6.2,
-      "votes": 94,
+      "votes": 100,
       "heat": 75,
       "synopsis": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
@@ -20428,7 +20468,7 @@
         "US"
       ],
       "rating": 6.2,
-      "votes": 137,
+      "votes": 138,
       "heat": 73,
       "synopsis": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
@@ -20456,36 +20496,42 @@
         "US"
       ],
       "rating": 8.5,
-      "votes": 798,
+      "votes": 799,
       "heat": 73,
       "synopsis": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w780/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg"
     },
     {
-      "id": "trend-m-1480665",
-      "title": "The Hunchback, Soul of Paris",
-      "kind": "film",
+      "id": "trend-t-103540",
+      "title": "Percy Jackson and the Olympians",
+      "kind": "series",
       "platforms": [
-        "netflix"
+        "jiohotstar",
+        "netflix",
+        "disney",
+        "hulu"
       ],
       "languages": [
-        "fr"
+        "en"
       ],
       "genres": [
-        "Drama"
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Family"
       ],
-      "releaseDate": "2026-11-27",
+      "releaseDate": "2023-12-19",
       "regions": [
         "IN",
         "US"
       ],
-      "rating": 6.6,
-      "votes": 119,
-      "heat": 68,
-      "synopsis": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/7bsFkCxWM2Dx3vv7ollsGDLdlWn.jpg"
+      "rating": 7.3,
+      "votes": 895,
+      "heat": 71,
+      "synopsis": "Percy Jackson is on a dangerous quest. Outrunning monsters and outwitting gods, he must journey across America to return Zeus's master bolt and stop an all-out war. With the help of his friends Annabeth and Grover, Percy's journey will lead him closer to the answers he seeks: how to fit into a world where he feels out of place, and who he's destined to be.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/zofPiEpwCRYaezOncTlQwXebHFU.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/dLIKNqBi9L1cVbwuniXkaNOsIXg.jpg"
     },
     {
       "id": "trend-t-294607",
@@ -20515,33 +20561,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/w780/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg"
     },
     {
-      "id": "trend-t-157061",
-      "title": "The Devil's Hour",
-      "kind": "series",
-      "platforms": [
-        "prime"
-      ],
-      "languages": [
-        "en"
-      ],
-      "genres": [
-        "Mystery",
-        "Crime",
-        "Drama"
-      ],
-      "releaseDate": "2022-10-28",
-      "regions": [
-        "IN",
-        "US"
-      ],
-      "rating": 7.2,
-      "votes": 350,
-      "heat": 51,
-      "synopsis": "Lucy wakes every night at exactly 3:33 am. Nothing in her life has made sense for a long time. But the answers are out there, somewhere, at the end of a trail of brutal murders.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg"
-    },
-    {
       "id": "trend-m-1588626",
       "title": "In a Holidaze",
       "kind": "film",
@@ -20561,8 +20580,8 @@
         "IN",
         "US"
       ],
-      "rating": 7.1,
-      "votes": 28,
+      "rating": 7.2,
+      "votes": 30,
       "heat": 48,
       "synopsis": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
@@ -20586,14 +20605,14 @@
       "regions": [
         "IN"
       ],
-      "rating": 6.2,
-      "votes": 5,
+      "rating": 6.5,
+      "votes": 9,
       "heat": 29,
       "synopsis": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w780/rUxGujreICpOSF00TxqVbTNoSEA.jpg"
     }
   ],
-  "enrichedAt": "2026-12-04T12:13:21.993Z",
-  "ratedAt": "2026-12-04T12:13:45.847Z"
+  "enrichedAt": "2026-12-04T17:13:14.308Z",
+  "ratedAt": "2026-12-04T17:13:50.309Z"
 }
