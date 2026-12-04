@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T05:26:49.252Z",
+  "generatedAt": "2026-12-04T12:12:48.992Z",
   "asOf": "2026-12-04",
   "source": "tmdb",
   "weeksBack": 3,
@@ -30,7 +30,7 @@
             "US"
           ],
           "rating": 7.5,
-          "votes": 581,
+          "votes": 588,
           "heat": 77,
           "synopsis": "Matt Hagen's meteoric rise from Gotham street kid to Hollywood leading man is tragically cut short when a local crime boss's actions leave him horribly disfigured. Abandoned by his team and with nothing left, Matt seeks out a cutting edge treatment that miraculously returns him to his former self… but also unexpectedly affects his grip on reality, spiraling him down a destructive path of all-consuming revenge.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/9l1NuFjel2j89hiuiJbsxfblqjy.jpg",
@@ -74,7 +74,7 @@
             "IN"
           ],
           "rating": 6.9,
-          "votes": 839,
+          "votes": 843,
           "heat": 68,
           "synopsis": "In the remote South Korean village of Hope Harbor, police chief Bum-seok and officer Sung-ae are called to investigate a mysterious creature wreaking havoc on the community. But all is not as it seems, and perceptions can be misleading. What begins as ignorance plants the seed of disaster, escalating through human conflict into a tragedy of cosmic proportions.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/6VY1ZKgpsc8CfGsQcCGiYEgHdH0.jpg",
@@ -158,7 +158,7 @@
             "US"
           ],
           "rating": 7.5,
-          "votes": 110,
+          "votes": 114,
           "heat": 65,
           "synopsis": "On the outskirts of a village by the sea, lives a Fisherwoman; smelly, single and perpetually ridiculed. One day, fed up with her stuffy, small-minded neighbours, she commissions herself a husband to be made from wicker. In an otherwise conservative town, this unconventional romance sparks outrage, jealousy and chaos.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/6FcBZOKvyrLCKGCyBG0ySCR4okt.jpg",
@@ -420,8 +420,8 @@
           "regions": [
             "US"
           ],
-          "rating": 7.2,
-          "votes": 90,
+          "rating": 7.1,
+          "votes": 91,
           "heat": 49,
           "synopsis": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/oNejN1l69nBF8LdQwy5FkAQZT44.jpg",
@@ -1375,7 +1375,7 @@
             "US"
           ],
           "rating": 7.5,
-          "votes": 168,
+          "votes": 170,
           "heat": 69,
           "synopsis": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
@@ -1501,7 +1501,7 @@
             "US"
           ],
           "rating": 7.8,
-          "votes": 288,
+          "votes": 289,
           "heat": 64,
           "synopsis": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
@@ -1543,7 +1543,7 @@
             "US"
           ],
           "rating": 6.6,
-          "votes": 292,
+          "votes": 294,
           "heat": 57,
           "synopsis": "A falsely accused war hero with nothing to lose leads police on an epic televised cross-country car chase, helped by members of his former Special Forces Army battalion and closely monitored by a fascinated public rooting for his safe getaway.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/eSS5mvSG84UUuvtbHel5Yu3Wik4.jpg",
@@ -1568,7 +1568,8 @@
           "title": "Scene",
           "kind": "film",
           "platforms": [
-            "theatres"
+            "theatres",
+            "netflix"
           ],
           "languages": [
             "ta"
@@ -1599,6 +1600,7 @@
             "Suresh Mathiyalagan"
           ],
           "director": "Jithu Madhavan",
+          "trailerUrl": "https://www.youtube.com/watch?v=tHnPb2CCKNg",
           "certification": "U/A 16+",
           "theatrical": "wide",
           "origin": [
@@ -2700,7 +2702,7 @@
             "US"
           ],
           "rating": 8.5,
-          "votes": 46,
+          "votes": 47,
           "heat": 72,
           "synopsis": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
@@ -2825,7 +2827,7 @@
             "US"
           ],
           "rating": 7.9,
-          "votes": 61,
+          "votes": 62,
           "heat": 55,
           "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
@@ -2868,7 +2870,7 @@
             "US"
           ],
           "rating": 7.8,
-          "votes": 307,
+          "votes": 308,
           "heat": 47,
           "synopsis": "June, 1940. France collapses and signs the armistice. In the midst of the chaos, one man refuses to give up. Alone against the odds, this unknown general flees to London to save what remains of freedom.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/ylXQDz9eAQuC785UQaz5wum2GSe.jpg",
@@ -3215,7 +3217,7 @@
             "David Hyde Pierce",
             "Tara Mallen"
           ],
-          "director": "Alex Thompson",
+          "director": "Kelly O'Sullivan",
           "trailerUrl": "https://www.youtube.com/watch?v=sfvh4VZsFuY",
           "origin": [
             "US"
@@ -3720,7 +3722,7 @@
             "US"
           ],
           "rating": 6.7,
-          "votes": 205,
+          "votes": 209,
           "heat": 64,
           "synopsis": "When a no-nonsense bodyguard is assigned to protect a charming action star over the holidays, sparks fly, secrets unravel, and Christmas gets a whole lot more complicated.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/5bsXFYXOlbzHBpl9mPaxmOPIQJ9.jpg",
@@ -3759,7 +3761,7 @@
             "US"
           ],
           "rating": 7.5,
-          "votes": 250,
+          "votes": 251,
           "heat": 64,
           "synopsis": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
@@ -3840,7 +3842,7 @@
             "US"
           ],
           "rating": 7,
-          "votes": 60,
+          "votes": 61,
           "heat": 51,
           "synopsis": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/p6oLmq5KmuWY6uRXBQBL2q30jia.jpg",
@@ -4008,7 +4010,7 @@
             "US"
           ],
           "rating": 6.1,
-          "votes": 172,
+          "votes": 173,
           "heat": 38,
           "synopsis": "During a long December holiday weekend, a woman, whose mother has recently died, throws herself into work as a form of escape. Her relentless pace is interrupted when a panic attack forces her to take a break.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/kiPGcHX0YT49nrab76G0bqw3gHW.jpg",
@@ -4633,7 +4635,7 @@
             "IN",
             "US"
           ],
-          "rating": 5.8,
+          "rating": 5.7,
           "votes": 20,
           "heat": 19,
           "synopsis": "When Penny Proud’s rant about Wizmas and the commercialization of Christmas causes Santa to quit on Christmas eve, Penny finds herself guilted into putting on the red suit and replacing him. And in the process of delivering Yuletide cheer with the help of Santa’s irreverent elves, she discovers that indeed the Christmas spirit is still alive.",
@@ -5143,7 +5145,7 @@
           "votes": 1,
           "heat": 13,
           "synopsis": "A police officer investigates a young boy's disappearance and uncovers a serial murder case involving 17 other missing children in a Tamil Nadu town.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/nt7ErINVZAJ3PIprfSYJJshaFJc.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/hitsDI6jkuuJRdbC8KZPHeGaqb9.jpg",
           "imdbId": "tt49855692",
           "runtimeMinutes": 149,
           "cast": [
@@ -5797,44 +5799,6 @@
           "imdbVotes": 40
         },
         {
-          "id": "m-1445172",
-          "title": "Dark Chocolate",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "te"
-          ],
-          "genres": [
-            "Comedy",
-            "Thriller"
-          ],
-          "releaseDate": "2026-11-13",
-          "regions": [
-            "IN"
-          ],
-          "heat": 6,
-          "synopsis": "After a string of failures, \"Fire Star\" Yagna faces downfall. Banned by the Film Industry for his attitude, can the \"one-hit wonder\" make a comeback?",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/gjBtTayPIEF52LFNODsGyEmkpOf.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/aIXcdgeixGboexeao03FWslhqUG.jpg",
-          "imdbId": "tt35279341",
-          "runtimeMinutes": 111,
-          "cast": [
-            "Vishwadev Rachakonda",
-            "Bindu Madhavi",
-            "Rakesh Rachakonda",
-            "Ramesh Konambhotla"
-          ],
-          "director": "Shashank Srivatsavaya",
-          "trailerUrl": "https://www.youtube.com/watch?v=8O18bL3N9eA",
-          "certification": "A",
-          "theatrical": "wide",
-          "origin": [
-            "IN"
-          ]
-        },
-        {
           "id": "m-1434462",
           "title": "Melcow Pondicherry",
           "kind": "film",
@@ -5871,6 +5835,44 @@
           ],
           "imdbRating": 8.4,
           "imdbVotes": 535
+        },
+        {
+          "id": "m-1445172",
+          "title": "Dark Chocolate",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "te"
+          ],
+          "genres": [
+            "Comedy",
+            "Thriller"
+          ],
+          "releaseDate": "2026-11-13",
+          "regions": [
+            "IN"
+          ],
+          "heat": 6,
+          "synopsis": "After a string of failures, \"Fire Star\" Yagna faces downfall. Banned by the Film Industry for his attitude, can the \"one-hit wonder\" make a comeback?",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/gjBtTayPIEF52LFNODsGyEmkpOf.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/aIXcdgeixGboexeao03FWslhqUG.jpg",
+          "imdbId": "tt35279341",
+          "runtimeMinutes": 111,
+          "cast": [
+            "Vishwadev Rachakonda",
+            "Bindu Madhavi",
+            "Rakesh Rachakonda",
+            "Ramesh Konambhotla"
+          ],
+          "director": "Shashank Srivatsavaya",
+          "trailerUrl": "https://www.youtube.com/watch?v=8O18bL3N9eA",
+          "certification": "A",
+          "theatrical": "wide",
+          "origin": [
+            "IN"
+          ]
         },
         {
           "id": "m-1826465",
@@ -6940,11 +6942,11 @@
             "US"
           ],
           "rating": 7.7,
-          "votes": 554,
+          "votes": 557,
           "heat": 85,
           "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
           "imdbId": "tt32558705",
           "runtimeMinutes": 159,
           "cast": [
@@ -6983,7 +6985,7 @@
             "IN"
           ],
           "rating": 8.4,
-          "votes": 367,
+          "votes": 372,
           "heat": 77,
           "synopsis": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/1CfIdJEAm3m1bgZ0jgjmZRxiCi5.jpg",
@@ -7064,7 +7066,7 @@
             "US"
           ],
           "rating": 8,
-          "votes": 136,
+          "votes": 137,
           "heat": 71,
           "synopsis": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
@@ -7108,7 +7110,7 @@
             "US"
           ],
           "rating": 7.2,
-          "votes": 173,
+          "votes": 175,
           "heat": 70,
           "synopsis": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
@@ -7150,7 +7152,7 @@
             "US"
           ],
           "rating": 6.5,
-          "votes": 85,
+          "votes": 86,
           "heat": 69,
           "synopsis": "An impulsive and unconventional teenage girl named Billie discovers secret magical abilities which, once unleashed, hurtle her into a spectacle-filled journey out of suburbia and into a vast witch realm called Hexe. Forced to team up with her cautious mother, Alice, they uncover family mysteries that could change the world of witches forever.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/yykeYKbDBM9eUMJUucaaDo2mi1p.jpg",
@@ -8142,42 +8144,6 @@
           ]
         },
         {
-          "id": "t-341164",
-          "title": "OOBAH: Scams for a Better Tomorrow",
-          "kind": "documentary",
-          "platforms": [
-            "jiohotstar",
-            "hbomax"
-          ],
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Comedy",
-            "Documentary"
-          ],
-          "releaseDate": "2026-11-22",
-          "regions": [
-            "IN",
-            "US"
-          ],
-          "votes": 3,
-          "heat": 18,
-          "synopsis": "Oobah Butler sets his sights on the world’s biggest industries and most powerful institutions. To infiltrate the worlds of wine, wellness, royalty, and more, Oobah hatches elaborate and increasingly audacious schemes by gaming online reviews, assuming made-up personas, and launching fake companies with entirely bogus backstories.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/nvGXjSSyrYEdJqIwt7Kn7bjKCUz.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/cS2L6mz6PcebS9deAJ1LrCMjZch.jpg",
-          "imdbId": "tt50688819",
-          "cast": [
-            "Oobah Butler"
-          ],
-          "trailerUrl": "https://www.youtube.com/watch?v=i3fXiJ40WOw",
-          "origin": [
-            "US"
-          ],
-          "imdbRating": 6.9,
-          "imdbVotes": 8
-        },
-        {
           "id": "t-314131",
           "title": "MELANIA the Series",
           "kind": "documentary",
@@ -8213,6 +8179,42 @@
           ],
           "imdbRating": 1.1,
           "imdbVotes": 605
+        },
+        {
+          "id": "t-341164",
+          "title": "OOBAH: Scams for a Better Tomorrow",
+          "kind": "documentary",
+          "platforms": [
+            "jiohotstar",
+            "hbomax"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Comedy",
+            "Documentary"
+          ],
+          "releaseDate": "2026-11-22",
+          "regions": [
+            "IN",
+            "US"
+          ],
+          "votes": 3,
+          "heat": 18,
+          "synopsis": "Oobah Butler sets his sights on the world’s biggest industries and most powerful institutions. To infiltrate the worlds of wine, wellness, royalty, and more, Oobah hatches elaborate and increasingly audacious schemes by gaming online reviews, assuming made-up personas, and launching fake companies with entirely bogus backstories.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/nvGXjSSyrYEdJqIwt7Kn7bjKCUz.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/cS2L6mz6PcebS9deAJ1LrCMjZch.jpg",
+          "imdbId": "tt50688819",
+          "cast": [
+            "Oobah Butler"
+          ],
+          "trailerUrl": "https://www.youtube.com/watch?v=i3fXiJ40WOw",
+          "origin": [
+            "US"
+          ],
+          "imdbRating": 6.9,
+          "imdbVotes": 8
         },
         {
           "id": "m-1786829",
@@ -9258,7 +9260,7 @@
           ],
           "heat": 6,
           "synopsis": "Shankarabharana is an upcoming Kannada action thriller story written by Shine Shetty and directed by Sumanth Bhat.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/xA2EqH4pwg7P11KNFo0eSBlPvCV.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/xhjCDnVeFpPYVwwKoygiOmyty8c.jpg",
           "imdbId": "tt40183137",
           "cast": [
             "Shine Shetty",
@@ -9596,8 +9598,8 @@
             "IN",
             "US"
           ],
-          "rating": 6,
-          "votes": 81,
+          "rating": 6.1,
+          "votes": 90,
           "heat": 75,
           "synopsis": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
@@ -9636,7 +9638,7 @@
             "US"
           ],
           "rating": 6.6,
-          "votes": 118,
+          "votes": 119,
           "heat": 68,
           "synopsis": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
@@ -9676,8 +9678,8 @@
             "IN",
             "US"
           ],
-          "rating": 5.7,
-          "votes": 36,
+          "rating": 5.9,
+          "votes": 37,
           "heat": 54,
           "synopsis": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
@@ -9716,8 +9718,8 @@
             "IN",
             "US"
           ],
-          "rating": 7,
-          "votes": 21,
+          "rating": 7.1,
+          "votes": 28,
           "heat": 48,
           "synopsis": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
@@ -9756,8 +9758,8 @@
             "IN",
             "US"
           ],
-          "rating": 6.1,
-          "votes": 7,
+          "rating": 5.3,
+          "votes": 10,
           "heat": 46,
           "synopsis": "When wealthy bachelors arrive in their neighborhood, the five Bennet sisters must navigate love, family, and society's expectations to secure their futures. Jane falls for the charming Mr. Bingley, while Elizabeth clashes with Bingley's proud friend Mr. Darcy. Unexpected encounters and family scandals force Elizabeth to reconsider her feelings and discover the true nature of love.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/aqJpnEB4Vo6ergqMD7Sc2G7T1pe.jpg",
@@ -9766,9 +9768,9 @@
           "cast": [
             "Emma Corrin",
             "Jack Lowden",
-            "Olivia Colman",
             "Rufus Sewell",
-            "Fiona Shaw"
+            "Olivia Colman",
+            "Freya Mavor"
           ],
           "trailerUrl": "https://www.youtube.com/watch?v=_A8hp6afV-0",
           "origin": [
@@ -9795,8 +9797,8 @@
           "regions": [
             "US"
           ],
-          "rating": 7.4,
-          "votes": 26,
+          "rating": 7.5,
+          "votes": 27,
           "heat": 37,
           "synopsis": "After a bad blind date, Lindsey and Philip both end up at Walt Disney World Resort, where a Christmas wish takes them from never ever to ever after.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/vqcyrYS72RVy4AVATbaiOvwR8G1.jpg",
@@ -9814,6 +9816,45 @@
           "trailerUrl": "https://www.youtube.com/watch?v=WZmH1-hTKM4",
           "origin": [
             "US"
+          ]
+        },
+        {
+          "id": "m-1616675",
+          "title": "Secrets",
+          "kind": "film",
+          "platforms": [
+            "netflix"
+          ],
+          "languages": [
+            "id"
+          ],
+          "genres": [
+            "Thriller",
+            "Drama"
+          ],
+          "releaseDate": "2026-11-29",
+          "regions": [
+            "IN",
+            "US"
+          ],
+          "votes": 3,
+          "heat": 35,
+          "synopsis": "A single mother’s carefully rebuilt life with her daughter is threatened when her dark, violent past resurfaces, forcing her to confront old wounds and hidden truths that could unravel everything she has fought for.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/pyfRUmKa0m74Te86Cem5tJk1GM6.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/kIRulLmC9Q4UlQXqs5om4LxS40Y.jpg",
+          "imdbId": "tt39370903",
+          "runtimeMinutes": 129,
+          "cast": [
+            "Sha Ine Febriyanti",
+            "Abimana Aryasatya",
+            "Shenina Cinnamon",
+            "Ruth Marini",
+            "Aufa Assagaf"
+          ],
+          "director": "Ravi Bharwani",
+          "trailerUrl": "https://www.youtube.com/watch?v=sp3iPAOs0UQ",
+          "origin": [
+            "ID"
           ]
         },
         {
@@ -10277,10 +10318,11 @@
           ],
           "votes": 1,
           "heat": 21,
-          "synopsis": "Covers the 1994 Zapatista Army of National Liberation (EZLN) uprising, the figure of Subcomandante Marcos, and ongoing resistance in Chiapas.",
+          "synopsis": "For centuries, Indigenous peoples were sidelined. When the Zapatistas rose up for justice and democracy, they stunned the world and changed Mexico.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/s0hU0nhbCKbTYZDDrhwzfbcrg1M.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/3uQMXjqWI9ErEC60PIITHBlcKXF.jpg",
           "imdbId": "tt50986427",
+          "runtimeMinutes": 131,
           "cast": [
             "Rafael Sebastián Guillén Vicente"
           ],
@@ -10291,7 +10333,7 @@
         },
         {
           "id": "t-344318",
-          "title": "Honey Trap",
+          "title": "HONEY TRAP",
           "kind": "reality",
           "platforms": [
             "netflix"
@@ -11009,6 +11051,44 @@
             "Alanis Morissette"
           ],
           "director": "Sam Wrench"
+        },
+        {
+          "id": "m-1771940",
+          "title": "Yes, Christmas",
+          "kind": "film",
+          "platforms": [
+            "prime",
+            "mxplayer"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Romance",
+            "Family",
+            "TV Movie"
+          ],
+          "releaseDate": "2026-12-02",
+          "regions": [
+            "US"
+          ],
+          "heat": 11,
+          "synopsis": "When a magical curse forces a stressed-out single mother to say yes to every Christmas request, she navigates the festive chaos with her charming neighbor and rediscovers the joy of the season.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/dkx6eYkKxkElG9lem9CWr0uogtQ.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/ayx2bMPhbsUs6dh4rzeSenOA6Pw.jpg",
+          "imdbId": "tt43586597",
+          "runtimeMinutes": 90,
+          "cast": [
+            "Camille Stopps",
+            "David Pinard",
+            "Isabella Astbury",
+            "Cash Bickell",
+            "Chance Jones"
+          ],
+          "director": "Liam McLoughlin",
+          "origin": [
+            "CA"
+          ]
         },
         {
           "id": "m-1479018",
@@ -11931,7 +12011,7 @@
             "US"
           ],
           "rating": 7.8,
-          "votes": 288,
+          "votes": 289,
           "heat": 63,
           "synopsis": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
@@ -12059,12 +12139,12 @@
             "Mila Kunis",
             "Mike Henry"
           ],
+          "director": "Greg Colton",
           "trailerUrl": "https://www.youtube.com/watch?v=9TAym-ORnZ8",
           "origin": [
             "US"
           ],
-          "namedBy": "note",
-          "director": "Greg Colton"
+          "namedBy": "note"
         },
         {
           "id": "m-1092936~ott",
@@ -12427,7 +12507,7 @@
             "US"
           ],
           "rating": 8.4,
-          "votes": 7319,
+          "votes": 7322,
           "heat": 86,
           "synopsis": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
@@ -12469,8 +12549,8 @@
           "regions": [
             "US"
           ],
-          "rating": 6.5,
-          "votes": 14,
+          "rating": 6.6,
+          "votes": 16,
           "heat": 45,
           "synopsis": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
@@ -12541,7 +12621,6 @@
           "platforms": [
             "netflix"
           ],
-          "namedBy": "note",
           "languages": [
             "ta"
           ],
@@ -12571,6 +12650,7 @@
             "Suresh Mathiyalagan"
           ],
           "director": "Jithu Madhavan",
+          "trailerUrl": "https://www.youtube.com/watch?v=tHnPb2CCKNg",
           "certification": "U/A 16+",
           "theatrical": "wide",
           "origin": [
@@ -12595,8 +12675,8 @@
           "regions": [
             "US"
           ],
-          "rating": 6.4,
-          "votes": 9,
+          "rating": 6.8,
+          "votes": 12,
           "heat": 35,
           "synopsis": "Gifted cellist Alex Serian returns home to Los Angeles after 20 years on the road. Music, which has been the constant, all-consuming river of his life, begins to carry Alex on an adventure that will change him forever.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/bcyGYWfcXr0GnXewaE5gkvYy1iQ.jpg",
@@ -12636,7 +12716,8 @@
           "regions": [
             "US"
           ],
-          "votes": 4,
+          "rating": 8.9,
+          "votes": 5,
           "heat": 32,
           "synopsis": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
@@ -12672,13 +12753,15 @@
           ],
           "releaseDate": "2026-12-04",
           "regions": [
+            "IN",
             "US"
           ],
-          "votes": 2,
+          "rating": 6.2,
+          "votes": 5,
           "heat": 29,
           "synopsis": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/u4CvavtqC4kDAcnyZ1TBJ6Ne2Cm.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/rUxGujreICpOSF00TxqVbTNoSEA.jpg",
           "imdbId": "tt34382912",
           "runtimeMinutes": 94,
           "cast": [
@@ -12717,8 +12800,8 @@
           ],
           "heat": 24,
           "synopsis": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/jhYhx8vR2tFf83D8yb9rwpRlpCb.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/7nT7epZZjHwfy863HhVJH2c0IoI.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
           "imdbId": "tt31614143",
           "cast": [
             "Melissa McCarthy",
@@ -12751,7 +12834,7 @@
           "regions": [
             "US"
           ],
-          "votes": 1,
+          "votes": 2,
           "heat": 22,
           "synopsis": "Three astronauts survive a violently destructive re-entry, only to discover their landing capsule is sinking into the uncharted depths of the ocean. Completely cut off from the world, they must battle both the sea and their isolation to survive.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/ytUoQYt0m7vbpnNqMrDJ7Prp0Aj.jpg",
@@ -12791,10 +12874,11 @@
             "IN",
             "US"
           ],
+          "votes": 1,
           "heat": 22,
           "synopsis": "Across three generations and three countries, six couples discover how love, and the wounds it leaves behind, pass from one generation to the next.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/yXkFw3wMBGV9rQeAVSJ2KMxOtQN.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/tuReoldLccPYNMtG2vI9v0JKmhl.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/UiEpEAZqJjDhMLiTmiTyL2bNzh.jpg",
           "imdbId": "tt28756872",
           "cast": [
             "Fawad Khan",
@@ -12859,9 +12943,9 @@
             "en"
           ],
           "genres": [
-            "Family",
             "Adventure",
             "Mystery",
+            "Family",
             "Comedy"
           ],
           "releaseDate": "2026-12-04",
@@ -12959,6 +13043,7 @@
           "posterUrl": "https://image.tmdb.org/t/p/w500/aHHIMSaXLnHZlWW15cZx9bBc0kq.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/11duoXZ23yJPBSUdfyhK7FtZKlD.jpg",
           "imdbId": "tt48503221",
+          "runtimeMinutes": 73,
           "cast": [
             "Jacob Isaac Peterson",
             "Chris Diamantopoulos",
@@ -13110,6 +13195,7 @@
             "IN",
             "US"
           ],
+          "votes": 1,
           "heat": 16,
           "synopsis": "A routine train journey takes a terrifying turn when unexpected events plunge passengers into a dangerous situation.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/kdR0jx7i8AmRn3UijWLb9j7osi2.jpg",
@@ -13281,42 +13367,6 @@
           ]
         },
         {
-          "id": "t-331480",
-          "title": "Who the Hell Is Hamish?",
-          "kind": "series",
-          "platforms": [
-            "paramount"
-          ],
-          "namedBy": "network",
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Drama",
-            "Crime"
-          ],
-          "releaseDate": "2026-12-10",
-          "regions": [
-            "IN",
-            "US"
-          ],
-          "heat": 15,
-          "synopsis": "Inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him, the charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/2ERMTUf6AUb8sQVSefcoyctyWb0.jpg",
-          "imdbId": "tt44082819",
-          "cast": [
-            "Dominic Cooper",
-            "Claire van der Boom",
-            "Simone Kessell"
-          ],
-          "trailerUrl": "https://www.youtube.com/watch?v=h-SvdK88-mQ",
-          "origin": [
-            "US",
-            "AU"
-          ]
-        },
-        {
           "id": "t-281722",
           "title": "O Saathi Re",
           "kind": "series",
@@ -13351,6 +13401,42 @@
           "certification": "U/A 16+",
           "origin": [
             "IN"
+          ]
+        },
+        {
+          "id": "t-331480",
+          "title": "Who the Hell Is Hamish?",
+          "kind": "series",
+          "platforms": [
+            "paramount"
+          ],
+          "namedBy": "network",
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Drama",
+            "Crime"
+          ],
+          "releaseDate": "2026-12-10",
+          "regions": [
+            "IN",
+            "US"
+          ],
+          "heat": 15,
+          "synopsis": "Inspired by an industrious fraudster, and the group of victims who eventually decided they had had enough of him, the charming and cultured Hamish sets his sights on Bec, a recently divorced single mother with three sons and access to a significant family trust. When Bec notices gaps in his story and some odd behaviour, what starts as private unease widens into something far larger: a pattern of deception spanning continents and suspected of leaving more than $70 million in its wake.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/eT2l6bIWCeovWd9DIOGr91m5hxN.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/2ERMTUf6AUb8sQVSefcoyctyWb0.jpg",
+          "imdbId": "tt44082819",
+          "cast": [
+            "Dominic Cooper",
+            "Claire van der Boom",
+            "Simone Kessell"
+          ],
+          "trailerUrl": "https://www.youtube.com/watch?v=h-SvdK88-mQ",
+          "origin": [
+            "US",
+            "AU"
           ]
         },
         {
@@ -13450,7 +13536,7 @@
             "IN"
           ],
           "heat": 14,
-          "synopsis": "Every clue uncovers a new question as a father races against time to find his missing child.",
+          "synopsis": "Dalimb is a psychological thriller that follows a desperate father's search for his missing child, drawing audiences into a mystery where memory, guilt, and perception collide.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/yp7wjG5fyACdPWJwrtBlH5urwCV.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/rjR6jMj9VsoKt1yw7XpbzIfazko.jpg",
           "imdbId": "tt40415766",
@@ -13734,6 +13820,43 @@
           ]
         },
         {
+          "id": "t-328925",
+          "title": "Chaalchitro: The Ekchala Murders",
+          "kind": "series",
+          "platforms": [
+            "hoichoi"
+          ],
+          "namedBy": "network",
+          "languages": [
+            "bn"
+          ],
+          "genres": [
+            "Crime"
+          ],
+          "releaseDate": "2026-12-04",
+          "regions": [
+            "IN"
+          ],
+          "heat": 12,
+          "synopsis": "Kolkata in 2011 witnesses a horrific murder mystery. The pattern of the murders is the same, and Devi's attire is involved in each incident. This time, the three detectives face a mysterious killer whose intelligence is not easy to match.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/8InzascY5JnUKayBUbi3lhaCFmh.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/mCNOnmUVzDqYwUFV7oZN3hktC5Q.jpg",
+          "imdbId": "tt51129935",
+          "cast": [
+            "Tota Roy Chowdhury",
+            "Chanchal Chowdhury",
+            "Anirban Chakrabarti",
+            "Shweta Mishra",
+            "Anjana Basu"
+          ],
+          "director": "Pratim D. Gupta",
+          "trailerUrl": "https://www.youtube.com/watch?v=CtFuMMzSgyg",
+          "certification": "U/A 16+",
+          "origin": [
+            "IN"
+          ]
+        },
+        {
           "id": "t-341792",
           "title": "The Elite: Army Rangers",
           "kind": "documentary",
@@ -13799,44 +13922,6 @@
           ]
         },
         {
-          "id": "m-1771940",
-          "title": "Yes, Christmas",
-          "kind": "film",
-          "platforms": [
-            "prime",
-            "mxplayer"
-          ],
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Romance",
-            "Family",
-            "TV Movie"
-          ],
-          "releaseDate": "2026-12-07",
-          "regions": [
-            "US"
-          ],
-          "heat": 11,
-          "synopsis": "When a magical curse forces a stressed-out single mother to say yes to every Christmas request, she navigates the festive chaos with her charming neighbor and rediscovers the joy of the season.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/dkx6eYkKxkElG9lem9CWr0uogtQ.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/ayx2bMPhbsUs6dh4rzeSenOA6Pw.jpg",
-          "imdbId": "tt43586597",
-          "runtimeMinutes": 90,
-          "cast": [
-            "Camille Stopps",
-            "David Pinard",
-            "Isabella Astbury",
-            "Cash Bickell",
-            "Chance Jones"
-          ],
-          "director": "Liam McLoughlin",
-          "origin": [
-            "CA"
-          ]
-        },
-        {
           "id": "m-1771556",
           "title": "Tandob",
           "kind": "film",
@@ -13856,7 +13941,7 @@
           ],
           "heat": 10,
           "synopsis": "A murder unfolds right before Joyee's eyes , making her the killer's next target. What follows is a terrifying game of cat and mouse , where survival means staying one step ahead. Who will win this deadly game ? Joyee or the killers.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/vNIZoxLetRgVd9QSW6ahzrMPaEO.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/ww5qVplfi42yc1YkkPny1Njhw1a.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/P6Ref7bjdHGaYLVn3Ufq1ho2N9.jpg",
           "imdbId": "tt52775110",
           "runtimeMinutes": 124,
@@ -13881,7 +13966,6 @@
           "platforms": [
             "appletv"
           ],
-          "namedBy": "note",
           "languages": [
             "en"
           ],
@@ -14170,7 +14254,7 @@
           ],
           "namedBy": "note",
           "languages": [
-            "en"
+            "es"
           ],
           "genres": [
             "Documentary",
@@ -14180,10 +14264,14 @@
           "regions": [
             "US"
           ],
+          "votes": 1,
           "heat": 7,
           "synopsis": "When a prominent banker dies, his wife inherits the powerful golden share, granting her control over key decisions within the family business empire. Five years later, the widow is found murdered, shot twice in the head, while collecting her Porsche from the dealership run by her son-in-law.  The crime exposes deep-rooted rivalries within the company’s leadership, a family divided into two opposing camps, and one unanswered question: Who killed the banker’s wife?",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/ft0UublDzKD0RWPgkStrcV05VWE.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/vD3ELF27hDSk7ttrj6j5mX0oeZW.jpg",
           "imdbId": "tt50819963",
-          "runtimeMinutes": 99
+          "runtimeMinutes": 99,
+          "director": "Maxi González"
         },
         {
           "id": "m-1662183~ott",
@@ -14639,7 +14727,7 @@
             "US"
           ],
           "rating": 8.6,
-          "votes": 9124,
+          "votes": 9127,
           "heat": 70,
           "synopsis": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/iOb2fjXLbpJgyQXe46n1WtGCnaa.jpg",
@@ -14801,8 +14889,8 @@
             "US"
           ],
           "rating": 7.5,
-          "votes": 191,
-          "heat": 34,
+          "votes": 192,
+          "heat": 33,
           "synopsis": "On a stormy night in Rome, Anna arrives at her daughter Alice’s apartment with a devastating confession: their entire family history is built on a lie. Twenty years earlier, after a horrific accident that nearly cost Alice her leg, Anna claims she made a pact with a mysterious Stranger to save her. But the miracle came at a price. What she believed was a single desperate bargain has in fact unleashed a spiraling chain reaction — a domino effect of increasingly dark events that have haunted their lives ever since. Now, the Stranger has come to collect. And Anna is convinced that only Alice can break the spiral and set things right. But at what cost?",
           "posterUrl": "https://image.tmdb.org/t/p/w500/hkpxitZPz3cKQMl2g0MxzKQdtpP.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/jsnatGViKLWlW3iqr2wrZNWSrRB.jpg",
@@ -14842,7 +14930,7 @@
             "US"
           ],
           "votes": 2,
-          "heat": 27,
+          "heat": 28,
           "synopsis": "A star rises over Bethlehem as Christ is born. But when Herod orders the slaughter of the innocents, Mary and Joseph must protect the child promised to save the world.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/dUeEofJFpp04OjRr2hatZGCFrlR.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/3dVJvgOkeyyNrqQBCZGIzSvLtTE.jpg",
@@ -14961,8 +15049,8 @@
           ],
           "heat": 22,
           "synopsis": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/196N6Cle1lJCM0JJa3FctcLugex.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/3PVZZh61kTw784zjmtneyk6MxNp.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/3gkEfye2E5dP7EOCMV3LmDaMOpQ.jpg",
           "imdbId": "tt36881756",
           "cast": [
             "Seth MacFarlane",
@@ -14994,7 +15082,7 @@
           "regions": [
             "US"
           ],
-          "heat": 19,
+          "heat": 20,
           "synopsis": "After buying a struggling British tabloid in 1969, mogul Rupert Murdoch and editor Larry Lamb band together a group of misfits and visionaries to reshape the image of the news industry as we know it.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/aZECpoGsveEXtxogaz0GMiyVB6n.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/sWtM1GfbjMkcvpj2riGW8QxlTr.jpg",
@@ -15053,45 +15141,6 @@
           "director": "Teruyuki Yoshida",
           "origin": [
             "JP"
-          ]
-        },
-        {
-          "id": "m-1370191",
-          "title": "Tender Loving Care",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Drama",
-            "Comedy"
-          ],
-          "releaseDate": "2026-12-11",
-          "regions": [
-            "US"
-          ],
-          "heat": 18,
-          "synopsis": "Amy, a government child protection worker, moves back with her upbeat best friend Rosie, a social services officer facing daily anger and resentment. Amy's aging parents worry about her happiness while dealing with their own crisis.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
-          "imdbId": "tt35638092",
-          "runtimeMinutes": 108,
-          "cast": [
-            "Marion Bailey",
-            "Paul Jesson",
-            "Kate O'Flynn",
-            "Alice Bailey Johnson",
-            "Tilly Vosburgh"
-          ],
-          "director": "Mike Leigh",
-          "trailerUrl": "https://www.youtube.com/watch?v=t-yPlxz2i3Y",
-          "origin": [
-            "GB",
-            "US",
-            "SG"
           ]
         },
         {
@@ -15170,8 +15219,8 @@
           ]
         },
         {
-          "id": "m-1473784",
-          "title": "Bunker",
+          "id": "m-1370191",
+          "title": "Tender Loving Care",
           "kind": "film",
           "platforms": [
             "theatres"
@@ -15181,31 +15230,31 @@
           ],
           "genres": [
             "Drama",
-            "Thriller"
+            "Comedy"
           ],
           "releaseDate": "2026-12-11",
           "regions": [
             "US"
           ],
           "heat": 17,
-          "synopsis": "When an architect accepts a morally ambiguous project — building a survivalist bunker for a tech billionaire — his wife of 17 years begins to question their relationship.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/fF2R0jc9h73cgd59KRWzWQnBN8J.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/6wGVsj5R33KSSCiZpQy6akylJ0y.jpg",
-          "imdbId": "tt36770512",
-          "runtimeMinutes": 118,
+          "synopsis": "Amy, a government child protection worker, moves back with her upbeat best friend Rosie, a social services officer facing daily anger and resentment. Amy's aging parents worry about her happiness while dealing with their own crisis.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/ritUkpIiQU1IofeQdG4RFMrSu9J.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/m04AhCtEgzRHH3lhzuBqsZHxBqk.jpg",
+          "imdbId": "tt35638092",
+          "runtimeMinutes": 108,
           "cast": [
-            "Javier Bardem",
-            "Penélope Cruz",
-            "Stephen Graham",
-            "Paul Dano",
-            "Patrick Schwarzenegger"
+            "Marion Bailey",
+            "Paul Jesson",
+            "Kate O'Flynn",
+            "Alice Bailey Johnson",
+            "Tilly Vosburgh"
           ],
-          "director": "Florian Zeller",
-          "trailerUrl": "https://www.youtube.com/watch?v=6Z-78xNh2KI",
+          "director": "Mike Leigh",
+          "trailerUrl": "https://www.youtube.com/watch?v=t-yPlxz2i3Y",
           "origin": [
-            "FR",
-            "ES",
-            "US"
+            "GB",
+            "US",
+            "SG"
           ]
         },
         {
@@ -15250,6 +15299,83 @@
           ],
           "imdbRating": 6,
           "imdbVotes": 24
+        },
+        {
+          "id": "m-1473784",
+          "title": "Bunker",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Drama",
+            "Thriller"
+          ],
+          "releaseDate": "2026-12-11",
+          "regions": [
+            "US"
+          ],
+          "heat": 16,
+          "synopsis": "When an architect accepts a morally ambiguous project — building a survivalist bunker for a tech billionaire — his wife of 17 years begins to question their relationship.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/fF2R0jc9h73cgd59KRWzWQnBN8J.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/6wGVsj5R33KSSCiZpQy6akylJ0y.jpg",
+          "imdbId": "tt36770512",
+          "runtimeMinutes": 118,
+          "cast": [
+            "Javier Bardem",
+            "Penélope Cruz",
+            "Stephen Graham",
+            "Paul Dano",
+            "Patrick Schwarzenegger"
+          ],
+          "director": "Florian Zeller",
+          "trailerUrl": "https://www.youtube.com/watch?v=6Z-78xNh2KI",
+          "origin": [
+            "FR",
+            "ES",
+            "US"
+          ]
+        },
+        {
+          "id": "m-1649403",
+          "title": "George Michael: The Faith Tour",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Music"
+          ],
+          "releaseDate": "2026-12-11",
+          "regions": [
+            "US"
+          ],
+          "rating": 8.5,
+          "votes": 6,
+          "heat": 16,
+          "synopsis": "A stunning delve into George Michael's 1988 Faith Tour, as shot live at the famous Palais Omnisports de Paris-Bercy. This exclusive footage, assembled from a 14-camera shoot captured on 35mm over two nights (30–31 May 1988), features the 24-year-old pop star at the height of his powers.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/7jPnBTbEB18yOoQcZm3ubPhn8Fd.jpg",
+          "imdbId": "tt40564737",
+          "runtimeMinutes": 113,
+          "cast": [
+            "George Michael",
+            "Deon Estus",
+            "Moyes Lucas",
+            "Carlos Rios",
+            "Tony Patler"
+          ],
+          "director": "David Austin",
+          "trailerUrl": "https://www.youtube.com/watch?v=H_NwyHRY9yk",
+          "origin": [
+            "GB"
+          ]
         },
         {
           "id": "t-331822",
@@ -15303,7 +15429,7 @@
           "regions": [
             "US"
           ],
-          "heat": 15,
+          "heat": 14,
           "synopsis": "Across a single day in Lagos, Clarissa prepares to host a high society party at her home, as her complicated past begins to consume her, in the form of now-distant friends and loves from her youth. Simultaneously, Septimus, a young soldier, is haunted by his own memories of the horrors he has witnessed and endured. As perspectives traverse past and present, across the bourgeois and those too easily forgotten by society, a delicate portrait of contemporary Nigeria emerges.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/9qS8heXhQdLoyGsqZHHb3HkrK62.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/3oJ8dw7suJJjLdUV9bG2eFMXKm5.jpg",
@@ -15324,44 +15450,6 @@
           ],
           "imdbRating": 6.2,
           "imdbVotes": 19
-        },
-        {
-          "id": "m-1649403",
-          "title": "George Michael: The Faith Tour",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Music"
-          ],
-          "releaseDate": "2026-12-11",
-          "regions": [
-            "US"
-          ],
-          "rating": 8.5,
-          "votes": 6,
-          "heat": 15,
-          "synopsis": "A stunning delve into George Michael's 1988 Faith Tour, as shot live at the famous Palais Omnisports de Paris-Bercy. This exclusive footage, assembled from a 14-camera shoot captured on 35mm over two nights (30–31 May 1988), features the 24-year-old pop star at the height of his powers.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/LXqHnaJ4ffkcx5YCuJN1noxkhr.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/7jPnBTbEB18yOoQcZm3ubPhn8Fd.jpg",
-          "imdbId": "tt40564737",
-          "runtimeMinutes": 113,
-          "cast": [
-            "George Michael",
-            "Deon Estus",
-            "Moyes Lucas",
-            "Carlos Rios",
-            "Tony Patler"
-          ],
-          "director": "David Austin",
-          "trailerUrl": "https://www.youtube.com/watch?v=H_NwyHRY9yk",
-          "origin": [
-            "GB"
-          ]
         },
         {
           "id": "m-1528721",
@@ -15520,6 +15608,8 @@
           "regions": [
             "US"
           ],
+          "rating": 4.5,
+          "votes": 6,
           "heat": 12,
           "synopsis": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, all attempt to eliminate him by any means necessary.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/pxiUYMlevGn56mnfPqfADdvo9ab.jpg",
@@ -15540,75 +15630,41 @@
           ]
         },
         {
-          "id": "m-1358274",
-          "title": "Starlight",
+          "id": "m-1498915",
+          "title": "The Day She Returns",
           "kind": "film",
           "platforms": [
             "theatres"
           ],
           "languages": [
-            "en"
+            "ko"
           ],
           "genres": [
-            "Drama",
-            "Romance"
+            "Drama"
           ],
-          "releaseDate": "2026-12-12",
+          "releaseDate": "2026-12-15",
           "regions": [
             "US"
           ],
+          "rating": 5.9,
+          "votes": 8,
           "heat": 12,
-          "synopsis": "Spanning multiple generations and continents, Starlight follows the poignant journeys of four main characters as they traverse the bittersweet chapters of their lives, culminating in their ultimate struggles to overcome overwhelming obstacles relating to cancer. Yet, the heart of the film lies beyond the disease itself; it is a narrative of hope celebrating the power and perseverance of the human spirit, embodied and personified by these characters and their ability to triumph spectacularly against all odds.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/9f7zQjgjSeBuqHpNiwJClCPD9aZ.jpg",
-          "imdbId": "tt33400053",
-          "runtimeMinutes": 180,
+          "synopsis": "​Having stepped back from acting after marriage and a subsequent divorce, actress Bae Jeongsu returns to the profession with a role in an independent film. As the film’s release approaches, she takes part in a series of press interviews, only to discover later, when asked to revisit those moments in her acting class, that she cannot clearly recall what was said.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/jd0yZjGapIykrzkXVUkB3kAMYvI.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/rxqC1iE9Io09mlU0NIWJiLRaoRd.jpg",
+          "imdbId": "tt39368030",
+          "runtimeMinutes": 85,
           "cast": [
-            "Michael Brando",
-            "Irmena Chichikova",
-            "Cassie Clare",
-            "Ruby Kammer",
-            "Brice Bexter"
+            "Song Seon-mi",
+            "Cho Yun-hee",
+            "Park Mi-so",
+            "Kim Sun-jin",
+            "O Yoon-soo"
           ],
-          "director": "Michael Brando",
+          "director": "Hong Sang-soo",
+          "trailerUrl": "https://www.youtube.com/watch?v=WiMrnzGfDPY",
           "origin": [
-            "US"
-          ]
-        },
-        {
-          "id": "m-1504630",
-          "title": "Mysaa",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "te"
-          ],
-          "genres": [
-            "Action",
-            "Drama",
-            "Thriller"
-          ],
-          "releaseDate": "2026-12-11",
-          "regions": [
-            "US"
-          ],
-          "heat": 12,
-          "synopsis": "Unafraid of war and unwilling to stop until she finds that one answer. She carries no doubts. Only the ache of an answer she's searched her whole life.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/rJa7VbffwJcGatv7bFISTlma5FQ.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/eomkOPUAGgNoTXhgvcgkrBtTBGF.jpg",
-          "imdbId": "tt37454145",
-          "runtimeMinutes": 157,
-          "cast": [
-            "Rashmika Mandanna",
-            "Easwari Rao",
-            "Rahul Ravindran",
-            "Samuthirakani",
-            "Rao Ramesh"
-          ],
-          "director": "Rawindra Pulle",
-          "origin": [
-            "IN"
+            "KR"
           ]
         },
         {
@@ -15644,6 +15700,78 @@
           ],
           "origin": [
             "TR"
+          ]
+        },
+        {
+          "id": "m-1358274",
+          "title": "Starlight",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Drama",
+            "Romance"
+          ],
+          "releaseDate": "2026-12-12",
+          "regions": [
+            "US"
+          ],
+          "heat": 11,
+          "synopsis": "Spanning multiple generations and continents, Starlight follows the poignant journeys of four main characters as they traverse the bittersweet chapters of their lives, culminating in their ultimate struggles to overcome overwhelming obstacles relating to cancer. Yet, the heart of the film lies beyond the disease itself; it is a narrative of hope celebrating the power and perseverance of the human spirit, embodied and personified by these characters and their ability to triumph spectacularly against all odds.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/9f7zQjgjSeBuqHpNiwJClCPD9aZ.jpg",
+          "imdbId": "tt33400053",
+          "runtimeMinutes": 180,
+          "cast": [
+            "Michael Brando",
+            "Irmena Chichikova",
+            "Cassie Clare",
+            "Ruby Kammer",
+            "Brice Bexter"
+          ],
+          "director": "Michael Brando",
+          "origin": [
+            "US"
+          ]
+        },
+        {
+          "id": "m-1504630",
+          "title": "Mysaa",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "te"
+          ],
+          "genres": [
+            "Action",
+            "Drama",
+            "Thriller"
+          ],
+          "releaseDate": "2026-12-11",
+          "regions": [
+            "US"
+          ],
+          "heat": 11,
+          "synopsis": "Unafraid of war and unwilling to stop until she finds that one answer. She carries no doubts. Only the ache of an answer she's searched her whole life.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/rJa7VbffwJcGatv7bFISTlma5FQ.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/eomkOPUAGgNoTXhgvcgkrBtTBGF.jpg",
+          "imdbId": "tt37454145",
+          "runtimeMinutes": 157,
+          "cast": [
+            "Rashmika Mandanna",
+            "Easwari Rao",
+            "Rahul Ravindran",
+            "Samuthirakani",
+            "Rao Ramesh"
+          ],
+          "director": "Rawindra Pulle",
+          "origin": [
+            "IN"
           ]
         },
         {
@@ -15720,44 +15848,6 @@
           ]
         },
         {
-          "id": "m-1498915",
-          "title": "The Day She Returns",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "ko"
-          ],
-          "genres": [
-            "Drama"
-          ],
-          "releaseDate": "2026-12-15",
-          "regions": [
-            "US"
-          ],
-          "rating": 5.9,
-          "votes": 8,
-          "heat": 10,
-          "synopsis": "​Having stepped back from acting after marriage and a subsequent divorce, actress Bae Jeongsu returns to the profession with a role in an independent film. As the film’s release approaches, she takes part in a series of press interviews, only to discover later, when asked to revisit those moments in her acting class, that she cannot clearly recall what was said.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/jd0yZjGapIykrzkXVUkB3kAMYvI.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/rxqC1iE9Io09mlU0NIWJiLRaoRd.jpg",
-          "imdbId": "tt39368030",
-          "runtimeMinutes": 85,
-          "cast": [
-            "Song Seon-mi",
-            "Cho Yun-hee",
-            "Park Mi-so",
-            "Kim Sun-jin",
-            "O Yoon-soo"
-          ],
-          "director": "Hong Sang-soo",
-          "trailerUrl": "https://www.youtube.com/watch?v=WiMrnzGfDPY",
-          "origin": [
-            "KR"
-          ]
-        },
-        {
           "id": "m-1250854",
           "title": "Duped (The Jezbel Experience)",
           "kind": "film",
@@ -15776,7 +15866,7 @@
           "regions": [
             "US"
           ],
-          "heat": 10,
+          "heat": 9,
           "synopsis": "Alexandria Wright meets Elijah Martinez and the demonic journey begins. Elijah Martinez finds himself ensnared in a romantic involvement with Alexandria Wright, an unfaithful Covert Narcissist. She convinces him they are soulmates and they take a vow before God for His blessing with the penalty of betrayal being death. After years pass, Alexandria forgets the vows and begins cheating behind Elijah's back. Just a week before Christmas, she abruptly betrays him. To his astonishment, she swiftly transitions to a new relationship, bringing with her the unsettling secret of transmitting an incurable sexually transmitted disease to her new partner. Then came Karma. Her victims arrive to spit on her dirty grave as her demise finally arrives.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/baGjpoypvlXFp0oh2PTC3R9ZjlQ.jpg",
           "runtimeMinutes": 160,
@@ -17019,44 +17109,6 @@
           "trailerUrl": "https://www.youtube.com/watch?v=oAmCTknTA6I",
           "origin": [
             "US"
-          ]
-        },
-        {
-          "id": "m-1145110",
-          "title": "King",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "hi"
-          ],
-          "genres": [
-            "Action",
-            "Thriller"
-          ],
-          "releaseDate": "2026-12-24",
-          "regions": [
-            "IN",
-            "US"
-          ],
-          "heat": 26,
-          "synopsis": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/Aq5J3pzesN7WJLIzEkWD2b4FqV9.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/mjiDUz5idO9LrJC40JphKmSqjfF.jpg",
-          "imdbId": "tt28228084",
-          "cast": [
-            "Shah Rukh Khan",
-            "Suhana Khan",
-            "Deepika Padukone",
-            "Abhishek Bachchan",
-            "Jackie Shroff"
-          ],
-          "director": "Siddharth Anand",
-          "trailerUrl": "https://www.youtube.com/watch?v=Uu2QK9Z9X5E",
-          "theatrical": "wide",
-          "origin": [
-            "IN"
           ]
         },
         {
@@ -18374,6 +18426,35 @@
             "Dylan Shwarting"
           ],
           "director": "Leone Bartolani"
+        },
+        {
+          "id": "m-1859842~ott",
+          "title": "Gary Gulman: Grandiloquent",
+          "kind": "film",
+          "platforms": [
+            "hbomax"
+          ],
+          "namedBy": "note",
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Comedy"
+          ],
+          "releaseDate": "2026-12-18",
+          "regions": [
+            "US"
+          ],
+          "heat": 0,
+          "synopsis": "Filmed at the Tribeca Performing Arts Center in New York City, 'Grandiloquent' traces how a precocious boy learned to use humor to navigate the world and why a seemingly confident middle-aged man still feels most comfortable in a large room where a thousand strangers are laughing at him.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/8B4S0ybZxsmuGyO3KsX0timFUZp.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/g9bH29xNWaizNUiOe60JvLLWjw7.jpg",
+          "imdbId": "tt51325377",
+          "cast": [
+            "Gary Gulman"
+          ],
+          "director": "Michael Bonfiglio",
+          "trailerUrl": "https://www.youtube.com/watch?v=5ylCn3z4Gy4"
         }
       ]
     },
@@ -20292,7 +20373,7 @@
         "IN"
       ],
       "rating": 8.4,
-      "votes": 7320,
+      "votes": 7325,
       "heat": 86,
       "synopsis": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
@@ -20319,8 +20400,8 @@
         "IN",
         "US"
       ],
-      "rating": 6.1,
-      "votes": 86,
+      "rating": 6.2,
+      "votes": 94,
       "heat": 75,
       "synopsis": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
@@ -20347,37 +20428,39 @@
         "US"
       ],
       "rating": 6.2,
-      "votes": 136,
+      "votes": 137,
       "heat": 73,
       "synopsis": "Fifty years after the events of Blade Runner 2049, Los Angeles has been reborn, just not by humanity. Cora, a fugitive in a final bid to stop running, takes on one last identity: a Blade Runner. Forced to partner with Olwen, a Replicant days from dying, she hunts down a runaway hiding a truth that could collapse their fragile city.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/d8IKBDXQvj3d6clsjqydT4xcw14.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w780/rACaCUxa8WAxkqdpZl0vGqBmIJg.jpg"
     },
     {
-      "id": "trend-m-1458300",
-      "title": "The Mosquito Bowl",
-      "kind": "film",
+      "id": "trend-t-259909",
+      "title": "Dexter: Resurrection",
+      "kind": "series",
       "platforms": [
-        "netflix"
+        "prime",
+        "paramount"
       ],
       "languages": [
         "en"
       ],
       "genres": [
-        "War",
-        "Drama"
+        "Crime",
+        "Drama",
+        "Mystery"
       ],
-      "releaseDate": "2026-10-29",
+      "releaseDate": "2025-07-13",
       "regions": [
         "IN",
         "US"
       ],
-      "rating": 7.5,
-      "votes": 170,
-      "heat": 69,
-      "synopsis": "In the aftermath of Pearl Harbor, four college football stars enlist in the US Marines, discovering the strength of brotherhood and the cost of war.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/wf5oOf7Em9bBoXniXiXvnGtZ6qs.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg"
+      "rating": 8.5,
+      "votes": 798,
+      "heat": 73,
+      "synopsis": "Set 10 weeks after Dexter: New Blood, Dexter Morgan chases a missing Harrison to New York City, where Captain Angel Batista is hot on their trail from way down in Miami.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/o2Oyi3boT100bY5kCP4MBiTeetO.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/vcpj6rRDS93ImHCLPY8bwBuFGjR.jpg"
     },
     {
       "id": "trend-m-1480665",
@@ -20424,12 +20507,39 @@
         "IN",
         "US"
       ],
-      "rating": 5.7,
-      "votes": 36,
+      "rating": 5.9,
+      "votes": 37,
       "heat": 54,
       "synopsis": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w780/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg"
+    },
+    {
+      "id": "trend-t-157061",
+      "title": "The Devil's Hour",
+      "kind": "series",
+      "platforms": [
+        "prime"
+      ],
+      "languages": [
+        "en"
+      ],
+      "genres": [
+        "Mystery",
+        "Crime",
+        "Drama"
+      ],
+      "releaseDate": "2022-10-28",
+      "regions": [
+        "IN",
+        "US"
+      ],
+      "rating": 7.2,
+      "votes": 350,
+      "heat": 51,
+      "synopsis": "Lucy wakes every night at exactly 3:33 am. Nothing in her life has made sense for a long time. But the answers are out there, somewhere, at the end of a trail of brutal murders.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/na9wvf1AM1RUI6UuMYb6QmhKeg2.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg"
     },
     {
       "id": "trend-m-1588626",
@@ -20451,14 +20561,39 @@
         "IN",
         "US"
       ],
-      "rating": 7,
-      "votes": 25,
+      "rating": 7.1,
+      "votes": 28,
       "heat": 48,
       "synopsis": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w780/bhypmjA9rx1diuvMPDpeISpYOZJ.jpg"
+    },
+    {
+      "id": "trend-m-1379537",
+      "title": "The Gallerist",
+      "kind": "film",
+      "platforms": [
+        "netflix"
+      ],
+      "languages": [
+        "en"
+      ],
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "releaseDate": "2026-12-04",
+      "regions": [
+        "IN"
+      ],
+      "rating": 6.2,
+      "votes": 5,
+      "heat": 29,
+      "synopsis": "Desperate to save her career, an opportunistic gallerist passes off a corpse as art at Art Basel Miami, drawing the attention of influencers and police.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/i6UlG5u8BTsbsSnjFvcoqy68gDH.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/rUxGujreICpOSF00TxqVbTNoSEA.jpg"
     }
   ],
-  "enrichedAt": "2026-12-04T05:27:50.181Z",
-  "ratedAt": "2026-12-04T05:28:17.307Z"
+  "enrichedAt": "2026-12-04T12:13:21.993Z",
+  "ratedAt": "2026-12-04T12:13:45.847Z"
 }
