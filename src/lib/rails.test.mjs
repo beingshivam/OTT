@@ -855,6 +855,43 @@ test("today's allowance spreads across languages", () => {
   );
 });
 
+test('a big opening is not pushed off by one-per-language turns', () => {
+  /*
+   * Reported 5 December: "Why is eetha not in trending in cinema rail?"
+   * The week opened films in seven languages. A strict interleave gave one
+   * place to each, so a Kannada opening at heat 7 and a Malayalam one at 12
+   * held places while Eetha, the second Hindi film at heat 24, went behind
+   * the whole ranking. An English import took a place too.
+   */
+  const old = Array.from({ length: 14 }, (_, i) =>
+    row({ releaseDate: iso(20), platforms: ['theatres'], languages: ['en'], origin: ['US'], heat: 90 - i, title: `Import ${i}` }),
+  );
+  const wk = (title, lang, heat, origin = ['IN']) =>
+    row({ releaseDate: iso(1), platforms: ['theatres'], languages: [lang], origin, heat, title });
+  const week = [
+    wk('Gallerist', 'en', 51, ['US']),
+    wk('Maatrubhumi', 'hi', 29),
+    wk('Train', 'ta', 24),
+    wk('Eetha', 'hi', 24),
+    wk('Vrushakarma', 'te', 23),
+    wk('Makkal', 'ta', 17),
+    wk('Rukmini', 'te', 17),
+    wk('Hello', 'ta', 15),
+    wk('Bokshi', 'hi', 14),
+    wk('Returns', 'ml', 12),
+    wk('Marriage Party', 'kn', 7),
+    wk('Mr Jack', 'kn', 7),
+  ];
+  const out = inCinemas([...old, ...week], 'IN', TODAY).releases.map((r) => r.title);
+  const at = out.indexOf('Eetha');
+  assert.ok(at >= 0 && at <= NEW_IN_CINEMAS, `Eetha sat at card ${at + 1}: ${out.join(', ')}`);
+  assert.ok(out.indexOf('Marriage Party') === -1 || out.indexOf('Marriage Party') > at, 'a heat-7 opening came first');
+  const head = out.slice(TRENDING_IN_CINEMAS, TRENDING_IN_CINEMAS + NEW_IN_CINEMAS);
+  assert.ok(!head.includes('Gallerist'), 'an import took one of the week\'s places');
+  const hindi = head.filter((t) => ['Maatrubhumi', 'Eetha', 'Bokshi'].includes(t));
+  assert.ok(hindi.length <= 2, 'one language took more than two places');
+});
+
 test('the badge still counts only the films it was made about', () => {
   // The allowance sits behind the badged cards and must never be mistaken for
   // them: a film with no attention yet is not "trending".
