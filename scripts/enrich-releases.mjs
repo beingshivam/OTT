@@ -86,7 +86,7 @@ function tmdbRef(release) {
   // than its cinema listing — a separate calendar entry with a separate id, and
   // the same TMDB title underneath. Parsed past, so those rows are enriched
   // like any other instead of silently shipping without a poster or a cast.
-  const m = /^([mt])-(\d+)(?:~[a-z]+)?$/.exec(release.id ?? '');
+  const m = /^([mt])-(\d+)(?:~[a-z0-9]+)?$/.exec(release.id ?? '');
   return m ? { isMovie: m[1] === 'm', id: Number(m[2]) } : null;
 }
 
