@@ -113,7 +113,7 @@ console.log(
 );
 
 const ref = (r) => {
-  const m = /^([mt])-(\d+)(?:~[a-z]+)?$/.exec(r.id ?? '');
+  const m = /^([mt])-(\d+)(?:~[a-z0-9]+)?$/.exec(r.id ?? '');
   return m ? { isMovie: m[1] === 'm', id: Number(m[2]) } : null;
 };
 
