@@ -3,6 +3,7 @@ import { toISODate, weekIdFor } from './week';
 import { INDIAN_LANGUAGES, platformsFor, rowRank } from '../data/platforms';
 import { stated } from './platform-claim.mjs';
 import type { Release } from '../types';
+import SPOTLIGHT from '../data/spotlight.json';
 
 /**
  * What arrived recently and can be watched now.
@@ -313,6 +314,39 @@ export const NEW_IN_CINEMAS = 6;
 export const OPENINGS_PER_LANGUAGE = 2;
 
 /**
+ * The attention a film opening this week needs to lead the cinema row.
+ *
+ * Reported 5 December: "yesterday released this much buzzed movie you are
+ * placing on 16th?" Eetha opened on the Friday and the row still led with
+ * Ramayana, four weeks into its run, because TMDB attention is earned after a
+ * film opens and an opening day cannot outscore a month of it. So in its own
+ * release week, the week's biggest Indian opening leads instead, as long as it
+ * has more than a trickle of attention. Below this a quiet opening does not
+ * push a big film off the head of the row; that failure was reported too.
+ */
+export const OPENING_LEAD_MIN_HEAT = 15;
+
+/** A film picked by hand to lead the cinema row for a set of days. */
+export interface Pin {
+  id: string;
+  from: string;
+  to: string;
+  title?: string;
+  why?: string;
+}
+
+/**
+ * The films picked by hand, per region (src/data/spotlight.json).
+ *
+ * TMDB attention lags for a fresh Indian release: on 5 December it put
+ * Maatrubhumi (29) above Eetha (24) the day after both opened, and nothing
+ * else the feed carries can tell the two apart. Someone who knows the week can.
+ * A pin only counts while its dates cover today and the film is still on the
+ * row, so a stale pin goes quiet rather than leading with something gone.
+ */
+const PINS = SPOTLIGHT as Record<string, Pin[]>;
+
+/**
  * What is playing now — the segment that had nowhere to live before, and the
  * only question on this site no streaming-only competitor can answer.
  *
@@ -343,7 +377,12 @@ export const OPENINGS_PER_LANGUAGE = 2;
  * the best-rated lists — where the job is to spread a field rather than to say
  * which film is the big one.
  */
-export function inCinemas(all: Release[], region: string, today: Date = new Date()): JustLanded {
+export function inCinemas(
+  all: Release[],
+  region: string,
+  today: Date = new Date(),
+  pins: Record<string, Pin[]> = PINS,
+): JustLanded {
   const from = toISODate(new Date(today.getTime() - (CINEMA_DAYS - 1) * 86_400_000));
   const to = toISODate(today);
 
@@ -384,7 +423,22 @@ export function inCinemas(all: Release[], region: string, today: Date = new Date
    * Promoted to the front rather than badged where it sits: a badge landing on
    * card four reads as a bug, and the first card is the one everybody sees.
    */
-  const lead = ranked.filter((r) => local(r)).slice(0, TRENDING_IN_CINEMAS);
+  /*
+   * Who leads: a film picked for this week, else this week's biggest Indian
+   * opening if it has real attention, else the biggest Indian film playing.
+   * See OPENING_LEAD_MIN_HEAT and PINS for why the first two come first.
+   */
+  const opened = weekIdFor(today);
+  const pinned = (pins[region] ?? [])
+    .filter((p) => p.from <= to && to <= p.to)
+    .map((p) => ranked.find((r) => r.id === p.id))
+    .find(Boolean);
+  const weekLead = ranked.find(
+    (r) => r.releaseDate >= opened && local(r) && (r.heat ?? 0) >= OPENING_LEAD_MIN_HEAT,
+  );
+  const holdover = ranked.find((r) => local(r));
+  const head = pinned ?? weekLead ?? holdover;
+  const lead = head ? [head].slice(0, TRENDING_IN_CINEMAS) : [];
   const crowned = new Set(lead.map((r) => r.id));
 
   /*
@@ -427,7 +481,6 @@ export function inCinemas(all: Release[], region: string, today: Date = new Date
    * No badge. The cards carry their own "Today" or "2 days ago", which is the
    * reason they are there and reads as news rather than a ranking nobody made.
    */
-  const opened = weekIdFor(today);
   const byDay = new Map<string, Release[]>();
   for (const r of ranked) {
     if (r.releaseDate < opened || crowned.has(r.id)) continue;
@@ -475,8 +528,12 @@ export function inCinemas(all: Release[], region: string, today: Date = new Date
   }
   const fresh = [...within, ...over].slice(0, NEW_IN_CINEMAS);
 
-  const placed = new Set([...crowned, ...fresh.map((r) => r.id)]);
-  const releases = [...lead, ...fresh, ...ranked.filter((r) => !placed.has(r.id))].slice(
+  /* When an opening took the lead, the biggest film still playing from earlier
+     weeks comes straight after this week's openings rather than behind every
+     import with a bigger worldwide number. */
+  const runner = holdover && !crowned.has(holdover.id) && !fresh.includes(holdover) ? [holdover] : [];
+  const placed = new Set([...crowned, ...fresh.map((r) => r.id), ...runner.map((r) => r.id)]);
+  const releases = [...lead, ...fresh, ...runner, ...ranked.filter((r) => !placed.has(r.id))].slice(
     0,
     MAX_ITEMS,
   );
