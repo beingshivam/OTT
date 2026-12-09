@@ -3,6 +3,7 @@ import { toISODate, weekIdFor } from './week';
 import { INDIAN_LANGUAGES, platformsFor, rowRank } from '../data/platforms';
 import { stated } from './platform-claim.mjs';
 import type { Release } from '../types';
+import SPOTLIGHT from '../data/spotlight.json';
 
 /**
  * What arrived recently and can be watched now.
@@ -305,6 +306,47 @@ export const TRENDING_IN_CINEMAS = 1;
 export const NEW_IN_CINEMAS = 6;
 
 /**
+ * How many of those places one language may hold.
+ *
+ * Two: enough that a big week for one industry shows two of its films, few
+ * enough that a Friday across several languages still looks like one.
+ */
+export const OPENINGS_PER_LANGUAGE = 2;
+
+/**
+ * The attention a film opening this week needs to lead the cinema row.
+ *
+ * Reported 5 December: "yesterday released this much buzzed movie you are
+ * placing on 16th?" Eetha opened on the Friday and the row still led with
+ * Ramayana, four weeks into its run, because TMDB attention is earned after a
+ * film opens and an opening day cannot outscore a month of it. So in its own
+ * release week, the week's biggest Indian opening leads instead, as long as it
+ * has more than a trickle of attention. Below this a quiet opening does not
+ * push a big film off the head of the row; that failure was reported too.
+ */
+export const OPENING_LEAD_MIN_HEAT = 15;
+
+/** A film picked by hand to lead the cinema row for a set of days. */
+export interface Pin {
+  id: string;
+  from: string;
+  to: string;
+  title?: string;
+  why?: string;
+}
+
+/**
+ * The films picked by hand, per region (src/data/spotlight.json).
+ *
+ * TMDB attention lags for a fresh Indian release: on 5 December it put
+ * Maatrubhumi (29) above Eetha (24) the day after both opened, and nothing
+ * else the feed carries can tell the two apart. Someone who knows the week can.
+ * A pin only counts while its dates cover today and the film is still on the
+ * row, so a stale pin goes quiet rather than leading with something gone.
+ */
+const PINS = SPOTLIGHT as Record<string, Pin[]>;
+
+/**
  * What is playing now — the segment that had nowhere to live before, and the
  * only question on this site no streaming-only competitor can answer.
  *
@@ -335,7 +377,12 @@ export const NEW_IN_CINEMAS = 6;
  * the best-rated lists — where the job is to spread a field rather than to say
  * which film is the big one.
  */
-export function inCinemas(all: Release[], region: string, today: Date = new Date()): JustLanded {
+export function inCinemas(
+  all: Release[],
+  region: string,
+  today: Date = new Date(),
+  pins: Record<string, Pin[]> = PINS,
+): JustLanded {
   const from = toISODate(new Date(today.getTime() - (CINEMA_DAYS - 1) * 86_400_000));
   const to = toISODate(today);
 
@@ -376,7 +423,22 @@ export function inCinemas(all: Release[], region: string, today: Date = new Date
    * Promoted to the front rather than badged where it sits: a badge landing on
    * card four reads as a bug, and the first card is the one everybody sees.
    */
-  const lead = ranked.filter((r) => local(r)).slice(0, TRENDING_IN_CINEMAS);
+  /*
+   * Who leads: a film picked for this week, else this week's biggest Indian
+   * opening if it has real attention, else the biggest Indian film playing.
+   * See OPENING_LEAD_MIN_HEAT and PINS for why the first two come first.
+   */
+  const opened = weekIdFor(today);
+  const pinned = (pins[region] ?? [])
+    .filter((p) => p.from <= to && to <= p.to)
+    .map((p) => ranked.find((r) => r.id === p.id))
+    .find(Boolean);
+  const weekLead = ranked.find(
+    (r) => r.releaseDate >= opened && local(r) && (r.heat ?? 0) >= OPENING_LEAD_MIN_HEAT,
+  );
+  const holdover = ranked.find((r) => local(r));
+  const head = pinned ?? weekLead ?? holdover;
+  const lead = head ? [head].slice(0, TRENDING_IN_CINEMAS) : [];
   const crowned = new Set(lead.map((r) => r.id));
 
   /*
@@ -408,36 +470,70 @@ export function inCinemas(all: Release[], region: string, today: Date = new Date
    * the morning's openings, by Thursday it is the week's, and a film ages out
    * when the next week's crop arrives rather than overnight.
    *
-   * Newest day first, languages interleaved within a day — the same ordering
-   * every calendar row on this site uses, for the same reason.
+   * Newest day first, then Indian films by attention with a cap per language
+   * (see below for why that replaced a strict interleave).
    *
    * Six, because that is what fits before a reader starts swiping on a phone
    * and it leaves half the row to the ranking that earns the heading. Spread
-   * across languages rather than ranked flat — the flat exception below belongs
-   * to the row as a whole, where the job is naming the one big film; a Friday
-   * that opens sixteen films across seven languages is exactly the field the
-   * interleave was built to spread, and heat cannot order it because none of
-   * these titles has any yet.
+   * across languages rather than ranked flat: a Friday that opens sixteen
+   * films across seven languages should still look like one.
    *
    * No badge. The cards carry their own "Today" or "2 days ago", which is the
    * reason they are there and reads as news rather than a ranking nobody made.
    */
-  const opened = weekIdFor(today);
   const byDay = new Map<string, Release[]>();
   for (const r of ranked) {
     if (r.releaseDate < opened || crowned.has(r.id)) continue;
     if (!byDay.has(r.releaseDate)) byDay.set(r.releaseDate, []);
     byDay.get(r.releaseDate)!.push(r);
   }
-  const fresh = [...byDay.keys()]
+  /*
+   * Which of the week's openings get the places: the biggest, with a cap per
+   * language so one language still cannot take them all.
+   *
+   * This was a strict one-per-language interleave, and on 5 December it kept
+   * Eetha off every card a phone shows. The week opened eighteen films in
+   * seven languages; the interleave took one of each, so Kannada's Marriage
+   * Party (heat 7) and Malayalam's Many Many Happy Returns (heat 12) held
+   * places while Eetha (heat 24, the week's second Hindi film and the one
+   * readers were asking about) fell behind every import in the ranking, to
+   * card sixteen. A British-American comedy took one of the six as well.
+   *
+   * The interleave was right on Friday morning, when nothing had attention
+   * yet and ranking these titles against each other was ranking noise. A day
+   * later it is not noise, and the films people are going to see are the ones
+   * that got it. So: newest day first as before, Indian films before imports,
+   * then by attention, and no language more than two of the places. Any place
+   * the cap leaves empty goes to the next opening in the same order.
+   */
+  const ordered = [...byDay.keys()]
     .sort((a, b) => b.localeCompare(a))
     .flatMap((day) =>
-      interleaveByLanguage(byDay.get(day)!, (a, b) => (b.heat ?? 0) - (a.heat ?? 0)),
-    )
-    .slice(0, NEW_IN_CINEMAS);
+      [...byDay.get(day)!].sort(
+        (a, b) => Number(local(b)) - Number(local(a)) || (b.heat ?? 0) - (a.heat ?? 0),
+      ),
+    );
+  const perLanguage = new Map<string, number>();
+  const within: Release[] = [];
+  const over: Release[] = [];
+  for (const r of ordered) {
+    const code = r.languages?.[0] ?? '';
+    const seen = perLanguage.get(code) ?? 0;
+    if (seen < OPENINGS_PER_LANGUAGE) {
+      perLanguage.set(code, seen + 1);
+      within.push(r);
+    } else {
+      over.push(r);
+    }
+  }
+  const fresh = [...within, ...over].slice(0, NEW_IN_CINEMAS);
 
-  const placed = new Set([...crowned, ...fresh.map((r) => r.id)]);
-  const releases = [...lead, ...fresh, ...ranked.filter((r) => !placed.has(r.id))].slice(
+  /* When an opening took the lead, the biggest film still playing from earlier
+     weeks comes straight after this week's openings rather than behind every
+     import with a bigger worldwide number. */
+  const runner = holdover && !crowned.has(holdover.id) && !fresh.includes(holdover) ? [holdover] : [];
+  const placed = new Set([...crowned, ...fresh.map((r) => r.id), ...runner.map((r) => r.id)]);
+  const releases = [...lead, ...fresh, ...runner, ...ranked.filter((r) => !placed.has(r.id))].slice(
     0,
     MAX_ITEMS,
   );

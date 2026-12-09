@@ -41,6 +41,7 @@ const {
   MAX_ITEMS,
   TRENDING_IN_CINEMAS,
   NEW_IN_CINEMAS,
+  OPENING_LEAD_MIN_HEAT,
   NARROWED_DAYS,
   yourApps,
 } = await import(join(dir, 'rails.mjs'));
@@ -855,6 +856,80 @@ test("today's allowance spreads across languages", () => {
   );
 });
 
+test('a big opening is not pushed off by one-per-language turns', () => {
+  /*
+   * Reported 5 December: "Why is eetha not in trending in cinema rail?"
+   * The week opened films in seven languages. A strict interleave gave one
+   * place to each, so a Kannada opening at heat 7 and a Malayalam one at 12
+   * held places while Eetha, the second Hindi film at heat 24, went behind
+   * the whole ranking. An English import took a place too.
+   */
+  const old = Array.from({ length: 14 }, (_, i) =>
+    row({ releaseDate: iso(20), platforms: ['theatres'], languages: ['en'], origin: ['US'], heat: 90 - i, title: `Import ${i}` }),
+  );
+  const wk = (title, lang, heat, origin = ['IN']) =>
+    row({ releaseDate: iso(1), platforms: ['theatres'], languages: [lang], origin, heat, title });
+  const week = [
+    wk('Gallerist', 'en', 51, ['US']),
+    wk('Maatrubhumi', 'hi', 29),
+    wk('Train', 'ta', 24),
+    wk('Eetha', 'hi', 24),
+    wk('Vrushakarma', 'te', 23),
+    wk('Makkal', 'ta', 17),
+    wk('Rukmini', 'te', 17),
+    wk('Hello', 'ta', 15),
+    wk('Bokshi', 'hi', 14),
+    wk('Returns', 'ml', 12),
+    wk('Marriage Party', 'kn', 7),
+    wk('Mr Jack', 'kn', 7),
+  ];
+  const out = inCinemas([...old, ...week], 'IN', TODAY).releases.map((r) => r.title);
+  const at = out.indexOf('Eetha');
+  assert.ok(at >= 0 && at <= NEW_IN_CINEMAS, `Eetha sat at card ${at + 1}: ${out.join(', ')}`);
+  assert.ok(out.indexOf('Marriage Party') === -1 || out.indexOf('Marriage Party') > at, 'a heat-7 opening came first');
+  const head = out.slice(TRENDING_IN_CINEMAS, TRENDING_IN_CINEMAS + NEW_IN_CINEMAS);
+  assert.ok(!head.includes('Gallerist'), 'an import took one of the week\'s places');
+  const hindi = head.filter((t) => ['Maatrubhumi', 'Eetha', 'Bokshi'].includes(t));
+  assert.ok(hindi.length <= 2, 'one language took more than two places');
+});
+
+test("this week's big opening leads, and last month's biggest film follows the openings", () => {
+  /*
+   * Reported 5 December: "yesterday released this much buzzed movie you are
+   * placing on 16th?" Ramayana, four weeks in, led on attention it had had a
+   * month to earn. An opening with real attention now leads in its own week.
+   */
+  const holdover = row({ releaseDate: iso(30), platforms: ['theatres'], heat: 66, origin: ['IN'], title: 'Holdover' });
+  const imports = Array.from({ length: 4 }, (_, i) =>
+    row({ releaseDate: iso(15), platforms: ['theatres'], heat: 84 - i, origin: ['US'], languages: ['en'], title: `Import ${i}` }),
+  );
+  const big = row({ releaseDate: iso(3), platforms: ['theatres'], heat: OPENING_LEAD_MIN_HEAT + 9, origin: ['IN'], title: 'Big opening' });
+  const small = row({ releaseDate: iso(3), platforms: ['theatres'], heat: 5, origin: ['IN'], languages: ['ta'], title: 'Small opening' });
+  const out = inCinemas([holdover, ...imports, big, small], 'IN', TODAY, {});
+  const titles = out.releases.map((r) => r.title);
+  assert.equal(titles[0], 'Big opening', `the row opened on ${titles[0]}`);
+  assert.equal(out.trending, TRENDING_IN_CINEMAS, 'and it wears the badge');
+  assert.ok(titles.indexOf('Holdover') < titles.indexOf('Import 0'), `the holdover sat behind the imports: ${titles.join(', ')}`);
+});
+
+test('a pinned film leads the row while its dates cover today', () => {
+  // TMDB put Maatrubhumi (29) above Eetha (24) the day after both opened, and
+  // nothing in the feed tells them apart. A pin does, for the days it names.
+  const louder = row({ releaseDate: iso(3), platforms: ['theatres'], heat: 29, origin: ['IN'], title: 'Louder' });
+  const picked = row({ releaseDate: iso(3), platforms: ['theatres'], heat: 24, origin: ['IN'], title: 'Picked' });
+  const rest = Array.from({ length: 4 }, (_, i) =>
+    row({ releaseDate: iso(20), platforms: ['theatres'], heat: 60 - i, origin: ['IN'] }),
+  );
+  const pin = (from, to) => ({ IN: [{ id: picked.id, from, to }] });
+  const on = inCinemas([louder, picked, ...rest], 'IN', TODAY, pin(iso(3), iso(-3)));
+  assert.equal(on.releases[0].title, 'Picked');
+  assert.equal(on.trending, TRENDING_IN_CINEMAS);
+  const stale = inCinemas([louder, picked, ...rest], 'IN', TODAY, pin(iso(10), iso(4)));
+  assert.equal(stale.releases[0].title, 'Louder', 'an expired pin still led the row');
+  const gone = inCinemas([louder, ...rest], 'IN', TODAY, pin(iso(3), iso(-3)));
+  assert.equal(gone.releases[0].title, 'Louder', 'a pin for a film not on the row broke it');
+});
+
 test('the badge still counts only the films it was made about', () => {
   // The allowance sits behind the badged cards and must never be mistaken for
   // them: a film with no attention yet is not "trending".
@@ -940,7 +1015,9 @@ test('the newest day leads the allowance', () => {
   const old = Array.from({ length: 20 }, (_, i) =>
     row({ releaseDate: iso(20), platforms: ['theatres'], heat: 100 - i, title: `Old ${i}` }),
   );
-  const friday = row({ releaseDate: iso(3), platforms: ['theatres'], heat: 50, title: 'Friday' });
+  // Heat stays under OPENING_LEAD_MIN_HEAT: above it, Friday would take the
+  // lead outright, which is the next test's case, not this one's.
+  const friday = row({ releaseDate: iso(3), platforms: ['theatres'], heat: 10, title: 'Friday' });
   const sunday = row({ releaseDate: iso(1), platforms: ['theatres'], heat: 0, title: 'Sunday' });
   const out = inCinemas([...old, friday, sunday], 'IN', TODAY).releases;
   assert.ok(
