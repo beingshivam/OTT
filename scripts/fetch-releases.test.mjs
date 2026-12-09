@@ -77,6 +77,7 @@ globalThis.fetch = async (url) => {
     if (id === '9') return json({ results: { IN: { flatrate: [{ provider_id: 8 }] } } });
     // Crunchyroll (283) answered before Netflix (8), deliberately.
     if (id === '10') return json({ results: { IN: { flatrate: [{ provider_id: 283 }, { provider_id: 8 }] } } });
+    if (id === '200' || id === '201') return json({ results: { IN: { flatrate: [{ provider_id: 9 }] } } });
     return json({ results: {} });
   }
 
@@ -98,10 +99,23 @@ globalThis.fetch = async (url) => {
   // not carry. Both are announced; only one can be named.
   if (/^\\/3\\/tv\\/\\d+$/.test(p)) {
     const id = p.split('/')[3];
+    // 200 started years ago and its fifth season lands today, the Panchayat
+    // case; 201 is mid-season, its third season having premiered long ago.
+    const seasons =
+      id === '200'
+        ? [
+            { season_number: 0, air_date: TODAY },
+            { season_number: 4, air_date: LONG_AGO },
+            { season_number: 5, air_date: TODAY, poster_path: '/s5.jpg', overview: 'Season five.' },
+          ]
+        : id === '201'
+          ? [{ season_number: 3, air_date: LONG_AGO }]
+          : [];
     return json({
       id: Number(id),
       networks: id === '100' ? [{ name: 'Apple TV+' }] : [{ name: 'Doordarshan Regional' }],
       production_companies: [],
+      seasons,
     });
   }
 
@@ -152,6 +166,13 @@ globalThis.fetch = async (url) => {
   // provider pass asks with one. Only the former returns the new shows, which
   // is the whole point — a series with no provider yet is invisible to the other.
   if (p.endsWith('/discover/tv')) {
+    // The airing pass: any show with an episode in the week, old or new.
+    if (q['air_date.gte']) {
+      const show = (id) => ({ id, name: 'Show ' + id, original_language: 'hi', first_air_date: LONG_AGO,
+        genre_ids: [], popularity: 10, vote_average: 8, vote_count: 100,
+        overview: 'x', poster_path: '/p.jpg' });
+      return json({ results: [show(200), show(201)], total_pages: 1 });
+    }
     if (q['first_air_date.gte'] && !q.with_watch_monetization_types) {
       return json({
         results: [
@@ -625,4 +646,21 @@ test('a finished week keeps the streaming arrivals it had', () => {
   for (const k of ['weekId', 'firstSeen', 'lastSeen', 'popRank']) {
     assert.ok(!(k in back), `archive bookkeeping "${k}" leaked into the feed`);
   }
+});
+
+test('a new season of an old show gets a row of its own, dated the day it lands', () => {
+  /*
+   * Panchayat Season 5 reached Prime on 3 December 2026 and the site never
+   * listed it: every TV query asked by first_air_date, which for Panchayat is
+   * 2020. Show 200 is that case. Show 201 is mid-season, premiered long ago,
+   * and is not news this week.
+   */
+  const s5 = rows.find((r) => r.id === 't-200~s5');
+  assert.ok(s5, 'the returning season is not in the feed');
+  assert.equal(s5.title, 'Show 200 Season 5');
+  assert.deepEqual(s5.platforms, ['prime']);
+  assert.equal(s5.drop?.season, 5);
+  assert.ok(s5.posterUrl?.endsWith('/s5.jpg'), 'the season poster, not the show poster');
+  assert.ok(!rows.some((r) => r.id === 't-201~s3'), 'a season that premiered weeks ago was listed as new');
+  assert.ok(!rows.some((r) => r.id === 't-200~s0'), 'specials are not a season');
 });

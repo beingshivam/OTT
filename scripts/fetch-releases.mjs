@@ -306,6 +306,52 @@ async function discoverSeries({ region, from, to, page }) {
 const SERIES_PAGES = 1;
 
 /**
+ * Shows with an episode airing that week, whatever year they started.
+ *
+ * The two TV queries above both ask by `first_air_date`, which is the date a
+ * series first aired, so a returning season is invisible to both: Panchayat
+ * Season 5 landed on Prime on 3 December and the site never listed it, because
+ * Panchayat first aired in 2020. The comment on discoverSeries promised "the
+ * provider pass picks them up once they land"; nothing did.
+ *
+ * `air_date` matches any episode in the window, which also returns every show
+ * mid-season. The pass below keeps only the shows whose *season* premieres
+ * that week. One query is popularity-wide and one is limited to Indian
+ * languages, because a Hindi comedy like Panchayat does not reach the first
+ * page of a worldwide popularity sort.
+ */
+async function discoverAiring({ region, from, to, page, languages }) {
+  return tmdb('/discover/tv', {
+    'air_date.gte': from,
+    'air_date.lte': to,
+    watch_region: region,
+    with_watch_monetization_types: 'flatrate|free|ads',
+    ...(languages ? { with_original_language: languages } : {}),
+    sort_by: 'popularity.desc',
+    include_adult: false,
+    page,
+  });
+}
+
+/** Original languages the second airing query asks for, as TMDB's OR list. */
+const INDIAN_LANGUAGE_QUERY = 'hi|ta|te|ml|kn|bn|mr|pa|gu|or';
+
+/** Pages per airing query: mid-season shows take most of each page. */
+const AIRING_PAGES = 2;
+
+/**
+ * The season of a show that premieres inside the week, if one does.
+ *
+ * Season 0 is TMDB's "Specials" bucket and season 1 is the show itself, which
+ * the series pass already owns, so only 2 and up count as a return.
+ */
+function returningSeason(detail, from, to) {
+  return (detail?.seasons ?? []).find(
+    (s) => s.season_number >= 2 && withinWeek(s.air_date, from, to),
+  );
+}
+
+/**
  * What marks a streaming row's id apart from the cinema row of the same film.
  *
  * A title that opens in cinemas and later streams is two rows in two different
@@ -1015,6 +1061,75 @@ async function buildWeek(weekId, platforms, index, cinemaOnly = false) {
         });
       }
       if (page >= (data.total_pages ?? 1)) break;
+    }
+  }
+
+  /*
+   * New seasons of shows that started in an earlier year.
+   *
+   * See discoverAiring. A row per returning season, on an id of its own
+   * (`t-<id>~s<n>`), so Season 5 is a calendar entry dated the day it lands
+   * and never overwrites the show's own row in the archive.
+   */
+  for (const region of cinemaOnly ? [] : REGIONS) {
+    const queries = [undefined, region === 'IN' ? INDIAN_LANGUAGE_QUERY : null].filter(
+      (q) => q !== null,
+    );
+    for (const languages of queries) {
+      for (let page = 1; page <= AIRING_PAGES; page++) {
+        const data = await discoverAiring({ region, from, to, page, languages });
+        if (!data.results?.length) break;
+
+        for (const item of data.results) {
+          // A show that started this week is the series pass's, not a return.
+          if (withinWeek(item.first_air_date, from, to)) continue;
+          const detail = await detailFor('tv', item.id);
+          const season = returningSeason(detail, from, to);
+          if (!season) continue;
+
+          const key = `t-${item.id}~s${season.season_number}`;
+          const existing = byId.get(key);
+          if (existing) {
+            existing.regions = [...new Set([...existing.regions, region])];
+            continue;
+          }
+
+          let mapped = [
+            ...new Set(
+              (await providersFor(false, item.id, region)).map((p) => index.get(p)).filter(Boolean),
+            ),
+          ];
+          let namedBy;
+          if (!mapped.length) {
+            mapped = await networksFor(item.id, registered);
+            namedBy = 'network';
+          }
+          if (!mapped.length) continue;
+
+          const genres = await genreNames('tv', item.genre_ids);
+          byId.set(key, {
+            id: key,
+            title: `${item.name} Season ${season.season_number}`,
+            kind: classify(false, genres),
+            platforms: mapped,
+            ...(namedBy ? { namedBy } : {}),
+            languages: [item.original_language].filter(Boolean),
+            genres,
+            releaseDate: season.air_date,
+            regions: [region],
+            drop: { season: season.season_number },
+            rating: item.vote_count >= MIN_VOTES ? Number(item.vote_average?.toFixed(1)) : undefined,
+            votes: item.vote_count || undefined,
+            heat: heatFrom(item.popularity, item.vote_average, item.vote_count),
+            synopsis: season.overview || item.overview || undefined,
+            posterUrl: (season.poster_path ?? item.poster_path)
+              ? `${IMG}/w500${season.poster_path ?? item.poster_path}`
+              : undefined,
+            backdropUrl: item.backdrop_path ? `${IMG}/w780${item.backdrop_path}` : undefined,
+          });
+        }
+        if (page >= (data.total_pages ?? 1)) break;
+      }
     }
   }
 
