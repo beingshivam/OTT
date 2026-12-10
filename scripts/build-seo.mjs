@@ -1588,6 +1588,27 @@ for (const c of COLLECTIONS) {
   const hubWeek = list.filter((r) => r.weekId === week.id);
   const hubTail = c.title.includes(' — ') ? c.title.split(' — ').slice(1).join(' — ') : 'OTT in India';
   const hubNamed = hubWeek.slice(0, 3).map((r) => r.title);
+  /*
+   * The total has to survive the length budget.
+   *
+   * brandDescription cuts anything past DESC_BUDGET back to the last clean
+   * break, and on a week whose first titles have long names that break is the
+   * end of the "new this week" line: /action on 9 December came out as
+   * "8 new this week: Maatrubhumi: May War Rest in Peace, Jagun Jagun 2 (War of
+   * Warriors), Scene and more." and nothing else, so the page stopped saying
+   * how many action titles it holds and the live audit failed it three days
+   * running. Naming fewer titles is the slack: drop names from the end until
+   * the whole description, total and brand included, fits.
+   */
+  const hubTotal = c.description.replace('{n}', String(list.length));
+  const hubLine = (k) =>
+    !hubWeek.length
+      ? ''
+      : k
+        ? `${hubWeek.length} new this week: ${hubNamed.slice(0, k).join(', ')}${hubWeek.length > k ? ' and more' : ''}. `
+        : `${hubWeek.length} new this week. `;
+  let hubKeep = hubNamed.length;
+  while (hubKeep > 0 && `${hubLine(hubKeep)}${hubTotal} | ${BRAND}`.length > DESC_BUDGET) hubKeep--;
   pages.push({
     path: c.slug,
     group: 'collection',
@@ -1595,10 +1616,7 @@ for (const c of COLLECTIONS) {
     linkText: c.chip,
     rows: list,
     title: hubWeek.length ? `${c.label} this week (${range}) — ${hubTail}` : c.title,
-    description:
-      (hubNamed.length
-        ? `${hubWeek.length} new this week: ${hubNamed.join(', ')}${hubWeek.length > hubNamed.length ? ' and more' : ''}. `
-        : '') + c.description.replace('{n}', String(list.length)),
+    description: hubLine(hubKeep) + hubTotal,
     h1: c.label,
     lede: `${list.length} titles across ${stockedWeeks.length} weeks, updated daily.`,
     facts: factsMarkup({
