@@ -1494,7 +1494,10 @@ for (const width of [390, 1440]) {
       `${size} bytes, magic ${head.subarray(0, 4).toString('hex')}`,
     );
     is(
-      /\.png$/.test(dl.suggestedFilename()) && dl.suggestedFilename().includes('2026-'),
+      /* Any year, not '2026-': the literal passed every run until the first
+         week of 2027, when it would have failed every PR's gate. The Future
+         clock found it on 15 December. */
+      /\.png$/.test(dl.suggestedFilename()) && /\d{4}-\d{2}-\d{2}/.test(dl.suggestedFilename()),
       `${width}px: the ${kind} file is named for its week`,
       dl.suggestedFilename(),
     );
