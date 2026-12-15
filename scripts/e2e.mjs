@@ -335,12 +335,26 @@ for (const width of WIDTHS) {
         })
         .slice(0, 3)
         .map((el) => `${el.tagName.toLowerCase()}.${(el.className || '').toString().split(' ')[0]}`),
+      // When the page is wider than the screen and no stray explains it, the
+      // deepest elements past the edge outside a scroller, clipped or not, with their
+      // text: "overflow 6px" alone cannot be acted on.
+      widest: [...document.querySelectorAll('body *')]
+        .filter((el) => {
+          if (el.getBoundingClientRect().right <= doc.clientWidth + 0.5 || el.firstElementChild) return false;
+          for (let p = el.parentElement; p; p = p.parentElement) {
+            const o = getComputedStyle(p).overflowX;
+            if (o === 'auto' || o === 'scroll') return false;
+          }
+          return true;
+        })
+        .slice(0, 3)
+        .map((el) => `${el.tagName.toLowerCase()}.${(el.className || '').toString().split(' ')[0]} "${(el.textContent || '').trim().slice(0, 30)}" +${Math.round(el.getBoundingClientRect().right - doc.clientWidth)}px`),
     };
   });
 
   const label = `${width}px`;
   if (m.overflow > 0 || m.strays.length) {
-    bad(`${label}: nothing escapes the viewport`, `overflow ${m.overflow}px${m.strays.length ? `, strays: ${m.strays.join(', ')}` : ''}`);
+    bad(`${label}: nothing escapes the viewport`, `overflow ${m.overflow}px${m.strays.length ? `, strays: ${m.strays.join(', ')}` : ''}${!m.strays.length && m.widest.length ? `, past the edge: ${m.widest.join(', ')}` : ''}`);
   } else {
     ok(`${label}: nothing escapes the viewport`);
   }
