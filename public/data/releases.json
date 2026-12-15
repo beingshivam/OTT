@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T07:50:59.782Z",
+  "generatedAt": "2026-12-15T10:58:11.384Z",
   "asOf": "2026-12-15",
   "source": "tmdb",
   "weeksBack": 3,
@@ -116,7 +116,7 @@
             "US"
           ],
           "rating": 7.8,
-          "votes": 350,
+          "votes": 351,
           "heat": 62,
           "synopsis": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
@@ -1792,7 +1792,7 @@
             "US"
           ],
           "rating": 8.2,
-          "votes": 23,
+          "votes": 24,
           "heat": 39,
           "synopsis": "As America’s fight for independence begins, a young drummer boy, an enslaved woman, and a divided family search for freedom. Through battle and loss, music carries hope in a deeply human story of faith and forgiveness.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/bhjdgMm2fFrysSzVqv5RwRwIbVf.jpg",
@@ -2551,8 +2551,8 @@
           "regions": [
             "US"
           ],
-          "rating": 6.6,
-          "votes": 224,
+          "rating": 6.7,
+          "votes": 227,
           "heat": 73,
           "synopsis": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
@@ -3671,7 +3671,7 @@
             "IN"
           ],
           "rating": 8.3,
-          "votes": 546,
+          "votes": 547,
           "heat": 72,
           "synopsis": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
@@ -4051,7 +4051,7 @@
             "US"
           ],
           "rating": 7.8,
-          "votes": 198,
+          "votes": 199,
           "heat": 58,
           "synopsis": "Jake is an injured Navy SEAL who becomes a mentor for his shy, struggling nephew Marc. Using the principles of his military training, Jake teaches Marc how to be a Warrior Kid as he enters high school.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/atI81xXKNVah7PJFBo3aXqQKtnG.jpg",
@@ -6829,8 +6829,8 @@
             "IN",
             "US"
           ],
-          "rating": 6,
-          "votes": 77,
+          "rating": 6.1,
+          "votes": 78,
           "heat": 59,
           "synopsis": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
@@ -6907,8 +6907,8 @@
             "IN",
             "US"
           ],
-          "rating": 6.3,
-          "votes": 122,
+          "rating": 6.2,
+          "votes": 123,
           "heat": 54,
           "synopsis": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
@@ -9946,7 +9946,7 @@
             "US"
           ],
           "rating": 7.8,
-          "votes": 350,
+          "votes": 351,
           "heat": 63,
           "synopsis": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
@@ -10448,7 +10448,7 @@
             "US"
           ],
           "rating": 8.4,
-          "votes": 7591,
+          "votes": 7597,
           "heat": 84,
           "synopsis": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
@@ -10737,8 +10737,8 @@
             "IN",
             "US"
           ],
-          "rating": 6.6,
-          "votes": 34,
+          "rating": 6.7,
+          "votes": 36,
           "heat": 47,
           "synopsis": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
@@ -10816,8 +10816,8 @@
             "IN",
             "US"
           ],
-          "rating": 7.4,
-          "votes": 16,
+          "rating": 7.5,
+          "votes": 17,
           "heat": 44,
           "synopsis": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
@@ -13139,6 +13139,8 @@
           "title": "Janeane Garofalo: With Further Ado",
           "kind": "film",
           "platforms": [
+            "prime",
+            "mxplayer",
             "hulu"
           ],
           "languages": [
@@ -13255,8 +13257,8 @@
           "regions": [
             "US"
           ],
-          "rating": 6.6,
-          "votes": 224,
+          "rating": 6.7,
+          "votes": 227,
           "heat": 73,
           "synopsis": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
@@ -13846,8 +13848,8 @@
           "regions": [
             "IN"
           ],
-          "rating": 7.9,
-          "votes": 42,
+          "rating": 7.6,
+          "votes": 41,
           "heat": 98,
           "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/bh2OuKvq19jBHsloUVCfPSZZw81.jpg",
@@ -13928,7 +13930,7 @@
             "US"
           ],
           "rating": 6.1,
-          "votes": 122,
+          "votes": 125,
           "heat": 77,
           "synopsis": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/hlXud327TatyWD7gVWAQOMoiNoQ.jpg",
@@ -15176,8 +15178,7 @@
           "genres": [],
           "releaseDate": "2026-12-14",
           "regions": [
-            "IN",
-            "US"
+            "IN"
           ],
           "heat": 20,
           "posterUrl": "https://image.tmdb.org/t/p/w500/mAdSdRvcIHMnB48PYMqM1MV26Rk.jpg",
@@ -15453,6 +15454,40 @@
           ],
           "origin": [
             "TR"
+          ]
+        },
+        {
+          "id": "t-331822",
+          "title": "Sunshine Girls",
+          "kind": "series",
+          "platforms": [
+            "netflix"
+          ],
+          "namedBy": "network",
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Drama"
+          ],
+          "releaseDate": "2026-12-15",
+          "regions": [
+            "US"
+          ],
+          "heat": 17,
+          "synopsis": "A sudden move from NYC to California lands go-getter Olivia at Valley High, where influencer Riley and horse-loving Taylor shake up her freshman year.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/kH9nmA3spXyBqJ6UaWtFL23sB8Y.jpg",
+          "imdbId": "tt44230388",
+          "cast": [
+            "Alma Marian",
+            "Isabella Fowler",
+            "Erin Rose Park",
+            "Richard Flippo",
+            "Cal Tolentino"
+          ],
+          "trailerUrl": "https://www.youtube.com/watch?v=K6QAxqjr_0s",
+          "origin": [
+            "US"
           ]
         },
         {
@@ -18341,7 +18376,13 @@
           "heat": 0,
           "synopsis": "Love, loyalty, desire, and survival collide across three women's lives when Radha's husband returns unannounced, Dhanalakshmi battles society's judgment for her family, and Sowmya meets Kavin on a rainy night before their paths cross.",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/3mEw4lOxKFNANWMz4iM8GL8jmm7.jpg",
-          "imdbId": "tt46983421"
+          "imdbId": "tt46983421",
+          "cast": [
+            "Ira Aggarwal",
+            "Rehman Ahmed",
+            "Nanda Kumar"
+          ],
+          "director": "Nilesh Bhaskar Naik"
         }
       ]
     },
@@ -20256,7 +20297,7 @@
             "Choi Hyun-wook",
             "Lee Hak-ju"
           ],
-          "trailerUrl": "https://www.youtube.com/watch?v=Tbcg7uUMU5o",
+          "trailerUrl": "https://www.youtube.com/watch?v=VzxMhU5Cx0k",
           "certification": "U/A 16+",
           "origin": [
             "KR"
@@ -21362,9 +21403,7 @@
           "origin": [
             "US",
             "CA"
-          ],
-          "imdbRating": 8.5,
-          "imdbVotes": 26027
+          ]
         },
         {
           "id": "t-4775~s20",
@@ -21403,9 +21442,7 @@
           "trailerUrl": "https://www.youtube.com/watch?v=kQSbrAnceh8",
           "origin": [
             "GB"
-          ],
-          "imdbRating": 8.3,
-          "imdbVotes": 11292
+          ]
         },
         {
           "id": "t-56559~s18",
@@ -21441,9 +21478,7 @@
           "director": "Akira Funeda",
           "origin": [
             "JP"
-          ],
-          "imdbRating": 7,
-          "imdbVotes": 964
+          ]
         },
         {
           "id": "t-108545~s2",
@@ -21487,9 +21522,7 @@
             "CN",
             "GB",
             "US"
-          ],
-          "imdbRating": 7.5,
-          "imdbVotes": 185889
+          ]
         },
         {
           "id": "t-229676~s2",
@@ -21529,9 +21562,7 @@
           "trailerUrl": "https://www.youtube.com/watch?v=cGGKtSIQhFU",
           "origin": [
             "JP"
-          ],
-          "imdbRating": 7.4,
-          "imdbVotes": 1482
+          ]
         },
         {
           "id": "t-89180~s32",
@@ -21573,9 +21604,7 @@
           "trailerUrl": "https://www.youtube.com/watch?v=aDXDopl3YA0",
           "origin": [
             "US"
-          ],
-          "imdbRating": 9.3,
-          "imdbVotes": 1681
+          ]
         },
         {
           "id": "m-1532610~ott",
@@ -21617,9 +21646,7 @@
             "GB",
             "US",
             "FR"
-          ],
-          "imdbRating": 6.8,
-          "imdbVotes": 103
+          ]
         },
         {
           "id": "t-243214",
@@ -22120,9 +22147,7 @@
           "origin": [
             "CZ",
             "ES"
-          ],
-          "imdbRating": 7.4,
-          "imdbVotes": 11
+          ]
         },
         {
           "id": "m-1370456",
@@ -22303,9 +22328,7 @@
           "origin": [
             "US",
             "DE"
-          ],
-          "imdbRating": 3.3,
-          "imdbVotes": 21
+          ]
         },
         {
           "id": "m-1569041",
@@ -22448,9 +22471,7 @@
           "trailerUrl": "https://www.youtube.com/watch?v=8WW89Vm5O6A",
           "origin": [
             "US"
-          ],
-          "imdbRating": 8.3,
-          "imdbVotes": 27
+          ]
         },
         {
           "id": "m-1727381~ott",
@@ -23011,7 +23032,7 @@
         "IN"
       ],
       "rating": 8.4,
-      "votes": 7596,
+      "votes": 7598,
       "heat": 84,
       "synopsis": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
@@ -23036,10 +23057,10 @@
         "US"
       ],
       "rating": 6.1,
-      "votes": 124,
+      "votes": 125,
       "heat": 77,
       "synopsis": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/hlXud327TatyWD7gVWAQOMoiNoQ.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w780/a1Vxv9ExM4LyyQukguWqlQrx8xe.jpg"
     },
     {
@@ -23063,7 +23084,7 @@
         "US"
       ],
       "rating": 8,
-      "votes": 121,
+      "votes": 122,
       "heat": 76,
       "synopsis": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
@@ -23172,8 +23193,8 @@
         "IN",
         "US"
       ],
-      "rating": 6.3,
-      "votes": 9,
+      "rating": 7.6,
+      "votes": 14,
       "heat": 50,
       "synopsis": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
@@ -23202,10 +23223,10 @@
       "votes": 36,
       "heat": 47,
       "synopsis": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/oC0klFKBs9KqSWSslMWW7OEJxJA.jpg",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/7ZDnX56F1UcXxNJCwbM9o45zkaa.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w780/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg"
     }
   ],
-  "enrichedAt": "2026-12-15T07:51:59.154Z",
-  "ratedAt": "2026-12-15T07:52:28.156Z"
+  "enrichedAt": "2026-12-15T10:58:41.235Z",
+  "ratedAt": "2026-12-15T10:59:06.482Z"
 }
