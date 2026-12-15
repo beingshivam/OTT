@@ -263,6 +263,36 @@ const browser = await chromium.launch(
   process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {},
 );
 
+/*
+ * Under the Future clock (scripts/timeshift.cjs) this process runs days ahead,
+ * but the pages it opens ran on the real clock. So a check that computes its
+ * expectation here and reads the answer off the page compared two different
+ * days: at 200 days ahead the cinema leader was "undefined" here and today's
+ * film on the page, three failures a week since October that were the split
+ * and not the site. Every page now starts with the same shift as this process.
+ */
+const SHIFT_MS = Number(process.env.SHIFT_DAYS ?? 0) * 86_400_000;
+if (SHIFT_MS) {
+  const open = browser.newContext.bind(browser);
+  browser.newContext = async (opts) => {
+    const ctx = await open(opts);
+    await ctx.addInitScript((ms) => {
+      const RealDate = Date;
+      class ShiftedDate extends RealDate {
+        constructor(...args) {
+          if (args.length === 0) super(RealDate.now() + ms);
+          else super(...args);
+        }
+        static now() {
+          return RealDate.now() + ms;
+        }
+      }
+      globalThis.Date = ShiftedDate;
+    }, SHIFT_MS);
+    return ctx;
+  };
+}
+
 // --- every width, not three of them -----------------------------------------
 
 console.log('\nLayout across widths');

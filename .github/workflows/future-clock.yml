@@ -24,6 +24,7 @@ on:
     paths:
       - .github/workflows/future-clock.yml
       - scripts/timeshift.cjs
+      - scripts/e2e.mjs
   workflow_dispatch:
     inputs:
       days:
