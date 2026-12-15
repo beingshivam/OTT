@@ -19,6 +19,11 @@ on:
     # Monday morning, so a finding lands at the start of a week rather than
     # into a weekend.
     - cron: '20 5 * * 1'
+  # A change to the clock itself is graded on its own PR, before merge.
+  pull_request:
+    paths:
+      - .github/workflows/future-clock.yml
+      - scripts/timeshift.cjs
   workflow_dispatch:
     inputs:
       days:
@@ -61,11 +66,17 @@ jobs:
         env:
           SHIFT_DAYS: ${{ matrix.days }}
           NODE_OPTIONS: --require ${{ github.workspace }}/scripts/timeshift.cjs
+        # Eval and the browser suite both run whatever the other says, and the
+        # suite prints every failure, not just its totals. From 26 October an
+        # eval failure stopped the step before the browser suite started, and
+        # the totals alone ("498 passed, 4 failed") never said which four.
         run: |
           set -o pipefail
           npm run build | tail -4
-          npm run eval
-          npm run e2e | tail -3
+          status=0
+          npm run eval || status=1
+          npm run e2e | grep -a -A1 -E '^ *FAIL|passed,' || status=1
+          exit $status
 
       - name: Say what a future day would see
         if: always()

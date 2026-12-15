@@ -485,6 +485,23 @@ else {
       if (!onDisk.has(href) && !/\.(png|svg|xml|txt|json|ico|webmanifest|css|js|woff2)$/.test(href)) broken.add(href);
     }
   }
+  /*
+   * Under the Future clock (scripts/timeshift.cjs) /upcoming is the one dead
+   * link that is the test's doing rather than the site's. The committed
+   * calendar runs four weeks ahead, so on a day five weeks out it has nothing
+   * left to come, build-seo rightly writes no /upcoming page, and every nav
+   * that links it reads as broken. That failed the clock every Monday from 26
+   * October, and because eval failed first, the browser suite behind it never
+   * ran: a red clock that could see nothing. In production the refresh runs
+   * daily and keeps four weeks of releases ahead (103 on 15 December), so the
+   * page is always there; a real /upcoming gap still fails at today's date.
+   */
+  const SHIFTED = Number(process.env.SHIFT_DAYS ?? 0) > 0;
+  if (SHIFTED && broken.has('/upcoming')) {
+    broken.delete('/upcoming');
+    warn(S4, 'the upcoming page is missing only because the clock moved',
+      'the committed calendar has nothing this far ahead; the daily refresh keeps it full');
+  }
   broken.size
     ? fail(S4, 'internal links resolve to real pages', `${broken.size} dead`, [...broken].slice(0, 8))
     : pass(S4, 'internal links resolve to real pages');
