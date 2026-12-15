@@ -2322,6 +2322,18 @@ for (const r of allTitlePages) {
    */
   const ageDays = Math.floor((Date.parse(`${TODAY}T00:00:00Z`) - Date.parse(`${r.releaseDate}T00:00:00Z`)) / 86_400_000);
   const withinMemory = ageDays <= 90;
+  /**
+   * How long since this title was last news, for the index window below.
+   *
+   * The later of the film's own date and its streaming row's date. An older
+   * film that reaches OTT now is searched now ("<film> OTT release date"), but
+   * measured from its cinema date alone its page aged out of the index on the
+   * day people started looking: Obsession opened in May and reached streaming
+   * on 30 October, and its page carried noindex. A streaming date still ahead
+   * counts too, because the search for it starts when it is announced.
+   */
+  const newsDate = [r.releaseDate, datedRow?.releaseDate].filter(Boolean).sort().at(-1);
+  const newsAgeDays = Math.floor((Date.parse(`${TODAY}T00:00:00Z`) - Date.parse(`${newsDate}T00:00:00Z`)) / 86_400_000);
 
   /**
    * The film's own streaming date, which lives on a different row.
@@ -2547,7 +2559,7 @@ for (const r of allTitlePages) {
      * entry. The window is generous on purpose: OTT dates for Indian films
      * land six to ten weeks after cinemas, and the searches follow them.
      */
-    index: ageDays <= INDEX_DAYS,
+    index: newsAgeDays <= INDEX_DAYS,
     /** Carried into the page so it still renders once this title has aged out
      *  of the feed the app loads. See the head assembly in renderPage. */
     embed: { ...r, slug, ...(ottEstimate ? { ottEstimate } : {}) },
