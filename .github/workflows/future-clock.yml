@@ -19,10 +19,17 @@ on:
     # Monday morning, so a finding lands at the start of a week rather than
     # into a weekend.
     - cron: '20 5 * * 1'
+  # A change to the clock itself is graded on its own PR, before merge.
+  pull_request:
+    paths:
+      - .github/workflows/future-clock.yml
+      - scripts/timeshift.cjs
+      - scripts/timeshift-data.mjs
+      - scripts/e2e.mjs
   workflow_dispatch:
     inputs:
       days:
-        description: 'How many days ahead to run. Blank runs both 35 and 200.'
+        description: 'How many days ahead to run. Blank runs both 35 and 203.'
         required: false
         default: ''
 
@@ -37,7 +44,9 @@ jobs:
       # when five weeks is clean.
       fail-fast: false
       matrix:
-        days: [35, 200]
+        # Whole weeks: the data moves with the clock (scripts/timeshift-data.mjs)
+        # and its week ids are Fridays.
+        days: [35, 203]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -51,21 +60,28 @@ jobs:
       # that window working rather than a fault — the first attempt at this
       # chased exactly that false positive.
       #
-      # One warning is expected at the longer horizon and is not a finding:
-      # "few rows claim a service their date has outrun" grows with the gap,
-      # because the clock moves and the committed data does not. In production
-      # the refresh runs daily, so the data never ages that far. Read failures
-      # here, and read that warning only if it appears at 35 days too.
+      # The data moves too. Moving the clock alone aged the committed calendar,
+      # which reaches four weeks ahead: five weeks out it had nothing to come,
+      # and the clock failed every week on findings that were its own. With
+      # the data shifted by the same amount, everything relative stays as it
+      # is today, as the daily refresh keeps it, and only the calendar moves.
       - name: Build and grade ${{ matrix.days }} days ahead
         if: ${{ inputs.days == '' || inputs.days == matrix.days }}
         env:
           SHIFT_DAYS: ${{ matrix.days }}
           NODE_OPTIONS: --require ${{ github.workspace }}/scripts/timeshift.cjs
+        # Eval and the browser suite both run whatever the other says, and the
+        # suite prints every failure, not just its totals. From 26 October an
+        # eval failure stopped the step before the browser suite started, and
+        # the totals alone ("498 passed, 4 failed") never said which four.
         run: |
           set -o pipefail
+          node scripts/timeshift-data.mjs
           npm run build | tail -4
-          npm run eval
-          npm run e2e | tail -3
+          status=0
+          npm run eval || status=1
+          npm run e2e | grep -a -A1 -E '^ *FAIL|passed,' || status=1
+          exit $status
 
       - name: Say what a future day would see
         if: always()

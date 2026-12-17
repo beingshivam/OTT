@@ -263,6 +263,36 @@ const browser = await chromium.launch(
   process.env.CHROMIUM_PATH ? { executablePath: process.env.CHROMIUM_PATH } : {},
 );
 
+/*
+ * Under the Future clock (scripts/timeshift.cjs) this process runs days ahead,
+ * but the pages it opens ran on the real clock. So a check that computes its
+ * expectation here and reads the answer off the page compared two different
+ * days: at 200 days ahead the cinema leader was "undefined" here and today's
+ * film on the page, three failures a week since October that were the split
+ * and not the site. Every page now starts with the same shift as this process.
+ */
+const SHIFT_MS = Number(process.env.SHIFT_DAYS ?? 0) * 86_400_000;
+if (SHIFT_MS) {
+  const open = browser.newContext.bind(browser);
+  browser.newContext = async (opts) => {
+    const ctx = await open(opts);
+    await ctx.addInitScript((ms) => {
+      const RealDate = Date;
+      class ShiftedDate extends RealDate {
+        constructor(...args) {
+          if (args.length === 0) super(RealDate.now() + ms);
+          else super(...args);
+        }
+        static now() {
+          return RealDate.now() + ms;
+        }
+      }
+      globalThis.Date = ShiftedDate;
+    }, SHIFT_MS);
+    return ctx;
+  };
+}
+
 // --- every width, not three of them -----------------------------------------
 
 console.log('\nLayout across widths');
@@ -305,12 +335,26 @@ for (const width of WIDTHS) {
         })
         .slice(0, 3)
         .map((el) => `${el.tagName.toLowerCase()}.${(el.className || '').toString().split(' ')[0]}`),
+      // When the page is wider than the screen and no stray explains it, the
+      // deepest elements past the edge outside a scroller, clipped or not, with their
+      // text: "overflow 6px" alone cannot be acted on.
+      widest: [...document.querySelectorAll('body *')]
+        .filter((el) => {
+          if (el.getBoundingClientRect().right <= doc.clientWidth + 0.5 || el.firstElementChild) return false;
+          for (let p = el.parentElement; p; p = p.parentElement) {
+            const o = getComputedStyle(p).overflowX;
+            if (o === 'auto' || o === 'scroll') return false;
+          }
+          return true;
+        })
+        .slice(0, 3)
+        .map((el) => `${el.tagName.toLowerCase()}.${(el.className || '').toString().split(' ')[0]} "${(el.textContent || '').trim().slice(0, 30)}" +${Math.round(el.getBoundingClientRect().right - doc.clientWidth)}px`),
     };
   });
 
   const label = `${width}px`;
   if (m.overflow > 0 || m.strays.length) {
-    bad(`${label}: nothing escapes the viewport`, `overflow ${m.overflow}px${m.strays.length ? `, strays: ${m.strays.join(', ')}` : ''}`);
+    bad(`${label}: nothing escapes the viewport`, `overflow ${m.overflow}px${m.strays.length ? `, strays: ${m.strays.join(', ')}` : ''}${!m.strays.length && m.widest.length ? `, past the edge: ${m.widest.join(', ')}` : ''}`);
   } else {
     ok(`${label}: nothing escapes the viewport`);
   }
@@ -1450,7 +1494,10 @@ for (const width of [390, 1440]) {
       `${size} bytes, magic ${head.subarray(0, 4).toString('hex')}`,
     );
     is(
-      /\.png$/.test(dl.suggestedFilename()) && dl.suggestedFilename().includes('2026-'),
+      /* Any year, not '2026-': the literal passed every run until the first
+         week of 2027, when it would have failed every PR's gate. The Future
+         clock found it on 15 December. */
+      /\.png$/.test(dl.suggestedFilename()) && /\d{4}-\d{2}-\d{2}/.test(dl.suggestedFilename()),
       `${width}px: the ${kind} file is named for its week`,
       dl.suggestedFilename(),
     );
