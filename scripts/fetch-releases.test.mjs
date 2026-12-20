@@ -664,3 +664,35 @@ test('a new season of an old show gets a row of its own, dated the day it lands'
   assert.ok(!rows.some((r) => r.id === 't-201~s3'), 'a season that premiered weeks ago was listed as new');
   assert.ok(!rows.some((r) => r.id === 't-200~s0'), 'specials are not a season');
 });
+
+test('collapsing a duplicate never puts a cinema film on a service mid-run', async () => {
+  /* Ray Gunn, 20 Dec: opened in cinemas, reappeared two weeks later under the
+     same id carrying Netflix, and the fold made it both at once. */
+  const { collapseDuplicates } = await import('./collapse-duplicates.mjs');
+  const today = '2026-12-20';
+  const cinema = () => ({ id: 'm-1', title: 'Ray', platforms: ['theatres'], releaseDate: '2026-12-02' });
+  const later = () => ({ id: 'm-1', title: 'Ray', platforms: ['netflix'], releaseDate: '2026-12-18' });
+
+  // No arrival on the board yet: the later copy becomes it.
+  let weeks = [{ id: 'w1', releases: [cinema()] }, { id: 'w3', releases: [later()] }];
+  let out = collapseDuplicates(weeks, today);
+  assert.deepEqual(weeks[0].releases[0].platforms, ['theatres']);
+  assert.deepEqual(weeks[1].releases.map((r) => `${r.id} ${r.platforms}`), ['m-1~ott netflix']);
+  assert.equal(out.split.length, 1);
+
+  // Arrival already there: the copy is dropped, the cinema row untouched.
+  weeks = [
+    { id: 'w1', releases: [cinema()] },
+    { id: 'w3', releases: [later(), { ...later(), id: 'm-1~ott' }] },
+  ];
+  out = collapseDuplicates(weeks, today);
+  assert.deepEqual(weeks[0].releases[0].platforms, ['theatres']);
+  assert.deepEqual(weeks[1].releases.map((r) => r.id), ['m-1~ott']);
+  assert.equal(out.collapsed.length, 1);
+
+  // Past the floor the fold works as before.
+  weeks = [{ id: 'w1', releases: [cinema()] }, { id: 'w3', releases: [later()] }];
+  collapseDuplicates(weeks, '2027-01-20');
+  assert.deepEqual(weeks[0].releases[0].platforms, ['theatres', 'netflix']);
+  assert.equal(weeks[1].releases.length, 0);
+});
