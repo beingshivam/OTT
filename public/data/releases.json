@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T03:42:36.352Z",
+  "generatedAt": "2026-12-22T11:54:13.306Z",
   "asOf": "2026-12-22",
   "source": "tmdb",
   "weeksBack": 3,
@@ -27,8 +27,8 @@
           "regions": [
             "US"
           ],
-          "rating": 8.1,
-          "votes": 264,
+          "rating": 8,
+          "votes": 265,
           "heat": 74,
           "synopsis": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
@@ -74,7 +74,7 @@
             "US"
           ],
           "rating": 7.1,
-          "votes": 66,
+          "votes": 68,
           "heat": 69,
           "synopsis": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/mWN6knIVJ2o7eGwSm7mOgSCwNUc.jpg",
@@ -95,7 +95,9 @@
           "origin": [
             "GB",
             "US"
-          ]
+          ],
+          "imdbRating": 6.5,
+          "imdbVotes": 3165
         },
         {
           "id": "m-1562642",
@@ -117,7 +119,7 @@
             "US"
           ],
           "rating": 8.3,
-          "votes": 66,
+          "votes": 67,
           "heat": 68,
           "synopsis": "Henry “Fitz” Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors’ land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/8Y4oJ5iUs3hgPcDB3SIEmsNYjZk.jpg",
@@ -160,7 +162,7 @@
             "US"
           ],
           "rating": 7.7,
-          "votes": 403,
+          "votes": 405,
           "heat": 63,
           "synopsis": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/jT5SR5qc9KvVg7HUEmjMWEUYMce.jpg",
@@ -179,7 +181,9 @@
           "origin": [
             "ES",
             "FR"
-          ]
+          ],
+          "imdbRating": 7,
+          "imdbVotes": 820
         },
         {
           "id": "m-1381071",
@@ -285,7 +289,7 @@
             "US"
           ],
           "rating": 7.9,
-          "votes": 438,
+          "votes": 439,
           "heat": 54,
           "synopsis": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
@@ -325,7 +329,7 @@
             "US"
           ],
           "rating": 8,
-          "votes": 109,
+          "votes": 110,
           "heat": 54,
           "synopsis": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/o1qMU0ZB5XDX8IXJFFu3AkhOqjh.jpg",
@@ -345,7 +349,9 @@
           "theatrical": "wide",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 8.1,
+          "imdbVotes": 427
         },
         {
           "id": "m-1437696",
@@ -388,7 +394,9 @@
             "FR",
             "IT",
             "GB"
-          ]
+          ],
+          "imdbRating": 7.3,
+          "imdbVotes": 1773
         },
         {
           "id": "m-1165366",
@@ -430,7 +438,9 @@
             "FR",
             "BE",
             "US"
-          ]
+          ],
+          "imdbRating": 7.5,
+          "imdbVotes": 6166
         },
         {
           "id": "m-10404",
@@ -469,7 +479,9 @@
           "origin": [
             "CN",
             "HK"
-          ]
+          ],
+          "imdbRating": 8.1,
+          "imdbVotes": 38549
         },
         {
           "id": "m-1050981",
@@ -650,8 +662,8 @@
           "regions": [
             "US"
           ],
-          "rating": 7.6,
-          "votes": 7,
+          "rating": 7.4,
+          "votes": 8,
           "heat": 28,
           "synopsis": "When an introverted high-schooler's life is suddenly upended at the start of the summer, she forms unexpected bonds while navigating the fraught, fragile, and often funny stages of grief.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/1tbzK7hRU0ZBGfausD5xEZHp9ju.jpg",
@@ -665,11 +677,13 @@
             "David Hyde Pierce",
             "Tara Mallen"
           ],
-          "director": "Kelly O'Sullivan",
+          "director": "Alex Thompson",
           "trailerUrl": "https://www.youtube.com/watch?v=pk6UusrLwaM",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 7.7,
+          "imdbVotes": 764
         },
         {
           "id": "m-1440539",
@@ -789,7 +803,7 @@
             "Tracy Letts"
           ],
           "director": "Guy Nattiv",
-          "trailerUrl": "https://www.youtube.com/watch?v=L3FUDA_I-BQ",
+          "trailerUrl": "https://www.youtube.com/watch?v=eXcX529XiJE",
           "origin": [
             "US",
             "AE",
@@ -872,7 +886,9 @@
           "origin": [
             "AT",
             "DE"
-          ]
+          ],
+          "imdbRating": 6.3,
+          "imdbVotes": 30
         },
         {
           "id": "m-1803837",
@@ -951,7 +967,9 @@
           "theatrical": "wide",
           "origin": [
             "IN"
-          ]
+          ],
+          "imdbRating": 6.2,
+          "imdbVotes": 1240
         },
         {
           "id": "m-1825111",
@@ -1185,7 +1203,9 @@
           "theatrical": "wide",
           "origin": [
             "IN"
-          ]
+          ],
+          "imdbRating": 9.7,
+          "imdbVotes": 1059
         },
         {
           "id": "m-1875502",
@@ -1243,7 +1263,7 @@
             "IN"
           ],
           "rating": 8.3,
-          "votes": 543,
+          "votes": 549,
           "heat": 70,
           "synopsis": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/snFM00mpNAfUzUtkdEW0uDEvXA0.jpg",
@@ -1263,7 +1283,9 @@
           "theatrical": "wide",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 8.7,
+          "imdbVotes": 15186
         },
         {
           "id": "m-1381273",
@@ -1311,7 +1333,9 @@
             "CY",
             "GB",
             "QA"
-          ]
+          ],
+          "imdbRating": 7,
+          "imdbVotes": 556
         },
         {
           "id": "m-1567605",
@@ -1332,7 +1356,7 @@
             "US"
           ],
           "rating": 7.5,
-          "votes": 366,
+          "votes": 367,
           "heat": 66,
           "synopsis": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",
@@ -1351,7 +1375,9 @@
           "origin": [
             "US",
             "GB"
-          ]
+          ],
+          "imdbRating": 7.2,
+          "imdbVotes": 24178
         },
         {
           "id": "m-1437511",
@@ -1373,7 +1399,7 @@
             "US"
           ],
           "rating": 6.7,
-          "votes": 280,
+          "votes": 281,
           "heat": 60,
           "synopsis": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/8sMzu56Nok5WlEXCRdflEgshYQO.jpg",
@@ -1453,8 +1479,8 @@
           "regions": [
             "US"
           ],
-          "rating": 6.5,
-          "votes": 37,
+          "rating": 6.4,
+          "votes": 39,
           "heat": 41,
           "synopsis": "When eccentric young governess Winifred Notty arrives at a remote Gothic manor, a string of unsettling events leads the household to suspect she isn't who she claims to be—but the truth may be far more dangerous than they imagine.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/9LHVZevgdsdbjJdkFr6bk9EwX7q.jpg",
@@ -1473,7 +1499,9 @@
           "origin": [
             "US",
             "GB"
-          ]
+          ],
+          "imdbRating": 6.1,
+          "imdbVotes": 497
         },
         {
           "id": "m-1131943",
@@ -1552,7 +1580,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=R-9dlnkY448",
           "origin": [
             "ES"
-          ]
+          ],
+          "imdbRating": 6.3,
+          "imdbVotes": 4901
         },
         {
           "id": "m-1505644",
@@ -1635,7 +1665,9 @@
           "theatrical": "wide",
           "origin": [
             "IN"
-          ]
+          ],
+          "imdbRating": 9,
+          "imdbVotes": 2241
         },
         {
           "id": "m-1434462",
@@ -1675,7 +1707,9 @@
           "theatrical": "wide",
           "origin": [
             "IN"
-          ]
+          ],
+          "imdbRating": 8.4,
+          "imdbVotes": 535
         },
         {
           "id": "m-1815534",
@@ -1901,7 +1935,9 @@
           "theatrical": "wide",
           "origin": [
             "IN"
-          ]
+          ],
+          "imdbRating": 8.7,
+          "imdbVotes": 4292
         },
         {
           "id": "m-1808841",
@@ -2114,7 +2150,9 @@
           "cast": [
             "Tanikella Bharani"
           ],
-          "theatrical": "wide"
+          "theatrical": "wide",
+          "imdbRating": 8.6,
+          "imdbVotes": 1094
         },
         {
           "id": "m-1805816",
@@ -2335,7 +2373,9 @@
           "origin": [
             "US",
             "DE"
-          ]
+          ],
+          "imdbRating": 7.6,
+          "imdbVotes": 22802
         },
         {
           "id": "m-1765072",
@@ -2355,7 +2395,7 @@
             "IN"
           ],
           "rating": 8.3,
-          "votes": 611,
+          "votes": 610,
           "heat": 69,
           "synopsis": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/mVh3qkw2NUFxWWyF0G1hg2Wh0K5.jpg",
@@ -2375,7 +2415,9 @@
           "theatrical": "wide",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 7.9,
+          "imdbVotes": 165
         },
         {
           "id": "m-1538497",
@@ -2442,9 +2484,9 @@
           "regions": [
             "US"
           ],
-          "rating": 7.4,
-          "votes": 260,
-          "heat": 59,
+          "rating": 7.5,
+          "votes": 263,
+          "heat": 60,
           "synopsis": "After being blamed for disrupting the Royal Ball with a stolen magic wand, a misunderstood stepsister accidentally turns her sister into a frog and must team up with Cinderella and an unlikely ally to save the kingdom and rewrite their fairytale ending.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/jtfCcWZ3ZyKdgi0u7JVOxEOSSJP.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/g1bEboMx1a8JCg1jXeDCh24RtgW.jpg",
@@ -2482,7 +2524,7 @@
             "US"
           ],
           "rating": 7,
-          "votes": 176,
+          "votes": 175,
           "heat": 58,
           "synopsis": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
@@ -2491,8 +2533,8 @@
           "runtimeMinutes": 105,
           "cast": [
             "Ben Stiller",
-            "Robert De Niro",
             "Ariana Grande",
+            "Robert De Niro",
             "Skyler Gisondo",
             "Teri Polo"
           ],
@@ -2542,7 +2584,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=fJH-wfSXnWg",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 7.7,
+          "imdbVotes": 8527
         },
         {
           "id": "m-1476614",
@@ -2583,7 +2627,9 @@
             "FR",
             "BE",
             "DE"
-          ]
+          ],
+          "imdbRating": 8,
+          "imdbVotes": 83
         },
         {
           "id": "m-848700",
@@ -2627,7 +2673,9 @@
             "US",
             "CH",
             "DE"
-          ]
+          ],
+          "imdbRating": 7.6,
+          "imdbVotes": 55
         },
         {
           "id": "m-1461490",
@@ -2707,7 +2755,9 @@
             "IT",
             "GB",
             "US"
-          ]
+          ],
+          "imdbRating": 7.8,
+          "imdbVotes": 1501
         },
         {
           "id": "m-1299329",
@@ -3016,7 +3066,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=BBBP-iqluxw",
           "origin": [
             "GB"
-          ]
+          ],
+          "imdbRating": 8.3,
+          "imdbVotes": 29
         },
         {
           "id": "m-1825957",
@@ -3347,7 +3399,9 @@
           ],
           "director": "Swarupraj Medara",
           "trailerUrl": "https://www.youtube.com/watch?v=GzRmxRrMZk4",
-          "theatrical": "wide"
+          "theatrical": "wide",
+          "imdbRating": 7,
+          "imdbVotes": 161
         },
         {
           "id": "m-1733594",
@@ -3566,7 +3620,7 @@
             "US"
           ],
           "rating": 7.9,
-          "votes": 205,
+          "votes": 217,
           "heat": 81,
           "synopsis": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
@@ -3585,7 +3639,9 @@
           "origin": [
             "US",
             "ES"
-          ]
+          ],
+          "imdbRating": 7.5,
+          "imdbVotes": 3300
         },
         {
           "id": "t-130853~s2",
@@ -3626,7 +3682,9 @@
           "certification": "A",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 7.4,
+          "imdbVotes": 30720
         },
         {
           "id": "m-1137888",
@@ -3650,7 +3708,7 @@
             "US"
           ],
           "rating": 6.5,
-          "votes": 474,
+          "votes": 477,
           "heat": 63,
           "synopsis": "When Santa's iconic red bag is stolen by a rogue elf with a grudge, Christmas is suddenly at risk. With his biggest night of the year fast-approaching, Santa recruits a thief from his 'Naughty List' who quickly assembles a crew of criminally skilled misfits - with a little help from elves and reindeer - to pull off the most unexpected heist of their lives.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/s5nq2q5tB9N0nUYsZE9LR1BuQw6.jpg",
@@ -3668,7 +3726,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=PEVkJHLq4rQ",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 5.8,
+          "imdbVotes": 449
         },
         {
           "id": "t-101352~s5",
@@ -3711,7 +3771,9 @@
           "certification": "U/A 13+",
           "origin": [
             "IN"
-          ]
+          ],
+          "imdbRating": 9,
+          "imdbVotes": 123349
         },
         {
           "id": "t-294607",
@@ -3734,7 +3796,7 @@
             "US"
           ],
           "rating": 6,
-          "votes": 88,
+          "votes": 89,
           "heat": 54,
           "synopsis": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/d5n8wccPZ9UVr4Qx8SpYvXCER4R.jpg",
@@ -3810,7 +3872,7 @@
             "US"
           ],
           "rating": 6.6,
-          "votes": 216,
+          "votes": 218,
           "heat": 50,
           "synopsis": "Paris, 1830. As cholera threatens to ravage the city, a hunchback hunted for medical experiments is caught between political turmoil and impossible love.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",
@@ -3851,7 +3913,7 @@
             "US"
           ],
           "rating": 6,
-          "votes": 163,
+          "votes": 164,
           "heat": 49,
           "synopsis": "Caught in a Christmas time loop, Mae must keep reliving her family vacation and confess to her lifelong crush to find the future she truly wants.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/xJDXz51NMvxZMnLuw8Li6Z1Obhz.jpg",
@@ -4102,7 +4164,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=NK6jh04qNyY",
           "origin": [
             "CA"
-          ]
+          ],
+          "imdbRating": 7.7,
+          "imdbVotes": 17
         },
         {
           "id": "m-1801852",
@@ -4222,7 +4286,9 @@
           "certification": "U/A 16+",
           "origin": [
             "IN"
-          ]
+          ],
+          "imdbRating": 8,
+          "imdbVotes": 260
         },
         {
           "id": "t-342384",
@@ -4293,7 +4359,9 @@
             "Madison Beer",
             "Alanis Morissette"
           ],
-          "director": "Sam Wrench"
+          "director": "Sam Wrench",
+          "imdbRating": 5.8,
+          "imdbVotes": 19
         },
         {
           "id": "t-318625~s2",
@@ -4367,7 +4435,9 @@
             "US",
             "CA",
             "IE"
-          ]
+          ],
+          "imdbRating": 5.8,
+          "imdbVotes": 243
         },
         {
           "id": "t-334379",
@@ -4437,7 +4507,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=7eqt8zY3D0Y",
           "origin": [
             "GB"
-          ]
+          ],
+          "imdbRating": 7.5,
+          "imdbVotes": 138
         },
         {
           "id": "t-344318",
@@ -4473,7 +4545,9 @@
           "director": "Kentaro Fujii",
           "origin": [
             "JP"
-          ]
+          ],
+          "imdbRating": 7.5,
+          "imdbVotes": 15
         },
         {
           "id": "m-1209723",
@@ -4595,7 +4669,9 @@
           "origin": [
             "US",
             "CA"
-          ]
+          ],
+          "imdbRating": 7.6,
+          "imdbVotes": 99
         },
         {
           "id": "m-1732479",
@@ -4678,7 +4754,9 @@
             "GB",
             "CA",
             "AR"
-          ]
+          ],
+          "imdbRating": 7.8,
+          "imdbVotes": 7
         },
         {
           "id": "t-340862",
@@ -4735,7 +4813,7 @@
           ],
           "heat": 18,
           "synopsis": "In the fictional village of Boggula Gutta, labourer Kammari Ganga is taken away by landlords, prompting fierce warnings about the consequences and his own rebellious response to those who wronged him.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/iZohKbCpE79UcpfaieWzyk5Uu08.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/vxmMTSkoXSYlBWa7I43APetlnbX.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/4osberDmqjznGiwm6jjaw9AXejw.jpg",
           "imdbId": "tt33056753",
           "runtimeMinutes": 154,
@@ -4823,7 +4901,9 @@
             "NO",
             "RW",
             "FR"
-          ]
+          ],
+          "imdbRating": 6.7,
+          "imdbVotes": 16
         },
         {
           "id": "m-1728047",
@@ -4934,7 +5014,9 @@
             "Giovanni Esposito",
             "Alessia Giuliani",
             "Carmine Buschini"
-          ]
+          ],
+          "imdbRating": 4.3,
+          "imdbVotes": 38
         },
         {
           "id": "m-1811599",
@@ -4972,7 +5054,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=jb01qWUn62A",
           "origin": [
             "GB"
-          ]
+          ],
+          "imdbRating": 7.5,
+          "imdbVotes": 503
         },
         {
           "id": "m-1555984",
@@ -5045,7 +5129,9 @@
           "director": "Diego Enrique Osorno",
           "origin": [
             "MX"
-          ]
+          ],
+          "imdbRating": 6.2,
+          "imdbVotes": 30
         },
         {
           "id": "t-342644",
@@ -5113,7 +5199,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=LO3UrX1LIPE",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 6.6,
+          "imdbVotes": 19
         },
         {
           "id": "m-1828828",
@@ -5308,7 +5396,9 @@
           "certification": "U/A 13+",
           "origin": [
             "IN"
-          ]
+          ],
+          "imdbRating": 2.9,
+          "imdbVotes": 9
         },
         {
           "id": "m-1771940",
@@ -5380,7 +5470,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=E8olY56RpkU",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 8.4,
+          "imdbVotes": 23
         },
         {
           "id": "m-1748001",
@@ -5513,7 +5605,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=ylYSnvZEH0Y",
           "origin": [
             "KR"
-          ]
+          ],
+          "imdbRating": 3.6,
+          "imdbVotes": 57
         },
         {
           "id": "t-344186",
@@ -5544,7 +5638,9 @@
             "Abhignya Vuthaluru"
           ],
           "trailerUrl": "https://www.youtube.com/watch?v=pxu40-Yh7O4",
-          "certification": "U/A 13+"
+          "certification": "U/A 13+",
+          "imdbRating": 6,
+          "imdbVotes": 7
         },
         {
           "id": "m-1634545",
@@ -5617,7 +5713,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=xcXvaMvBS6I",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 9,
+          "imdbVotes": 10
         },
         {
           "id": "m-1861033",
@@ -5686,7 +5784,9 @@
           "director": "Ali LeRoi",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 5.4,
+          "imdbVotes": 21
         },
         {
           "id": "t-344355",
@@ -5794,7 +5894,9 @@
             "Robert Patrick Brink",
             "Michael McConnohie"
           ],
-          "director": "Cody Jarrett"
+          "director": "Cody Jarrett",
+          "imdbRating": 5,
+          "imdbVotes": 31
         },
         {
           "id": "m-1423316",
@@ -5965,7 +6067,9 @@
           "director": "Eric Abrams",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 6.7,
+          "imdbVotes": 47
         },
         {
           "id": "m-1824693",
@@ -6023,7 +6127,9 @@
           "imdbId": "tt52573030",
           "origin": [
             "PL"
-          ]
+          ],
+          "imdbRating": 6.2,
+          "imdbVotes": 16
         },
         {
           "id": "m-1526383",
@@ -6114,7 +6220,9 @@
           "posterUrl": "https://image.tmdb.org/t/p/w500/isntdghKtKYQY6Gz7fc5WyNOjW4.jpg",
           "imdbId": "tt51514758",
           "runtimeMinutes": 90,
-          "director": "Nanea Miyata"
+          "director": "Nanea Miyata",
+          "imdbRating": 8.1,
+          "imdbVotes": 10
         },
         {
           "id": "t-343835",
@@ -6139,7 +6247,9 @@
           "synopsis": "In 1990s Madrid, an abandoned palace becomes the center of a media firestorm amid reports of unexplainable paranormal phenomena.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/svjOXVcW5K7z4jDxXHCqkiPBwqP.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/fK0n4zYn5PDFSuQjJX41hfmF0Dx.jpg",
-          "imdbId": "tt52592145"
+          "imdbId": "tt52592145",
+          "imdbRating": 4.6,
+          "imdbVotes": 24
         },
         {
           "id": "m-1553480",
@@ -6341,7 +6451,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=WyQ5-rJ-wAY",
           "origin": [
             "GB"
-          ]
+          ],
+          "imdbRating": 6.7,
+          "imdbVotes": 54
         },
         {
           "id": "t-342322",
@@ -6368,7 +6480,9 @@
           "imdbId": "tt15766598",
           "cast": [
             "Rob Lowe"
-          ]
+          ],
+          "imdbRating": 4.3,
+          "imdbVotes": 53
         },
         {
           "id": "m-1841488",
@@ -6402,7 +6516,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=9d8XBITmQhs",
           "origin": [
             "GB"
-          ]
+          ],
+          "imdbRating": 8.5,
+          "imdbVotes": 200
         },
         {
           "id": "t-343625",
@@ -6528,7 +6644,9 @@
           ],
           "origin": [
             "TR"
-          ]
+          ],
+          "imdbRating": 7.6,
+          "imdbVotes": 9
         },
         {
           "id": "m-1780163",
@@ -6681,7 +6799,9 @@
           "synopsis": "This documentary explores the dark history of Denmark’s Næstved Zoo, a center of gang activity, animal trafficking, drugs – and murder.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/ilQ7FdkmoltvbDglSt1IhTGgv3l.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/hkrTeXUz5AFg0i1tOwag5XKffMa.jpg",
-          "imdbId": "tt52590465"
+          "imdbId": "tt52590465",
+          "imdbRating": 6.3,
+          "imdbVotes": 15
         },
         {
           "id": "m-1776653",
@@ -6752,7 +6872,9 @@
           "theatrical": "wide",
           "origin": [
             "IN"
-          ]
+          ],
+          "imdbRating": 9.5,
+          "imdbVotes": 351
         },
         {
           "id": "m-1853310",
@@ -6855,7 +6977,7 @@
             "US"
           ],
           "rating": 7.7,
-          "votes": 403,
+          "votes": 405,
           "heat": 63,
           "synopsis": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/7HwFQTMghL6HOvzEnXYUvyuZXeh.jpg",
@@ -7359,7 +7481,7 @@
             "US"
           ],
           "rating": 8.4,
-          "votes": 7787,
+          "votes": 7794,
           "heat": 86,
           "synopsis": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
@@ -7379,7 +7501,9 @@
           "theatrical": "wide",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 8,
+          "imdbVotes": 327986
         },
         {
           "id": "t-107113~s6",
@@ -7405,7 +7529,7 @@
             "season": 6
           },
           "rating": 8.4,
-          "votes": 2392,
+          "votes": 2393,
           "heat": 84,
           "synopsis": "After successfully bringing the guilty to justice once again, Charles, Oliver and Mabel embark on their hardest case yet when the next victim - Cinda Canning - arrives at their doorstep, summoning them to London to catch her killer. Our beloved trio of true crime-solving podcasters must now navigate their way through the home of the cozy murder mystery, replete with a whole new collection of suspicious and particularly English-eccentric characters. But can they follow in the footsteps of the woman whose podcast started it all for them ... without having their story end the same as hers?",
           "posterUrl": "https://image.tmdb.org/t/p/w500/tvdmO28R440JQVdThrNPrOl5vBm.jpg",
@@ -7420,7 +7544,9 @@
           "certification": "U/A 16+",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 8,
+          "imdbVotes": 208715
         },
         {
           "id": "t-81329~s9",
@@ -7460,7 +7586,9 @@
           "certification": "U",
           "origin": [
             "FR"
-          ]
+          ],
+          "imdbRating": 5.8,
+          "imdbVotes": 110
         },
         {
           "id": "m-1078446",
@@ -7481,7 +7609,7 @@
             "US"
           ],
           "rating": 7.1,
-          "votes": 99,
+          "votes": 100,
           "heat": 56,
           "synopsis": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he’ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/t0zYMWVgI04TaPfKRmsDWzHkwJ2.jpg",
@@ -7499,7 +7627,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=FmM2giDwLAE",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 6.4,
+          "imdbVotes": 5225
         },
         {
           "id": "m-1625106",
@@ -7640,8 +7770,8 @@
             "IN",
             "US"
           ],
-          "rating": 6.9,
-          "votes": 18,
+          "rating": 7.1,
+          "votes": 19,
           "heat": 46,
           "synopsis": "Tired of being broke and buried in family debt, Gabriel is tempted to fall in with his grifter friends, who commit online scams and live the high life.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/dAO64bg4b45GArNWUwQn9NtEQ41.jpg",
@@ -7657,7 +7787,9 @@
           "director": "Kaique Alves",
           "origin": [
             "BR"
-          ]
+          ],
+          "imdbRating": 6.7,
+          "imdbVotes": 60
         },
         {
           "id": "t-258862",
@@ -7738,7 +7870,9 @@
             "FR",
             "BE",
             "US"
-          ]
+          ],
+          "imdbRating": 8,
+          "imdbVotes": 1748
         },
         {
           "id": "t-270596",
@@ -7760,7 +7894,7 @@
             "US"
           ],
           "rating": 7.3,
-          "votes": 26,
+          "votes": 27,
           "heat": 37,
           "synopsis": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder — while a flawed investigation unravels amid conflict and media frenzy.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/3kfAjdFEwozdlU341uDnyTpqmVh.jpg",
@@ -8069,8 +8203,8 @@
             "IN",
             "US"
           ],
-          "rating": 7.6,
-          "votes": 19,
+          "rating": 7.7,
+          "votes": 20,
           "heat": 28,
           "synopsis": "Teenage Buster Moon directs a spectacular high school holiday concert, then works tirelessly to take the girl of his dreams and the star of his show to an exclusive dance-off. But an evening he imagined as a perfect first date turns into a painful public humiliation.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/xGGzqJosYVNP9wNwaz5j4J61OPc.jpg",
@@ -8088,7 +8222,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=qLAKmsEdNTw",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 8.3,
+          "imdbVotes": 60
         },
         {
           "id": "t-306567",
@@ -8144,7 +8280,7 @@
             "IN",
             "US"
           ],
-          "votes": 1,
+          "votes": 3,
           "heat": 28,
           "synopsis": "Vithabai Narayangaonkar, a renowned Marathi Tamasha and Lavani performer rises from humble beginnings to become one of Maharashtra's most celebrated folk theatre artists.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/fWyiD2s9bxwbpEv18FRDNNwStp4.jpg",
@@ -8280,7 +8416,9 @@
           "certification": "U/A 16+",
           "origin": [
             "IN"
-          ]
+          ],
+          "imdbRating": 6.9,
+          "imdbVotes": 386
         },
         {
           "id": "t-331480",
@@ -8350,7 +8488,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=zner5smVR3M",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 6.1,
+          "imdbVotes": 43
         },
         {
           "id": "m-1386749",
@@ -8463,7 +8603,9 @@
           "director": "Liz Clare",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 6.5,
+          "imdbVotes": 19
         },
         {
           "id": "m-1503283",
@@ -8695,7 +8837,9 @@
             "GB",
             "CA",
             "US"
-          ]
+          ],
+          "imdbRating": 5.9,
+          "imdbVotes": 623
         },
         {
           "id": "t-336787",
@@ -8764,7 +8908,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=xP9SWwZRiu0",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 7,
+          "imdbVotes": 20
         },
         {
           "id": "m-1213227",
@@ -9271,7 +9417,9 @@
           "origin": [
             "CA",
             "US"
-          ]
+          ],
+          "imdbRating": 5.8,
+          "imdbVotes": 61
         },
         {
           "id": "m-1737773",
@@ -9461,7 +9609,7 @@
           "regions": [
             "US"
           ],
-          "votes": 1,
+          "votes": 2,
           "heat": 10,
           "synopsis": "After her New York theater career stalls, Jeni Walker returns home to Memphis for the holidays, only to discover that Heritage House—the beloved community theater where she grew up dancing—is on the verge of closing. Determined to keep its legacy alive, Jeni teams up with her sisters, Cora and Mable, to organize a dazzling holiday tap showcase. Along the way, she finds unexpected inspiration, reconnects with her roots, and sparks a romance with a soulful local musician.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/wdcyncF2A9GZZXQ3wv4RVt7ZmaC.jpg",
@@ -9476,7 +9624,9 @@
             "Corinne Foxx"
           ],
           "director": "Patricia Cuffie-Jones",
-          "trailerUrl": "https://www.youtube.com/watch?v=77AAcZWtCUY"
+          "trailerUrl": "https://www.youtube.com/watch?v=77AAcZWtCUY",
+          "imdbRating": 7.7,
+          "imdbVotes": 29
         },
         {
           "id": "m-1436192",
@@ -9625,7 +9775,9 @@
           "director": "Debaditya Bandyopadhyay",
           "trailerUrl": "https://www.youtube.com/watch?v=ZjwLSHYnvi0",
           "certification": "U/A 16+",
-          "theatrical": "wide"
+          "theatrical": "wide",
+          "imdbRating": 8.9,
+          "imdbVotes": 759
         },
         {
           "id": "t-343119",
@@ -9721,7 +9873,9 @@
           "director": "Charlie Fonville",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 5.4,
+          "imdbVotes": 14
         },
         {
           "id": "m-1862389",
@@ -9773,7 +9927,9 @@
             "Baraka May",
             "Luciana VanDette"
           ],
-          "trailerUrl": "https://www.youtube.com/watch?v=aubeTxAJSok"
+          "trailerUrl": "https://www.youtube.com/watch?v=aubeTxAJSok",
+          "imdbRating": 5.5,
+          "imdbVotes": 50
         },
         {
           "id": "m-1783784",
@@ -10134,7 +10290,7 @@
             "US"
           ],
           "rating": 6.7,
-          "votes": 280,
+          "votes": 281,
           "heat": 73,
           "synopsis": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/ifYDZkr2qkHFz87TNVvlxajOxl5.jpg",
@@ -10176,7 +10332,7 @@
             "US"
           ],
           "rating": 8,
-          "votes": 9902,
+          "votes": 9904,
           "heat": 58,
           "synopsis": "Wandering her rambling old house in her boring new town, 11-year-old Coraline discovers a hidden door to a strangely idealized version of her life. In order to stay in the fantasy, she must make a frighteningly real sacrifice.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/4jeFXQYytChdZYE9JYO7Un87IlW.jpg",
@@ -10349,9 +10505,9 @@
           "director": "Sonali Rattan",
           "trailerUrl": "https://www.youtube.com/watch?v=F0qwFy5Sv9k",
           "certification": "U",
+          "theatrical": "wide",
           "slug": "sarvagunn-sampann",
-          "namedBy": "note",
-          "theatrical": "wide"
+          "namedBy": "note"
         },
         {
           "id": "m-1517721~ott",
@@ -10410,6 +10566,7 @@
           "regions": [
             "US"
           ],
+          "rating": 6.2,
           "votes": 5,
           "heat": 14,
           "synopsis": "Filming five friends for nearly fifty-years—first as free-spirited guides on the Colorado River—director Robb Moss now finds the group in their seventies grappling with the choices they’ve made as individuals and as a generation. The film interweaves moments from the distant past with those of the recent present, exploring the inexorable flow of aging and the unfinished project of living.",
@@ -10428,8 +10585,7 @@
           "trailerUrl": "https://www.youtube.com/watch?v=1_CTqtFfrm0",
           "origin": [
             "US"
-          ],
-          "rating": 6.2
+          ]
         },
         {
           "id": "m-1608666~ott",
@@ -10715,6 +10871,44 @@
       "end": "2026-12-17",
       "releases": [
         {
+          "id": "t-337372",
+          "title": "Eshref Tek",
+          "kind": "series",
+          "platforms": [
+            "prime"
+          ],
+          "namedBy": "network",
+          "languages": [
+            "tr"
+          ],
+          "genres": [
+            "Drama"
+          ],
+          "releaseDate": "2026-12-15",
+          "regions": [
+            "IN",
+            "US"
+          ],
+          "rating": 8.8,
+          "votes": 38,
+          "heat": 100,
+          "synopsis": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
+          "imdbId": "tt47723123",
+          "cast": [
+            "Çağatay Ulusoy",
+            "Aybüke Pusat",
+            "Görkem Sevindik",
+            "Kübra Balcan",
+            "Kaan Turgut"
+          ],
+          "trailerUrl": "https://www.youtube.com/watch?v=McbQb0OTFLI",
+          "origin": [
+            "TR"
+          ]
+        },
+        {
           "id": "m-1003596",
           "title": "Avengers: Doomsday",
           "kind": "film",
@@ -10734,11 +10928,11 @@
             "IN"
           ],
           "rating": 6.6,
-          "votes": 1014,
+          "votes": 1042,
           "heat": 97,
           "synopsis": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/jzPwsojjFStf5lR5Nm07w2hH56G.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/tXNt66khUBZcusc22INKCeGRr4l.jpg",
           "imdbId": "tt21357150",
           "runtimeMinutes": 152,
           "cast": [
@@ -10754,7 +10948,9 @@
           "theatrical": "wide",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 6.9,
+          "imdbVotes": 108829
         },
         {
           "id": "m-1623160",
@@ -10777,7 +10973,7 @@
             "US"
           ],
           "rating": 7.9,
-          "votes": 293,
+          "votes": 302,
           "heat": 82,
           "synopsis": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
@@ -10795,44 +10991,6 @@
           "trailerUrl": "https://www.youtube.com/watch?v=drVqSxPSa6w",
           "origin": [
             "ES"
-          ]
-        },
-        {
-          "id": "t-337372",
-          "title": "Eshref Tek",
-          "kind": "series",
-          "platforms": [
-            "prime"
-          ],
-          "namedBy": "network",
-          "languages": [
-            "tr"
-          ],
-          "genres": [
-            "Drama"
-          ],
-          "releaseDate": "2026-12-15",
-          "regions": [
-            "IN",
-            "US"
-          ],
-          "rating": 8.7,
-          "votes": 35,
-          "heat": 80,
-          "synopsis": "Fleeing a bloody incident in Cyprus with his friend Kadir, Eşref Tek opens Istanbul's highest-stakes secret casino to buy a $1M classic car, the last memory of his childhood love, Rüya. Crossing paths with The Orphans and facing a tough test when gambling baron Tayfun's daughter, Derin, falls in love with him, Eşref enters a major war against Istanbul's dark underworld.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/g7HLi8pEZR43E7wEXrJiAk8QzHx.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/5cVCYkEhGyRCO7VuBttPY1q8BVl.jpg",
-          "imdbId": "tt47723123",
-          "cast": [
-            "Çağatay Ulusoy",
-            "Aybüke Pusat",
-            "Görkem Sevindik",
-            "Kübra Balcan",
-            "Kaan Turgut"
-          ],
-          "trailerUrl": "https://www.youtube.com/watch?v=McbQb0OTFLI",
-          "origin": [
-            "TR"
           ]
         },
         {
@@ -10855,7 +11013,7 @@
             "US"
           ],
           "rating": 8.6,
-          "votes": 9381,
+          "votes": 9384,
           "heat": 72,
           "synopsis": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/kWZ7RkvFqxjgmSzveIF4NwOG9qW.jpg",
@@ -10875,7 +11033,9 @@
           "theatrical": "wide",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 8.2,
+          "imdbVotes": 600141
         },
         {
           "id": "m-1515392",
@@ -10896,7 +11056,7 @@
             "US"
           ],
           "rating": 6.2,
-          "votes": 230,
+          "votes": 231,
           "heat": 68,
           "synopsis": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
@@ -10912,6 +11072,45 @@
           ],
           "director": "Jake Szymanski",
           "trailerUrl": "https://www.youtube.com/watch?v=zHSYXDLH4io",
+          "origin": [
+            "US"
+          ]
+        },
+        {
+          "id": "m-1559982",
+          "title": "Give Me Some Sugah",
+          "kind": "film",
+          "platforms": [
+            "netflix"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Drama"
+          ],
+          "releaseDate": "2026-12-16",
+          "regions": [
+            "IN",
+            "US"
+          ],
+          "rating": 7.8,
+          "votes": 53,
+          "heat": 65,
+          "synopsis": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
+          "imdbId": "tt38884617",
+          "runtimeMinutes": 99,
+          "cast": [
+            "Taraji P. Henson",
+            "Joey Bada$$",
+            "Aunjanue Ellis-Taylor",
+            "Russell Hornsby",
+            "Tasha Smith"
+          ],
+          "director": "Tasha Smith",
+          "trailerUrl": "https://www.youtube.com/watch?v=tLdpJLVaVRQ",
           "origin": [
             "US"
           ]
@@ -10952,46 +11151,9 @@
           "director": "Togan Gökbakar",
           "origin": [
             "TR"
-          ]
-        },
-        {
-          "id": "m-1559982",
-          "title": "Give Me Some Sugah",
-          "kind": "film",
-          "platforms": [
-            "netflix"
           ],
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Drama"
-          ],
-          "releaseDate": "2026-12-16",
-          "regions": [
-            "IN",
-            "US"
-          ],
-          "rating": 7.8,
-          "votes": 52,
-          "heat": 64,
-          "synopsis": "A Chicago bakery owner is stunned by a miraculous discovery that challenges her to reclaim lost time, heal old wounds, and find purpose in the unexpected.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/vMKcxhnR9ZLpJZLADFsFA7D6TP8.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/5XVXXqwh4hTQuumWzALn3R3Yf89.jpg",
-          "imdbId": "tt38884617",
-          "runtimeMinutes": 99,
-          "cast": [
-            "Taraji P. Henson",
-            "Joey Bada$$",
-            "Aunjanue Ellis-Taylor",
-            "Russell Hornsby",
-            "Tasha Smith"
-          ],
-          "director": "Tasha Smith",
-          "trailerUrl": "https://www.youtube.com/watch?v=tLdpJLVaVRQ",
-          "origin": [
-            "US"
-          ]
+          "imdbRating": 5.1,
+          "imdbVotes": 63
         },
         {
           "id": "t-256726",
@@ -11011,8 +11173,8 @@
             "IN",
             "US"
           ],
-          "rating": 8.1,
-          "votes": 19,
+          "rating": 7.8,
+          "votes": 20,
           "heat": 50,
           "synopsis": "In years of crackdowns and fear, Korea's show world kept the lights on and the dream alive — fighting for a stage where grit could turn to glory.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/63basY5kmrmqYRsgV2K6WToZdnl.jpg",
@@ -11148,7 +11310,9 @@
           "origin": [
             "AT",
             "DE"
-          ]
+          ],
+          "imdbRating": 7.5,
+          "imdbVotes": 2345
         },
         {
           "id": "m-1408207",
@@ -11188,7 +11352,9 @@
           "origin": [
             "US",
             "MA"
-          ]
+          ],
+          "imdbRating": 6,
+          "imdbVotes": 2074
         },
         {
           "id": "t-291074",
@@ -11324,8 +11490,8 @@
             "IN",
             "US"
           ],
-          "rating": 7.1,
-          "votes": 22,
+          "rating": 7,
+          "votes": 23,
           "heat": 36,
           "synopsis": "A stubborn and hotheaded minor league basketball coach is forced to train a Special Olympics team when he is sentenced to community service.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/dD3xCuVLUOTF1vy1PvZK3AsgZIX.jpg",
@@ -11400,7 +11566,8 @@
           "regions": [
             "IN"
           ],
-          "votes": 4,
+          "rating": 6.9,
+          "votes": 5,
           "heat": 35,
           "synopsis": "An impossible bright light over the tiny town of Bethlehem astonishes even distant lands. But for three kings, it fulfills a prophecy signaling the birth of a new ruler. Terrified of regime change or even death, they set out on a high-stakes journey to pay tribute to the newborn king. But when they arrive, their shocking discovery changes their lives, and the entire world, forever.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/pNqSTOACufAVr8GPLz0qXmxAYNs.jpg",
@@ -11418,7 +11585,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=fHaJCW-BI4E",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 8.7,
+          "imdbVotes": 95
         },
         {
           "id": "m-1619638",
@@ -11440,7 +11609,7 @@
           "regions": [
             "IN"
           ],
-          "votes": 1,
+          "votes": 2,
           "heat": 32,
           "synopsis": "Seenu and Srilatha's arranged marriage in a Telangana village blossoms into love, until misunderstandings push them towards an Idupu Kayitham, the divorce paper.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/obRjpzvsDQFgYrlOh9H1cpl5RKT.jpg",
@@ -11579,7 +11748,9 @@
             "GB",
             "US",
             "FR"
-          ]
+          ],
+          "imdbRating": 6.8,
+          "imdbVotes": 103
         },
         {
           "id": "m-1831555",
@@ -11636,8 +11807,8 @@
           "regions": [
             "US"
           ],
-          "rating": 7.9,
-          "votes": 21,
+          "rating": 7.7,
+          "votes": 24,
           "heat": 29,
           "synopsis": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/bAOTzlBHygp7pw2XyyT6rEtMe74.jpg",
@@ -11734,7 +11905,9 @@
           "certification": "U/A 16+",
           "origin": [
             "IN"
-          ]
+          ],
+          "imdbRating": 6.1,
+          "imdbVotes": 8925
         },
         {
           "id": "t-331822",
@@ -11757,7 +11930,8 @@
             "IN",
             "US"
           ],
-          "votes": 4,
+          "rating": 6.6,
+          "votes": 5,
           "heat": 27,
           "synopsis": "A sudden move from NYC to California lands go-getter Olivia at Valley High, where influencer Riley and horse-loving Taylor shake up her freshman year.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/cTpmuHY1a1yc0sVCQO0Ifym9jb.jpg",
@@ -11985,7 +12159,9 @@
           "director": "Ricardo Elias",
           "origin": [
             "BR"
-          ]
+          ],
+          "imdbRating": 4.4,
+          "imdbVotes": 15
         },
         {
           "id": "t-341964",
@@ -12087,7 +12263,9 @@
           "director": "José Larraza",
           "origin": [
             "ES"
-          ]
+          ],
+          "imdbRating": 8.6,
+          "imdbVotes": 8
         },
         {
           "id": "m-1649403",
@@ -13200,7 +13378,7 @@
             "IN"
           ],
           "rating": 7.3,
-          "votes": 112,
+          "votes": 113,
           "heat": 66,
           "synopsis": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
@@ -13791,7 +13969,7 @@
             "US"
           ],
           "rating": 7.4,
-          "votes": 528,
+          "votes": 547,
           "heat": 89,
           "synopsis": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
@@ -13803,7 +13981,7 @@
             "Zendaya",
             "Jason Momoa",
             "Florence Pugh",
-            "Rebecca Ferguson"
+            "Anya Taylor-Joy"
           ],
           "director": "Denis Villeneuve",
           "trailerUrl": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
@@ -13812,7 +13990,9 @@
           "origin": [
             "US",
             "AE"
-          ]
+          ],
+          "imdbRating": 7.9,
+          "imdbVotes": 38662
         },
         {
           "id": "m-940009~ott",
@@ -13836,7 +14016,7 @@
             "US"
           ],
           "rating": 7.9,
-          "votes": 205,
+          "votes": 217,
           "heat": 81,
           "synopsis": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
@@ -13855,7 +14035,9 @@
           "origin": [
             "US",
             "ES"
-          ]
+          ],
+          "imdbRating": 7.5,
+          "imdbVotes": 3300
         },
         {
           "id": "m-1457866~ott",
@@ -13897,7 +14079,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=fJH-wfSXnWg",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 7.7,
+          "imdbVotes": 8527
         },
         {
           "id": "t-296244",
@@ -13921,7 +14105,7 @@
             "US"
           ],
           "rating": 8.4,
-          "votes": 13,
+          "votes": 14,
           "heat": 53,
           "synopsis": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious protégé, a loyal driver, and a growing network of eccentric partners.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/9wNdTWthGpTZZaOBKlO07pK77pU.jpg",
@@ -13979,7 +14163,9 @@
             "CN",
             "KR",
             "US"
-          ]
+          ],
+          "imdbRating": 5.9,
+          "imdbVotes": 581
         },
         {
           "id": "m-1154730",
@@ -13999,7 +14185,7 @@
             "US"
           ],
           "rating": 7.2,
-          "votes": 78,
+          "votes": 80,
           "heat": 46,
           "synopsis": "Amid the ancient ruins of Pompeii, a group of French teenagers on a class trip to Naples grapple with anxiety and exhilaration ahead of their high school graduation.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/y6AkOgTEPM9nTJUOeyvHqlf6Bgp.jpg",
@@ -14018,7 +14204,9 @@
           "origin": [
             "FR",
             "IT"
-          ]
+          ],
+          "imdbRating": 6.3,
+          "imdbVotes": 26
         },
         {
           "id": "m-1384528~ott",
@@ -14082,7 +14270,7 @@
           "regions": [
             "US"
           ],
-          "votes": 3,
+          "votes": 4,
           "heat": 41,
           "synopsis": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/xyml31x5gu23tOMIFJ43XO4aTD6.jpg",
@@ -14126,8 +14314,8 @@
             "IN",
             "US"
           ],
-          "rating": 5,
-          "votes": 20,
+          "rating": 5.1,
+          "votes": 22,
           "heat": 40,
           "synopsis": "Amid marital turmoil and a canceled birthday celebration, a couple faces unexpected guests, including a medium, who force everyone's secrets out.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/avegSVrGQvMyHlD4Bh0q3n10Yks.jpg",
@@ -14186,7 +14374,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=pwLw2hNNz2M",
           "origin": [
             "JP"
-          ]
+          ],
+          "imdbRating": 6.9,
+          "imdbVotes": 22637
         },
         {
           "id": "m-1145110",
@@ -14265,7 +14455,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=8MLqWdUOZYQ",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 7.1,
+          "imdbVotes": 1966
         },
         {
           "id": "m-1375156~ott",
@@ -14331,7 +14523,7 @@
           "votes": 5,
           "heat": 31,
           "synopsis": "In rainy, nocturnal London, photographer Miles obsessively captures unforgiving, morbid portraits of oblivious strangers. When not selling them, he shares them online as 'Rain Catcher'. But soon he notices something unsettling: a mysterious woman watching him and photographing him—turning the lens back on Miles. As her gaze closes in, his world fractures—his work is sabotaged, his name defamed, his loved ones endangered. Consumed by paranoia, he spirals into a dark, delirious obsession to uncover the truth behind her motives. Based on the 2018 short film of the same name.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/s6rQQdkujGStK9SgcnlpiyPgj2a.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/mbgWglQKpgZVcbIGOy72x3yMfQH.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/zdeAOUIVg5fKrk973ywx3sZQQpX.jpg",
           "imdbId": "tt39480279",
           "runtimeMinutes": 110,
@@ -14346,7 +14538,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=SAhwKKe6M98",
           "origin": [
             "GB"
-          ]
+          ],
+          "imdbRating": 5.1,
+          "imdbVotes": 137
         },
         {
           "id": "m-1859842",
@@ -14447,7 +14641,9 @@
           ],
           "origin": [
             "IN"
-          ]
+          ],
+          "imdbRating": 7.7,
+          "imdbVotes": 6442
         },
         {
           "id": "t-330808",
@@ -14473,7 +14669,9 @@
           "posterUrl": "https://image.tmdb.org/t/p/w500/mI0LygMjn0ke4tZi3kpgJiqaxGW.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/2XgaheMWrJUt1eHGBhFCPTIS2b3.jpg",
           "imdbId": "tt43659288",
-          "trailerUrl": "https://www.youtube.com/watch?v=u-PxiKn-Woc"
+          "trailerUrl": "https://www.youtube.com/watch?v=u-PxiKn-Woc",
+          "imdbRating": 7.4,
+          "imdbVotes": 11
         },
         {
           "id": "t-346145",
@@ -14612,6 +14810,46 @@
           "trailerUrl": "https://www.youtube.com/watch?v=brOt5TJViCY",
           "origin": [
             "US"
+          ],
+          "imdbRating": 4.6,
+          "imdbVotes": 8410
+        },
+        {
+          "id": "m-1827575",
+          "title": "Untold: One Giant Upset",
+          "kind": "documentary",
+          "platforms": [
+            "netflix"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Documentary"
+          ],
+          "releaseDate": "2026-12-21",
+          "regions": [
+            "IN",
+            "US"
+          ],
+          "votes": 1,
+          "heat": 24,
+          "synopsis": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/3R0iPW2KjkkIP4YGA1ELO9Df5T2.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/xKfmRlZxkoXzgCIZKMMnGj5zPiO.jpg",
+          "imdbId": "tt51227859",
+          "runtimeMinutes": 92,
+          "cast": [
+            "Eli Manning",
+            "Michael Strahan",
+            "Tom Brady",
+            "Antonio Pierce",
+            "Tom Coughlin"
+          ],
+          "director": "Paul Camarata",
+          "trailerUrl": "https://www.youtube.com/watch?v=z2GG7kWp5P8",
+          "origin": [
+            "US"
           ]
         },
         {
@@ -14634,7 +14872,7 @@
             "US"
           ],
           "rating": 6,
-          "votes": 15,
+          "votes": 17,
           "heat": 24,
           "synopsis": "Aldo, an established parliamentary reporter, is going through a deep crisis. Inside him, a dysfunctional inner government made up of ministers and elections that embody his emotions and flaws makes disastrous decisions. When Aldo sees his love story with Claudia slipping away, in this great chaos where reality and imagination intertwine, he decides to fight to save it.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/nALOboy8lInAzqG6vY9VIa8eCQl.jpg",
@@ -14683,44 +14921,6 @@
             "Alyssa Scott",
             "Bre Tiesi",
             "Lanisha Cole"
-          ]
-        },
-        {
-          "id": "m-1827575~ott",
-          "title": "Untold: One Giant Upset",
-          "kind": "documentary",
-          "platforms": [
-            "netflix"
-          ],
-          "namedBy": "note",
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Documentary"
-          ],
-          "releaseDate": "2026-12-21",
-          "regions": [
-            "US"
-          ],
-          "votes": 1,
-          "heat": 24,
-          "synopsis": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/3R0iPW2KjkkIP4YGA1ELO9Df5T2.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/xKfmRlZxkoXzgCIZKMMnGj5zPiO.jpg",
-          "imdbId": "tt51227859",
-          "runtimeMinutes": 92,
-          "cast": [
-            "Eli Manning",
-            "Michael Strahan",
-            "Tom Brady",
-            "Shaun O'Hara",
-            "Justin Tuck"
-          ],
-          "director": "Paul Camarata",
-          "trailerUrl": "https://www.youtube.com/watch?v=z2GG7kWp5P8",
-          "origin": [
-            "US"
           ]
         },
         {
@@ -14792,7 +14992,9 @@
           "origin": [
             "US",
             "NG"
-          ]
+          ],
+          "imdbRating": 6.2,
+          "imdbVotes": 19
         },
         {
           "id": "m-1540824~ott",
@@ -14943,6 +15145,43 @@
           ]
         },
         {
+          "id": "m-1380163",
+          "title": "Pendulum",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Horror",
+            "Mystery"
+          ],
+          "releaseDate": "2026-12-21",
+          "regions": [
+            "US"
+          ],
+          "heat": 19,
+          "synopsis": "As Abigail falls under the spell of a new-age retreat leader, Patrick's paranoia and fear intensifies. Is he losing his wife to a cult, or losing his mind? He must determine what's real before it’s too late.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/zD8AaOuVE0YCXixuTztxsWnIGfM.jpg",
+          "imdbId": "tt34378250",
+          "runtimeMinutes": 109,
+          "cast": [
+            "Joseph Gordon-Levitt",
+            "Phoebe Dynevor",
+            "Jena Malone",
+            "Norman Reedus",
+            "Jacki Weaver"
+          ],
+          "director": "Mark Heyman",
+          "trailerUrl": "https://www.youtube.com/watch?v=0z9o6EP6wvw",
+          "origin": [
+            "US"
+          ]
+        },
+        {
           "id": "m-1726370",
           "title": "The Greatest Showdown",
           "kind": "film",
@@ -15013,7 +15252,9 @@
           "theatrical": "wide",
           "origin": [
             "IN"
-          ]
+          ],
+          "imdbRating": 8.4,
+          "imdbVotes": 535
         },
         {
           "id": "t-301070~s2",
@@ -15587,7 +15828,9 @@
           "theatrical": "wide",
           "origin": [
             "IN"
-          ]
+          ],
+          "imdbRating": 7.8,
+          "imdbVotes": 565
         },
         {
           "id": "m-1620334~ott",
@@ -15646,6 +15889,7 @@
           "heat": 8,
           "synopsis": "The feature directorial debut of Jiang Wenjie, cinematographer and editor of Keep Rolling, explores the inner lives of three female Hong Kong writers: Hon Lai-chu, Lee Wai-yi, and Human Ip. Though their styles and thematic concerns differ considerably, the film shows that their literary works are all informed by their immediate surroundings, whether that be a childhood home, the streets of Sham Shui Po, or the cattle and woods near Lai Chi Wo village. Time may inevitably erode everything in this city, but these writers continue to tell their hometown's stories in their own unique ways.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/7V30HOar2RCxep386FYV6r8KGHr.jpg",
+          "imdbId": "tt50017428",
           "runtimeMinutes": 96,
           "director": "Jiang Wenjie",
           "trailerUrl": "https://www.youtube.com/watch?v=aYr1aB0K76c",
@@ -15772,7 +16016,8 @@
           ],
           "heat": 8,
           "synopsis": "When album designer Midhun takes over a struggling local TV channel, he uncovers a deadly rivalry behind its downfall. Using secrets and manipulation, he rises to power, but his ambition quickly turns to greed. Just as he dominates the industry, a dangerous international threat emerges.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/cilIUbqAJUWOGeohLUChxLSAlG6.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/il0Dcehjz3cjBRwqlGW34RcgFto.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/5gWIT2xAtosvaHgfskoIUNfKNiq.jpg",
           "imdbId": "tt32915949",
           "runtimeMinutes": 130,
           "cast": [
@@ -15877,6 +16122,42 @@
           "synopsis": "Aaron \"Amadeus\" Overlake is a visionary filmmaker revered for his genius but plagued by his own demons—a volatile alcoholic whose life is consumed by anger, controversy, and from a bitter heartbreak. As tabloids revel in his self-destruction, Aaron’s only anchor is his best friend, Santiago \"Baron\" Gonzalez, a charismatic actor fresh out of rehab, fighting to rebuild his career.  Bound by shared struggles and a tangled history, Aaron and Santiago navigate the toxic undercurrents of fame and friendship. As Aaron embarks on his next masterpiece, his chaotic life threatens to destroy everything he holds dear.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/g0bPHOmdy1qeKyFewDwh8LhaKc3.jpg",
           "runtimeMinutes": 100
+        },
+        {
+          "id": "m-1421542",
+          "title": "Magic Hour",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Comedy",
+            "Drama"
+          ],
+          "releaseDate": "2026-12-18",
+          "regions": [
+            "US"
+          ],
+          "heat": 7,
+          "synopsis": "Harriet, a once-promising filmmaker, is stuck in the suburbs of New Jersey. Alienated from her cheating husband and spurned by her teenage daughter, she secretly enrolls in film school to revive her long-lost dream.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/skZIjSo1fKq59OdJb838gUTENU5.jpg",
+          "imdbId": "tt9149942",
+          "runtimeMinutes": 94,
+          "cast": [
+            "Miriam Shor",
+            "Sendhil Ramamurthy",
+            "Josh Stamberg",
+            "Austin Pendleton",
+            "Renée Taylor"
+          ],
+          "director": "Jacqueline Christy",
+          "trailerUrl": "https://www.youtube.com/watch?v=bbcibJy-f3g",
+          "origin": [
+            "US"
+          ]
         },
         {
           "id": "m-1666544",
@@ -16061,44 +16342,6 @@
           ]
         },
         {
-          "id": "m-1727718",
-          "title": "Captain Bonanza!",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Adventure",
-            "Action",
-            "History",
-            "Fantasy"
-          ],
-          "releaseDate": "2026-12-21",
-          "regions": [
-            "US"
-          ],
-          "heat": 5,
-          "synopsis": "Daring hero Captain Bonanza -- né Hudson Hill -- uncovers a sinister plot surrounding three magic idols in the mystic Hudson Valley. But this scheme is far greater, and far deadlier, than he ever could have imagined.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/lZVPmVWgHx8ITSUHlb8QijhX5pc.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/oG3PRSCw9Fa8vbeAfLRsOQ6yBCK.jpg",
-          "runtimeMinutes": 54,
-          "cast": [
-            "Conrad White",
-            "May Columb",
-            "Sidonius White",
-            "Merrick Williams",
-            "Nino Perricone"
-          ],
-          "director": "Sam Bates",
-          "trailerUrl": "https://www.youtube.com/watch?v=PakqZceZjaE",
-          "origin": [
-            "US"
-          ]
-        },
-        {
           "id": "m-1425798~ott",
           "title": "Courage",
           "kind": "film",
@@ -16268,7 +16511,9 @@
           "theatrical": "wide",
           "origin": [
             "IN"
-          ]
+          ],
+          "imdbRating": 7.8,
+          "imdbVotes": 8
         },
         {
           "id": "m-1656137",
@@ -16362,6 +16607,52 @@
       "end": "2026-12-31",
       "releases": [
         {
+          "id": "m-1300968~ott",
+          "title": "The Hunger Games: Sunrise on the Reaping",
+          "kind": "film",
+          "platforms": [
+            "lionsgate"
+          ],
+          "namedBy": "studio",
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Science Fiction",
+            "Action",
+            "Adventure"
+          ],
+          "releaseDate": "2026-12-29",
+          "regions": [
+            "US"
+          ],
+          "rating": 7.6,
+          "votes": 786,
+          "heat": 76,
+          "synopsis": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/5ffVOGY3x3Sn3jovzvycJeizpks.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+          "imdbId": "tt32558705",
+          "runtimeMinutes": 159,
+          "cast": [
+            "Joseph Zada",
+            "Jesse Plemons",
+            "Mckenna Grace",
+            "Ralph Fiennes",
+            "Glenn Close"
+          ],
+          "director": "Francis Lawrence",
+          "trailerUrl": "https://www.youtube.com/watch?v=Dr060OLTodE",
+          "certification": "U/A 16+",
+          "theatrical": "wide",
+          "origin": [
+            "US",
+            "DE"
+          ],
+          "imdbRating": 7.6,
+          "imdbVotes": 22802
+        },
+        {
           "id": "m-1437981",
           "title": "Coward",
           "kind": "film",
@@ -16402,7 +16693,9 @@
             "FR",
             "NL",
             "GB"
-          ]
+          ],
+          "imdbRating": 6.9,
+          "imdbVotes": 36
         },
         {
           "id": "m-1437696~ott",
@@ -16447,7 +16740,9 @@
             "FR",
             "IT",
             "GB"
-          ]
+          ],
+          "imdbRating": 7.3,
+          "imdbVotes": 1773
         },
         {
           "id": "t-248361~s3",
@@ -16482,7 +16777,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=c5y10wllcnU",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 7.2,
+          "imdbVotes": 1331
         },
         {
           "id": "m-1260649",
@@ -16547,7 +16844,7 @@
           "votes": 91,
           "heat": 43,
           "synopsis": "Popular, outgoing Fujino is celebrated by her classmates for her funny comics in the class newspaper. One day, her teacher asks her to share the space with Kyomoto, a truant recluse whose beautiful artwork sparks a competitive fervor in Fujino. What starts as jealousy transforms when Fujino realizes their shared passion for drawing.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/feIEhh07azcRtn2MocbFX3kWcjw.jpg",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/sxiJhMNTBRvQgMnB9H4VIVdQfW9.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/ceOdqFmZy5kKImbGThuDHuifGpm.jpg",
           "imdbId": "tt39094466",
           "runtimeMinutes": 100,
@@ -16562,7 +16859,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=DeIUm7m_4q4",
           "origin": [
             "JP"
-          ]
+          ],
+          "imdbRating": 7.6,
+          "imdbVotes": 1152
         },
         {
           "id": "t-224377",
@@ -16620,7 +16919,8 @@
           "regions": [
             "US"
           ],
-          "votes": 4,
+          "rating": 8.2,
+          "votes": 5,
           "heat": 39,
           "synopsis": "In medieval England, a mute peasant leads a quiet life raising a family on their farm, but he's cursed to transform into a murderous werewolf with each full moon. When a hunting party, charged by the king to cull the land of wolves, arrives and forces the man to join them, he struggles to conceal his transformations, all the while fighting to save his soul and his family's fate from the evil that lurks within.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/5hHGs8alszO7jNBnYed0jpqNZaL.jpg",
@@ -16753,6 +17053,39 @@
           ],
           "director": "Jonathan Levine",
           "trailerUrl": "https://www.youtube.com/watch?v=JekP9UleNaQ",
+          "origin": [
+            "US"
+          ]
+        },
+        {
+          "id": "m-1634124",
+          "title": "Nutmeg & Mistletoe",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Comedy",
+            "Fantasy"
+          ],
+          "releaseDate": "2026-12-25",
+          "regions": [
+            "US"
+          ],
+          "heat": 22,
+          "synopsis": "Follows Alma, a young girl who writes to Santa asking for help after her town loses Christmas spirit. Two misfit elves are sent undercover as humans to help restore the town's holiday joy.",
+          "imdbId": "tt39822622",
+          "cast": [
+            "Sarah Jeffery",
+            "Madeleine Arthur",
+            "Maia Kealoha",
+            "Barney Burman",
+            "Arianna Rivas"
+          ],
+          "director": "Peter Herro",
           "origin": [
             "US"
           ]
@@ -17285,7 +17618,9 @@
           "origin": [
             "US",
             "FR"
-          ]
+          ],
+          "imdbRating": 8,
+          "imdbVotes": 15
         },
         {
           "id": "t-339979",
@@ -17531,6 +17866,40 @@
           "director": "Anthony Lolli"
         },
         {
+          "id": "m-1735225",
+          "title": "Tamma Sukhagamana Bayasuva",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "kn"
+          ],
+          "genres": [
+            "Drama",
+            "Romance"
+          ],
+          "releaseDate": "2026-12-25",
+          "regions": [
+            "IN"
+          ],
+          "heat": 4,
+          "synopsis": "Tamma Sukhagamana Bayasuva is a Kannada romantic comedy drama movie written and directed by Ramenahalli Jagannath,starring Golden Star Ganesh in the lead role.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/c3Fd5rxTSWoCFY9JIM6mPM5V3D7.jpg",
+          "imdbId": "tt39899914",
+          "cast": [
+            "Ganesh",
+            "Achyuth Kumar",
+            "Rangayana Raghu",
+            "Sanjana Anand"
+          ],
+          "director": "Ramenahalli Jagannatha",
+          "theatrical": "wide",
+          "origin": [
+            "IN"
+          ]
+        },
+        {
           "id": "m-1711282",
           "title": "wyrdo",
           "kind": "film",
@@ -17626,37 +17995,6 @@
           ],
           "director": "Jay Bhatt",
           "theatrical": "wide"
-        },
-        {
-          "id": "m-1673392",
-          "title": "The Selling Stage",
-          "kind": "documentary",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Documentary"
-          ],
-          "releaseDate": "2026-12-31",
-          "regions": [
-            "US"
-          ],
-          "heat": 3,
-          "synopsis": "At the end of a twenty-five-year career, LuFisto confronts the cost of chasing a dream that asked for everything and gave back less than promised.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/tIZwwyNqrRkqsHOaXGses0x99qE.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/9SjpLhyFtXyEAc1mH8zivw8tvdj.jpg",
-          "imdbId": "tt41635033",
-          "runtimeMinutes": 90,
-          "cast": [
-            "Genevieve Goulet",
-            "Melissa Cervantes",
-            "Vita VonStarr",
-            "Franky The Mobster"
-          ],
-          "director": "Adam Evans"
         }
       ]
     },
@@ -17698,7 +18036,9 @@
           ],
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 5.6,
+          "imdbVotes": 1020
         },
         {
           "id": "t-2224~s32",
@@ -17730,7 +18070,9 @@
           "imdbId": "tt0115147",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 8.3,
+          "imdbVotes": 49905
         },
         {
           "id": "t-79744~s9",
@@ -17756,7 +18098,7 @@
             "season": 9
           },
           "rating": 8.5,
-          "votes": 3685,
+          "votes": 3686,
           "heat": 83,
           "synopsis": "Starting over isn't easy, especially for small-town guy John Nolan who, after a life-altering incident, is pursuing his dream of being an LAPD officer. As the force's oldest rookie, he's met with skepticism from some higher-ups who see him as just a walking midlife crisis.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/kspM2yJGpGDGmz3K4WdYtPl2G9d.jpg",
@@ -17773,7 +18115,9 @@
           "origin": [
             "US",
             "CA"
-          ]
+          ],
+          "imdbRating": 8,
+          "imdbVotes": 137322
         },
         {
           "id": "t-4656~s35",
@@ -17806,7 +18150,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=FVO6mUQMon8",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 7.7,
+          "imdbVotes": 11088
         },
         {
           "id": "t-1871~s43",
@@ -17841,7 +18187,9 @@
           "runtimeMinutes": 30,
           "origin": [
             "GB"
-          ]
+          ],
+          "imdbRating": 4.8,
+          "imdbVotes": 9375
         },
         {
           "id": "t-1549~s29",
@@ -17874,7 +18222,9 @@
           "certification": "U",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 7.3,
+          "imdbVotes": 7994
         },
         {
           "id": "t-250307~s3",
@@ -17914,7 +18264,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=ufR_08V38sQ",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 8.9,
+          "imdbVotes": 182219
         },
         {
           "id": "t-31991~s21",
@@ -17950,7 +18302,9 @@
           "certification": "U",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 7.5,
+          "imdbVotes": 2646
         },
         {
           "id": "t-208569~s5",
@@ -17988,7 +18342,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=Iy9PoT19ujk",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 7.7,
+          "imdbVotes": 31041
         },
         {
           "id": "t-226637~s3",
@@ -18030,7 +18386,9 @@
           "origin": [
             "FR",
             "US"
-          ]
+          ],
+          "imdbRating": 7.5,
+          "imdbVotes": 55992
         },
         {
           "id": "t-61581~s13",
@@ -18063,7 +18421,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=vxuvhsip7W4",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 6.4,
+          "imdbVotes": 5233
         },
         {
           "id": "t-4496~s81",
@@ -18098,7 +18458,9 @@
           "origin": [
             "US",
             "IN"
-          ]
+          ],
+          "imdbRating": 5.5,
+          "imdbVotes": 715
         },
         {
           "id": "t-290825",
@@ -18282,43 +18644,6 @@
             "Karen Fukuhara"
           ],
           "trailerUrl": "https://www.youtube.com/watch?v=B1a1Xe29Mak",
-          "origin": [
-            "US"
-          ]
-        },
-        {
-          "id": "m-1380163",
-          "title": "Pendulum",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Horror",
-            "Mystery"
-          ],
-          "releaseDate": "2027-01-01",
-          "regions": [
-            "US"
-          ],
-          "heat": 17,
-          "synopsis": "As Abigail falls under the spell of a new-age retreat leader, Patrick's paranoia and fear intensifies. Is he losing his wife to a cult, or losing his mind? He must determine what's real before it’s too late.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/zspiaAnb9UPvmo3q1tPbqNSR0NI.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/zD8AaOuVE0YCXixuTztxsWnIGfM.jpg",
-          "imdbId": "tt34378250",
-          "runtimeMinutes": 109,
-          "cast": [
-            "Joseph Gordon-Levitt",
-            "Phoebe Dynevor",
-            "Jena Malone",
-            "Norman Reedus",
-            "Jacki Weaver"
-          ],
-          "director": "Mark Heyman",
-          "trailerUrl": "https://www.youtube.com/watch?v=0z9o6EP6wvw",
           "origin": [
             "US"
           ]
@@ -18586,6 +18911,41 @@
           ]
         },
         {
+          "id": "m-1288248",
+          "title": "Trüebadour",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Science Fiction"
+          ],
+          "releaseDate": "2027-01-07",
+          "regions": [
+            "US"
+          ],
+          "heat": 11,
+          "synopsis": "An enigmatic prodigy's mind-reading fiction generator disturbs a tech startup after its bombastic leader implements the device, unleashing unsettling stories with dire consequences.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/qdkwDGKYZOAkss8TT0hbjEXX8nS.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/8wIIKq3JeuWjJvVO6Z37WqWBROp.jpg",
+          "imdbId": "tt32268765",
+          "runtimeMinutes": 94,
+          "cast": [
+            "Ryan Bergara",
+            "Kevin Kreider",
+            "Matt Gottlieb",
+            "Jennifer Zhang",
+            "Gina Su"
+          ],
+          "director": "Jennifer Zhang",
+          "origin": [
+            "US"
+          ]
+        },
+        {
           "id": "m-1771335",
           "title": "Manikanda",
           "kind": "film",
@@ -18656,41 +19016,6 @@
           ]
         },
         {
-          "id": "m-1288248",
-          "title": "Trüebadour",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Science Fiction"
-          ],
-          "releaseDate": "2027-01-07",
-          "regions": [
-            "US"
-          ],
-          "heat": 10,
-          "synopsis": "An enigmatic prodigy's mind-reading fiction generator disturbs a tech startup after its bombastic leader implements the device, unleashing unsettling stories with dire consequences.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/qdkwDGKYZOAkss8TT0hbjEXX8nS.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/8wIIKq3JeuWjJvVO6Z37WqWBROp.jpg",
-          "imdbId": "tt32268765",
-          "runtimeMinutes": 94,
-          "cast": [
-            "Ryan Bergara",
-            "Kevin Kreider",
-            "Matt Gottlieb",
-            "Jennifer Zhang",
-            "Gina Su"
-          ],
-          "director": "Jennifer Zhang",
-          "origin": [
-            "US"
-          ]
-        },
-        {
           "id": "m-1865969",
           "title": "Laser Eye Dog",
           "kind": "film",
@@ -18710,7 +19035,7 @@
             "US"
           ],
           "votes": 1,
-          "heat": 9,
+          "heat": 10,
           "synopsis": "The up-and-coming band known as Gorilla Town (Jack Newberg, Jayvyn Delemore, Sam Drlich, and Liam Garrity) has their biggest performance of their careers, but something unexpected arises when their dog, Boogie (Loki Mullally), suddenly develops strange powers...",
           "posterUrl": "https://image.tmdb.org/t/p/w500/m4V7gQOxqtNDj0L73PaTfEwwA4v.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/k19ObKR8vLybcMhgOaIyub8sq79.jpg",
@@ -18724,6 +19049,33 @@
           ],
           "director": "Abe Drlich",
           "trailerUrl": "https://www.youtube.com/watch?v=le6R3Okt1QI"
+        },
+        {
+          "id": "m-1686715",
+          "title": "Bleeders",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [],
+          "releaseDate": "2027-01-01",
+          "regions": [
+            "US"
+          ],
+          "heat": 9,
+          "synopsis": "A drug deal with a vampire goes horribly wrong.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/pcFEIDge2BgcoqU6IpT1gjHhTEd.jpg",
+          "imdbId": "tt41166092",
+          "runtimeMinutes": 10,
+          "cast": [
+            "Isa Garcia",
+            "Diana Cody",
+            "Ethan Riley"
+          ],
+          "director": "John Liang"
         },
         {
           "id": "m-1560850",
@@ -18742,7 +19094,7 @@
           "regions": [
             "US"
           ],
-          "heat": 9,
+          "heat": 8,
           "synopsis": "A brand new feature documentary about the incredible life and career of prolific film producer and director Charles Band.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/dVsbuaSjtUMzSrq8qz0g5Gvg5ns.jpg",
           "imdbId": "tt38266402",
@@ -18926,31 +19278,34 @@
           ]
         },
         {
-          "id": "m-1686715",
-          "title": "Bleeders",
-          "kind": "film",
+          "id": "m-1796856",
+          "title": "Live at Parish Park",
+          "kind": "documentary",
           "platforms": [
             "theatres"
           ],
           "languages": [
             "en"
           ],
-          "genres": [],
+          "genres": [
+            "Documentary"
+          ],
           "releaseDate": "2027-01-01",
           "regions": [
             "US"
           ],
           "heat": 6,
-          "synopsis": "A drug deal with a vampire goes horribly wrong.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/pcFEIDge2BgcoqU6IpT1gjHhTEd.jpg",
-          "imdbId": "tt41166092",
-          "runtimeMinutes": 10,
+          "synopsis": "On a cool autumn day in a park in Orleans, Massachusetts, local busking fixture Kevin “Coyote” Linnehan gathers friends, acquaintances, and passing strangers to sing and tell stories. Between original songs and covers of old favorites, Kevin revisits his colorful past in the music and arts worlds of the 1970s and ’80s—from “the heart of Boston” to New York and Hollywood. His stories feature familiar names from classic rock lore: Asa Brebner, Andy Pratt, Jonathan Richman, Robin Lane, and Andy Summers. There at Kevin’s invitation is Carol, a photographer and friend from his New York days whom he hasn’t seen in years. The two recall shared adventures, former flames, and youthful ambitions. Kevin also explains how caring for his aging parents brought him to the Cape decades ago—and kept him there. Live at Parish Park is a funny, tender portrait of an artist with plenty to sing about—and an audience that takes neither his stories nor his set list lying down.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/9ZHX7KjGilyh19ZhK8Im68ZbWHQ.jpg",
+          "runtimeMinutes": 63,
           "cast": [
-            "Isa Garcia",
-            "Diana Cody",
-            "Ethan Riley"
+            "Kevin Linnehan",
+            "Carol Fonde",
+            "Dennis Dillon",
+            "Kathy Clobridge",
+            "Audrey Madruzzo"
           ],
-          "director": "John Liang"
+          "director": "Kevin Linnehan"
         },
         {
           "id": "m-1620665~ott",
@@ -19023,6 +19378,53 @@
           "theatrical": "limited"
         },
         {
+          "id": "m-1803661",
+          "title": "Jean",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Drama"
+          ],
+          "releaseDate": "2027-01-01",
+          "regions": [
+            "US"
+          ],
+          "heat": 5,
+          "synopsis": "Biographical film about the legendary artist Jean-Michel Basquiat, plot TBA.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/aFn4dgBUY2awUTiO4FE2Z2lg3s0.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/9pfxvQs1HOqNCJTdVRwM1aoxp7p.jpg",
+          "imdbId": "tt49735017",
+          "cast": [
+            "Kid Cudi"
+          ],
+          "director": "Kid Cudi"
+        },
+        {
+          "id": "m-1870670",
+          "title": "Gorilla Tag Waised",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [],
+          "releaseDate": "2027-01-03",
+          "regions": [
+            "US"
+          ],
+          "heat": 5,
+          "cast": [
+            "Mateusz Matuszewski"
+          ]
+        },
+        {
           "id": "m-1873541",
           "title": "Premaku Namaskaram",
           "kind": "film",
@@ -19055,53 +19457,6 @@
           "theatrical": "wide",
           "origin": [
             "IN"
-          ]
-        },
-        {
-          "id": "m-1803661",
-          "title": "Jean",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Drama"
-          ],
-          "releaseDate": "2027-01-01",
-          "regions": [
-            "US"
-          ],
-          "heat": 4,
-          "synopsis": "Biographical film about the legendary artist Jean-Michel Basquiat, plot TBA.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/aFn4dgBUY2awUTiO4FE2Z2lg3s0.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/9pfxvQs1HOqNCJTdVRwM1aoxp7p.jpg",
-          "imdbId": "tt49735017",
-          "cast": [
-            "Kid Cudi"
-          ],
-          "director": "Kid Cudi"
-        },
-        {
-          "id": "m-1870670",
-          "title": "Gorilla Tag Waised",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "en"
-          ],
-          "genres": [],
-          "releaseDate": "2027-01-03",
-          "regions": [
-            "US"
-          ],
-          "heat": 4,
-          "cast": [
-            "Mateusz Matuszewski"
           ]
         },
         {
@@ -19143,36 +19498,6 @@
           ]
         },
         {
-          "id": "m-1796856",
-          "title": "Live at Parish Park",
-          "kind": "documentary",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Documentary"
-          ],
-          "releaseDate": "2027-01-01",
-          "regions": [
-            "US"
-          ],
-          "heat": 4,
-          "synopsis": "On a cool autumn day in a park in Orleans, Massachusetts, local busking fixture Kevin “Coyote” Linnehan gathers friends, acquaintances, and passing strangers to sing and tell stories. Between original songs and covers of old favorites, Kevin revisits his colorful past in the music and arts worlds of the 1970s and ’80s—from “the heart of Boston” to New York and Hollywood. His stories feature familiar names from classic rock lore: Asa Brebner, Andy Pratt, Jonathan Richman, Robin Lane, and Andy Summers. There at Kevin’s invitation is Carol, a photographer and friend from his New York days whom he hasn’t seen in years. The two recall shared adventures, former flames, and youthful ambitions. Kevin also explains how caring for his aging parents brought him to the Cape decades ago—and kept him there. Live at Parish Park is a funny, tender portrait of an artist with plenty to sing about—and an audience that takes neither his stories nor his set list lying down.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/9ZHX7KjGilyh19ZhK8Im68ZbWHQ.jpg",
-          "runtimeMinutes": 63,
-          "cast": [
-            "Kevin Linnehan",
-            "Carol Fonde",
-            "Dennis Dillon",
-            "Kathy Clobridge",
-            "Audrey Madruzzo"
-          ],
-          "director": "Kevin Linnehan"
-        },
-        {
           "id": "m-1767020",
           "title": "Vidiyum Kaathiru",
           "kind": "film",
@@ -19205,6 +19530,33 @@
           "theatrical": "wide",
           "origin": [
             "IN"
+          ]
+        },
+        {
+          "id": "m-1763671",
+          "title": "Honeymoon",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Drama",
+            "Romance"
+          ],
+          "releaseDate": "2027-01-01",
+          "regions": [
+            "US"
+          ],
+          "heat": 3,
+          "synopsis": "When two strangers meet at a seemingly ordinary event, their lives could change forever, as they step into a fairytale romance, with the fragility of their blind love looming above them.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/lvf6AU83BF5o0rORZPFHuIqbjZ7.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/mKOuOuT4mPe1bYpmmTIKx1jbdyf.jpg",
+          "director": "Aaron Fisher",
+          "origin": [
+            "US"
           ]
         },
         {
@@ -19334,33 +19686,6 @@
           "origin": [
             "IN"
           ]
-        },
-        {
-          "id": "m-1763671",
-          "title": "Honeymoon",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Drama",
-            "Romance"
-          ],
-          "releaseDate": "2027-01-01",
-          "regions": [
-            "US"
-          ],
-          "heat": 2,
-          "synopsis": "When two strangers meet at a seemingly ordinary event, their lives could change forever, as they step into a fairytale romance, with the fragility of their blind love looming above them.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/lvf6AU83BF5o0rORZPFHuIqbjZ7.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/mKOuOuT4mPe1bYpmmTIKx1jbdyf.jpg",
-          "director": "Aaron Fisher",
-          "origin": [
-            "US"
-          ]
         }
       ]
     },
@@ -19404,7 +19729,9 @@
           "origin": [
             "US",
             "CA"
-          ]
+          ],
+          "imdbRating": 8.5,
+          "imdbVotes": 26027
         },
         {
           "id": "t-56559~s18",
@@ -19440,7 +19767,9 @@
           "director": "Akira Funeda",
           "origin": [
             "JP"
-          ]
+          ],
+          "imdbRating": 7,
+          "imdbVotes": 964
         },
         {
           "id": "t-89180~s32",
@@ -19482,7 +19811,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=aDXDopl3YA0",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 9.3,
+          "imdbVotes": 1681
         },
         {
           "id": "m-1214368",
@@ -19564,7 +19895,9 @@
             "GB",
             "US",
             "FR"
-          ]
+          ],
+          "imdbRating": 6.8,
+          "imdbVotes": 103
         },
         {
           "id": "t-296551",
@@ -19662,7 +19995,7 @@
             "US"
           ],
           "votes": 1,
-          "heat": 20,
+          "heat": 21,
           "synopsis": "The adventures of a young girl named Providence, who is entrusted with a magic quill that makes everything she writes come true. Faced with this incredible power, she has to choose between living her dreams and saving the world.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/5cyVbwgVNFzCEfqxQ0ZikyUTCUR.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/389wYUs5IbMRubAPbrJpj21Ftgb.jpg",
@@ -19782,6 +20115,45 @@
           ]
         },
         {
+          "id": "t-203531~s4",
+          "title": "Feludar Goyendagiri Season 4",
+          "kind": "series",
+          "platforms": [
+            "hoichoi"
+          ],
+          "languages": [
+            "bn"
+          ],
+          "genres": [
+            "Mystery"
+          ],
+          "releaseDate": "2027-01-08",
+          "regions": [
+            "IN"
+          ],
+          "drop": {
+            "season": 4
+          },
+          "votes": 2,
+          "heat": 17,
+          "synopsis": "When a briefcase goes missing on the Kalka Mail, Feluda, Topshe and Jatayu follow a trail of clues, threats and disguises that leads them from Kolkata to the snowy heights of Shimla.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/3cEbYZTMSVFDtSAILYndsZRl19h.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/f5t7mMOsKueYNktSFqXYBOfTyrM.jpg",
+          "imdbId": "tt20244430",
+          "cast": [
+            "Tota Roy Chowdhury",
+            "Anirban Chakrabarti",
+            "Kalpan Mitra"
+          ],
+          "trailerUrl": "https://www.youtube.com/watch?v=CKzNfk3bdyE",
+          "certification": "U/A 13+",
+          "origin": [
+            "IN"
+          ],
+          "imdbRating": 6.7,
+          "imdbVotes": 581
+        },
+        {
           "id": "t-342613",
           "title": "Grown Ups",
           "kind": "series",
@@ -19884,6 +20256,81 @@
           ]
         },
         {
+          "id": "m-1029639",
+          "title": "Billy Knight",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Drama"
+          ],
+          "releaseDate": "2027-01-08",
+          "regions": [
+            "US"
+          ],
+          "heat": 15,
+          "synopsis": "After losing his father, Alex discovers a box of unfinished scripts and a handkerchief with the name “Billy Knight” embroidered on it. Consumed with the desire to discover his identity, Alex embarks on a Hollywood adventure to track down this mysterious and reclusive Billy Knight.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/aiva43A64GM59u2rUYc9HK02NP7.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/94w7oop5Dp6Q1NSqRad7lS1O283.jpg",
+          "imdbId": "tt22379462",
+          "runtimeMinutes": 90,
+          "cast": [
+            "Al Pacino",
+            "Charlie Heaton",
+            "Diana Silvers",
+            "Angela Sarafyan",
+            "Sara Sampaio"
+          ],
+          "director": "Alec Griffen Roth",
+          "trailerUrl": "https://www.youtube.com/watch?v=u7LPjmId2ZM",
+          "origin": [
+            "GB",
+            "US"
+          ]
+        },
+        {
+          "id": "m-1666864",
+          "title": "Rehearsals for a Revolution",
+          "kind": "documentary",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "fa"
+          ],
+          "genres": [
+            "Documentary"
+          ],
+          "releaseDate": "2027-01-08",
+          "regions": [
+            "US"
+          ],
+          "votes": 2,
+          "heat": 15,
+          "synopsis": "Through five portraits of relatives and mentors, five expressions of resistance, Pegah Ahangarani sketches her life story. Drawing from personal archives, home videos, street protests footage, newspapers, and recorded voices, she retraces more than 40 years of Iran’s history. From the early days of 1979, until the war that began in 2026, she pieces together intimate and collective memories, forming the portrait of a country shaped by political repression and in constant hope for a revolution.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/mzocxy2wpTGoStwUlqcfHaNSxm2.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/vMZSG9ppXdHHSW7zXoThi4EvU6o.jpg",
+          "imdbId": "tt41593500",
+          "runtimeMinutes": 101,
+          "cast": [
+            "Pegah Ahangarani",
+            "Jamshid Ahangarani",
+            "Manijeh Hekmat"
+          ],
+          "director": "Pegah Ahangarani",
+          "trailerUrl": "https://www.youtube.com/watch?v=oWofWD4gdbE",
+          "origin": [
+            "CZ",
+            "ES"
+          ],
+          "imdbRating": 7.4,
+          "imdbVotes": 11
+        },
+        {
           "id": "m-1632665",
           "title": "January 12 Vidudala",
           "kind": "film",
@@ -19957,79 +20404,6 @@
           ]
         },
         {
-          "id": "m-1029639",
-          "title": "Billy Knight",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Drama"
-          ],
-          "releaseDate": "2027-01-08",
-          "regions": [
-            "US"
-          ],
-          "heat": 14,
-          "synopsis": "After losing his father, Alex discovers a box of unfinished scripts and a handkerchief with the name “Billy Knight” embroidered on it. Consumed with the desire to discover his identity, Alex embarks on a Hollywood adventure to track down this mysterious and reclusive Billy Knight.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/aiva43A64GM59u2rUYc9HK02NP7.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/94w7oop5Dp6Q1NSqRad7lS1O283.jpg",
-          "imdbId": "tt22379462",
-          "runtimeMinutes": 90,
-          "cast": [
-            "Al Pacino",
-            "Charlie Heaton",
-            "Diana Silvers",
-            "Angela Sarafyan",
-            "Sara Sampaio"
-          ],
-          "director": "Alec Griffen Roth",
-          "trailerUrl": "https://www.youtube.com/watch?v=u7LPjmId2ZM",
-          "origin": [
-            "GB",
-            "US"
-          ]
-        },
-        {
-          "id": "m-1666864",
-          "title": "Rehearsals for a Revolution",
-          "kind": "documentary",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "fa"
-          ],
-          "genres": [
-            "Documentary"
-          ],
-          "releaseDate": "2027-01-08",
-          "regions": [
-            "US"
-          ],
-          "votes": 2,
-          "heat": 14,
-          "synopsis": "Through five portraits of relatives and mentors, five expressions of resistance, Pegah Ahangarani sketches her life story. Drawing from personal archives, home videos, street protests footage, newspapers, and recorded voices, she retraces more than 40 years of Iran’s history. From the early days of 1979, until the war that began in 2026, she pieces together intimate and collective memories, forming the portrait of a country shaped by political repression and in constant hope for a revolution.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/mzocxy2wpTGoStwUlqcfHaNSxm2.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/vMZSG9ppXdHHSW7zXoThi4EvU6o.jpg",
-          "imdbId": "tt41593500",
-          "runtimeMinutes": 101,
-          "cast": [
-            "Pegah Ahangarani",
-            "Jamshid Ahangarani",
-            "Manijeh Hekmat"
-          ],
-          "director": "Pegah Ahangarani",
-          "trailerUrl": "https://www.youtube.com/watch?v=oWofWD4gdbE",
-          "origin": [
-            "CZ",
-            "ES"
-          ]
-        },
-        {
           "id": "m-1091227",
           "title": "Hurricanna",
           "kind": "film",
@@ -20046,7 +20420,7 @@
           "regions": [
             "US"
           ],
-          "heat": 13,
+          "heat": 14,
           "synopsis": "In an attempt to save Anna Nicole Smith's life, her devoted therapist, Khristine embarks on a 36-hour odyssey in which she unknowingly delivers the fatal blow.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/a2plpf491COUX1j3vei3wkgZmlo.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/gbZ8HSPt15AtEbimr3wO867nG2o.jpg",
@@ -20064,7 +20438,9 @@
           "origin": [
             "US",
             "DE"
-          ]
+          ],
+          "imdbRating": 3.3,
+          "imdbVotes": 21
         },
         {
           "id": "m-1606196",
@@ -20141,6 +20517,41 @@
           ]
         },
         {
+          "id": "m-1601885",
+          "title": "Light Pillar",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "zh"
+          ],
+          "genres": [
+            "Animation",
+            "Drama",
+            "Romance"
+          ],
+          "releaseDate": "2027-01-08",
+          "regions": [
+            "US"
+          ],
+          "heat": 12,
+          "synopsis": "In the not-too-distant future, janitor Zha (Da Peng) tends the grounds of a bankrupt film studio, accompanied only by a cat who used to act in the studio’s movies. Unable to pay Zha’s salary, the studio’s owner offers him a virtual reality headset as partial compensation. Zha is soon drawn into a fantasy world, where he embarks on a romantic journey with a beautiful female player who promises him a ticket to the moon if he can get her the money for it. Set against the backdrop of a fading film industry, acclaimed animator Xu Zao makes a formally daring debut with Light Pillar, weaving hand-drawn animation and live action into a poignant meditation on one man's search for belonging.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/7G9LpBvpUQXz0IlAodOLMb7zawq.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/5rYinUJlxGzEzrIZxxdYrY4dfeX.jpg",
+          "imdbId": "tt32409947",
+          "runtimeMinutes": 90,
+          "cast": [
+            "Dong Chengpeng",
+            "Qing Yi"
+          ],
+          "director": "Zao Xu",
+          "trailerUrl": "https://www.youtube.com/watch?v=ZYQfE1oCpqQ",
+          "origin": [
+            "CN"
+          ]
+        },
+        {
           "id": "m-1874510",
           "title": "Saagaavaram",
           "kind": "film",
@@ -20209,38 +20620,37 @@
           ]
         },
         {
-          "id": "m-1601885",
-          "title": "Light Pillar",
-          "kind": "film",
+          "id": "m-1676466",
+          "title": "Full Circle: The First All Black Everest Ascent",
+          "kind": "documentary",
           "platforms": [
             "theatres"
           ],
           "languages": [
-            "zh"
+            "en"
           ],
           "genres": [
-            "Animation",
-            "Drama",
-            "Romance"
+            "Documentary"
           ],
-          "releaseDate": "2027-01-08",
+          "releaseDate": "2027-01-14",
           "regions": [
             "US"
           ],
           "heat": 11,
-          "synopsis": "In the not-too-distant future, janitor Zha (Da Peng) tends the grounds of a bankrupt film studio, accompanied only by a cat who used to act in the studio’s movies. Unable to pay Zha’s salary, the studio’s owner offers him a virtual reality headset as partial compensation. Zha is soon drawn into a fantasy world, where he embarks on a romantic journey with a beautiful female player who promises him a ticket to the moon if he can get her the money for it. Set against the backdrop of a fading film industry, acclaimed animator Xu Zao makes a formally daring debut with Light Pillar, weaving hand-drawn animation and live action into a poignant meditation on one man's search for belonging.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/7G9LpBvpUQXz0IlAodOLMb7zawq.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/5rYinUJlxGzEzrIZxxdYrY4dfeX.jpg",
-          "imdbId": "tt32409947",
-          "runtimeMinutes": 90,
+          "synopsis": "An all-Black team sets out to summit Mount Everest not just to make history, but to redefine what it means to climb and who belongs in the mountains.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/t0lrD4wnPeqYpvbAB232LAfRRaj.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/i6MF5XXL1rDNs94fMROOxTOypR9.jpg",
+          "imdbId": "tt30227569",
+          "runtimeMinutes": 91,
           "cast": [
-            "Dong Chengpeng",
-            "Qing Yi"
+            "Philip Henderson",
+            "Rosemary Saal",
+            "Demond Mullins",
+            "Fred Campbell"
           ],
-          "director": "Zao Xu",
-          "trailerUrl": "https://www.youtube.com/watch?v=vtJ1mgsXNZI",
+          "director": "Justice A. Whitaker",
           "origin": [
-            "CN"
+            "US"
           ]
         },
         {
@@ -20314,6 +20724,81 @@
           ]
         },
         {
+          "id": "m-1500774",
+          "title": "Ugly Cry",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Horror",
+            "Comedy",
+            "Thriller"
+          ],
+          "releaseDate": "2027-01-08",
+          "regions": [
+            "US"
+          ],
+          "heat": 10,
+          "synopsis": "When Delaney's boyfriend leaves town to shoot a splashy zombie movie, she becomes obsessed with a character she’s auditioning for after she learns the producers think she has an \"ugly cry.\" But when she tries to make her cry prettier, her performance suffers. Can she contort herself, and her face, to have the perfect cry? Her attempts to change herself cause Young Delaney to haunt her, catapulting present day Delaney deeper down the rabbit hole. She isolates herself and grows increasingly delusional, and interested in physical fixes to her acting problem. How can she make the world see her as she sees herself? How can she become and become and become? She will become famous. Or die trying.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/byW94YVuob0xT96XIXRT1zfddZZ.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/iKGn9xB7S6sSp3bmsEe824g8iPE.jpg",
+          "imdbId": "tt37370006",
+          "runtimeMinutes": 94,
+          "cast": [
+            "Emily Robinson",
+            "Ryan Simpkins",
+            "Aaron Dominguez",
+            "Robin Tunney",
+            "Andrew Leeds"
+          ],
+          "director": "Emily Robinson",
+          "trailerUrl": "https://www.youtube.com/watch?v=8Vvjkorv8SY",
+          "origin": [
+            "US",
+            "TT"
+          ]
+        },
+        {
+          "id": "m-1732420",
+          "title": "Power Trip",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Thriller"
+          ],
+          "releaseDate": "2027-01-08",
+          "regions": [
+            "US"
+          ],
+          "votes": 1,
+          "heat": 10,
+          "synopsis": "A rideshare driver ends up in an unexpectedly complicated conversation with a passenger.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/eufMSowdDoDw66nnMthlZrcE2np.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/yDdf7TZBtpWWjZbv4Qu7M3e0Kvn.jpg",
+          "imdbId": "tt44925656",
+          "runtimeMinutes": 26,
+          "cast": [
+            "Amir Arison",
+            "Julia Knitel"
+          ],
+          "director": "Patrick Willems",
+          "trailerUrl": "https://www.youtube.com/watch?v=D_4gRvGlpmU",
+          "origin": [
+            "US"
+          ],
+          "imdbRating": 8.6,
+          "imdbVotes": 7
+        },
+        {
           "id": "m-1596326~ott",
           "title": "Barbara Forever",
           "kind": "documentary",
@@ -20348,80 +20833,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=8WW89Vm5O6A",
           "origin": [
             "US"
-          ]
-        },
-        {
-          "id": "m-1676466",
-          "title": "Full Circle: The First All Black Everest Ascent",
-          "kind": "documentary",
-          "platforms": [
-            "theatres"
           ],
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Documentary"
-          ],
-          "releaseDate": "2027-01-14",
-          "regions": [
-            "US"
-          ],
-          "heat": 9,
-          "synopsis": "An all-Black team sets out to summit Mount Everest not just to make history, but to redefine what it means to climb and who belongs in the mountains.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/t0lrD4wnPeqYpvbAB232LAfRRaj.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/i6MF5XXL1rDNs94fMROOxTOypR9.jpg",
-          "imdbId": "tt30227569",
-          "runtimeMinutes": 91,
-          "cast": [
-            "Philip Henderson",
-            "Rosemary Saal",
-            "Demond Mullins",
-            "Fred Campbell"
-          ],
-          "director": "Justice A. Whitaker",
-          "origin": [
-            "US"
-          ]
-        },
-        {
-          "id": "m-1500774",
-          "title": "Ugly Cry",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Horror",
-            "Comedy",
-            "Thriller"
-          ],
-          "releaseDate": "2027-01-08",
-          "regions": [
-            "US"
-          ],
-          "heat": 9,
-          "synopsis": "When Delaney's boyfriend leaves town to shoot a splashy zombie movie, she becomes obsessed with a character she’s auditioning for after she learns the producers think she has an \"ugly cry.\" But when she tries to make her cry prettier, her performance suffers. Can she contort herself, and her face, to have the perfect cry? Her attempts to change herself cause Young Delaney to haunt her, catapulting present day Delaney deeper down the rabbit hole. She isolates herself and grows increasingly delusional, and interested in physical fixes to her acting problem. How can she make the world see her as she sees herself? How can she become and become and become? She will become famous. Or die trying.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/byW94YVuob0xT96XIXRT1zfddZZ.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/iKGn9xB7S6sSp3bmsEe824g8iPE.jpg",
-          "imdbId": "tt37370006",
-          "runtimeMinutes": 94,
-          "cast": [
-            "Emily Robinson",
-            "Ryan Simpkins",
-            "Aaron Dominguez",
-            "Robin Tunney",
-            "Andrew Leeds"
-          ],
-          "director": "Emily Robinson",
-          "trailerUrl": "https://www.youtube.com/watch?v=8Vvjkorv8SY",
-          "origin": [
-            "US",
-            "TT"
-          ]
+          "imdbRating": 8.3,
+          "imdbVotes": 27
         },
         {
           "id": "m-1771174",
@@ -20601,40 +21015,6 @@
           ]
         },
         {
-          "id": "m-1732420",
-          "title": "Power Trip",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Thriller"
-          ],
-          "releaseDate": "2027-01-08",
-          "regions": [
-            "US"
-          ],
-          "votes": 1,
-          "heat": 8,
-          "synopsis": "A rideshare driver ends up in an unexpectedly complicated conversation with a passenger.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/eufMSowdDoDw66nnMthlZrcE2np.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/yDdf7TZBtpWWjZbv4Qu7M3e0Kvn.jpg",
-          "imdbId": "tt44925656",
-          "runtimeMinutes": 26,
-          "cast": [
-            "Amir Arison",
-            "Julia Knitel"
-          ],
-          "director": "Patrick Willems",
-          "trailerUrl": "https://www.youtube.com/watch?v=D_4gRvGlpmU",
-          "origin": [
-            "US"
-          ]
-        },
-        {
           "id": "m-1727381~ott",
           "title": "Jon Rudnitsky: Special Boy",
           "kind": "documentary",
@@ -20667,8 +21047,8 @@
           ]
         },
         {
-          "id": "m-1402435",
-          "title": "The Hedonist",
+          "id": "m-1881426",
+          "title": "Sandbox",
           "kind": "film",
           "platforms": [
             "theatres"
@@ -20677,27 +21057,29 @@
             "en"
           ],
           "genres": [
-            "Comedy"
+            "Drama",
+            "Thriller"
           ],
           "releaseDate": "2027-01-08",
           "regions": [
             "US"
           ],
           "heat": 7,
-          "synopsis": "After a nervous breakdown, a young office assistant flees to his parents' house in Arizona and hires an escort to take care of him.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/j2t1BzgqKszVREDAwrp4CbR7t0g.jpg",
-          "backdropUrl": "https://image.tmdb.org/t/p/w780/gMmgg0MfLw1pGCZ2BbTNoaE75yq.jpg",
-          "imdbId": "tt33398476",
-          "runtimeMinutes": 78,
+          "synopsis": "Reeling from the death of his best friend and facing an uncertain future, a college senior starts doing anything necessary to maintain control over his life.  But what if he can't?",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/AtlydOR6igs3zElDTOVkUc9Li6W.jpg",
+          "imdbId": "tt8393952",
+          "runtimeMinutes": 76,
           "cast": [
-            "Nick Funess",
-            "Izzi Rojas",
-            "Amrita Newton",
-            "Zachary Grant",
-            "Eugene Kotlyarenko"
+            "Alec Bandzes",
+            "Catherine Jacobs",
+            "Marco Sandoval",
+            "Topher Hall",
+            "Marybeth Paul"
           ],
-          "director": "Nick Funess",
-          "trailerUrl": "https://www.youtube.com/watch?v=oFvuNrJrerY"
+          "director": "Adam Dimanshteyn",
+          "origin": [
+            "US"
+          ]
         },
         {
           "id": "m-1730271",
@@ -20773,6 +21155,74 @@
           ]
         },
         {
+          "id": "m-1402435",
+          "title": "The Hedonist",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Comedy"
+          ],
+          "releaseDate": "2027-01-08",
+          "regions": [
+            "US"
+          ],
+          "heat": 6,
+          "synopsis": "After a nervous breakdown, a young office assistant flees to his parents' house in Arizona and hires an escort to take care of him.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/j2t1BzgqKszVREDAwrp4CbR7t0g.jpg",
+          "backdropUrl": "https://image.tmdb.org/t/p/w780/gMmgg0MfLw1pGCZ2BbTNoaE75yq.jpg",
+          "imdbId": "tt33398476",
+          "runtimeMinutes": 78,
+          "cast": [
+            "Nick Funess",
+            "Izzi Rojas",
+            "Amrita Newton",
+            "Zachary Grant",
+            "Eugene Kotlyarenko"
+          ],
+          "director": "Nick Funess",
+          "trailerUrl": "https://www.youtube.com/watch?v=oFvuNrJrerY"
+        },
+        {
+          "id": "m-1831499",
+          "title": "First Date New York",
+          "kind": "film",
+          "platforms": [
+            "theatres"
+          ],
+          "languages": [
+            "en"
+          ],
+          "genres": [
+            "Drama",
+            "Romance"
+          ],
+          "releaseDate": "2027-01-09",
+          "regions": [
+            "US"
+          ],
+          "heat": 6,
+          "synopsis": "Tony and Theresa go on a first date.",
+          "posterUrl": "https://image.tmdb.org/t/p/w500/bYu1pwmCa6aC6sGLpB9P81XUV2P.jpg",
+          "imdbId": "tt52348269",
+          "runtimeMinutes": 72,
+          "cast": [
+            "Elsie Fisher",
+            "Max Isaacs",
+            "Bob Greenberg",
+            "Chloe Simone Crawford"
+          ],
+          "director": "Andrew Wonder",
+          "trailerUrl": "https://www.youtube.com/watch?v=IHdSGtj96-s",
+          "origin": [
+            "US"
+          ]
+        },
+        {
           "id": "m-1882921~ott",
           "title": "Mat Franco: Magic Reinvented",
           "kind": "film",
@@ -20797,76 +21247,6 @@
             "Mat Franco"
           ],
           "trailerUrl": "https://www.youtube.com/watch?v=5ufCZooCQVw"
-        },
-        {
-          "id": "m-1831499",
-          "title": "First Date New York",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Drama",
-            "Romance"
-          ],
-          "releaseDate": "2027-01-09",
-          "regions": [
-            "US"
-          ],
-          "heat": 5,
-          "synopsis": "Tony and Theresa go on a first date.",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/bYu1pwmCa6aC6sGLpB9P81XUV2P.jpg",
-          "imdbId": "tt52348269",
-          "runtimeMinutes": 72,
-          "cast": [
-            "Elsie Fisher",
-            "Max Isaacs",
-            "Bob Greenberg",
-            "Chloe Simone Crawford"
-          ],
-          "director": "Andrew Wonder",
-          "trailerUrl": "https://www.youtube.com/watch?v=IHdSGtj96-s",
-          "origin": [
-            "US"
-          ]
-        },
-        {
-          "id": "m-1881426",
-          "title": "Sandbox",
-          "kind": "film",
-          "platforms": [
-            "theatres"
-          ],
-          "languages": [
-            "en"
-          ],
-          "genres": [
-            "Drama",
-            "Thriller"
-          ],
-          "releaseDate": "2027-01-08",
-          "regions": [
-            "US"
-          ],
-          "heat": 5,
-          "synopsis": "Reeling from the death of his best friend and facing an uncertain future, a college senior starts doing anything necessary to maintain control over his life.  But what if he can't?",
-          "posterUrl": "https://image.tmdb.org/t/p/w500/AtlydOR6igs3zElDTOVkUc9Li6W.jpg",
-          "imdbId": "tt8393952",
-          "runtimeMinutes": 76,
-          "cast": [
-            "Alec Bandzes",
-            "Catherine Jacobs",
-            "Marco Sandoval",
-            "Topher Hall",
-            "Marybeth Paul"
-          ],
-          "director": "Adam Dimanshteyn",
-          "origin": [
-            "US"
-          ]
         },
         {
           "id": "m-1837272",
@@ -20986,7 +21366,7 @@
           "regions": [
             "US"
           ],
-          "heat": 3,
+          "heat": 2,
           "synopsis": "Tying in with a climbing partner means more than just sending the crux together. For renowned alpinists Ines Papert and Sarah Huenekin, the peak of their aspirations comes as they both climb past the age of 50 - pushing themselves harder while learning more about each other, as well as themselves.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/5FF9eLlnqsIrYL8U0kv4kwn2JB2.jpg",
           "backdropUrl": "https://image.tmdb.org/t/p/w780/i2qu23D7cruhrySXY8wDnPmZoSV.jpg",
@@ -21066,7 +21446,9 @@
           ],
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 7.2,
+          "imdbVotes": 15262
         },
         {
           "id": "t-3562~s54",
@@ -21098,7 +21480,9 @@
           "runtimeMinutes": 55,
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 8.7,
+          "imdbVotes": 3515
         },
         {
           "id": "t-97951~s5",
@@ -21139,7 +21523,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=VkQzvwxOp0s",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 8.1,
+          "imdbVotes": 75155
         },
         {
           "id": "t-117581~s4",
@@ -21163,7 +21549,7 @@
             "season": 4
           },
           "rating": 8,
-          "votes": 1855,
+          "votes": 1856,
           "heat": 59,
           "synopsis": "Free-spirited Georgia and her two kids, Ginny and Austin, move north in search of a fresh start but find that the road to new beginnings can be bumpy.",
           "posterUrl": "https://image.tmdb.org/t/p/w500/vOwunzW4dx3n0J5mH40n9jTRSwY.jpg",
@@ -21180,7 +21566,9 @@
           "certification": "A",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 7.5,
+          "imdbVotes": 111268
         },
         {
           "id": "t-207332~s2",
@@ -21218,7 +21606,9 @@
           "certification": "A",
           "origin": [
             "JP"
-          ]
+          ],
+          "imdbRating": 7.5,
+          "imdbVotes": 18331
         },
         {
           "id": "t-226174~s3",
@@ -21254,7 +21644,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=-StZwoYw2fg",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 7.5,
+          "imdbVotes": 17569
         },
         {
           "id": "t-127706~s3",
@@ -21295,7 +21687,9 @@
           "trailerUrl": "https://www.youtube.com/watch?v=X7WEJ5yOpQg",
           "origin": [
             "US"
-          ]
+          ],
+          "imdbRating": 7.8,
+          "imdbVotes": 1185
         },
         {
           "id": "m-1440769",
@@ -22395,7 +22789,7 @@
         "IN"
       ],
       "rating": 8.4,
-      "votes": 7789,
+      "votes": 7802,
       "heat": 86,
       "synopsis": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
@@ -22450,7 +22844,7 @@
         "US"
       ],
       "rating": 7.9,
-      "votes": 297,
+      "votes": 304,
       "heat": 82,
       "synopsis": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/3WZXLIvgxsz2S9DcGEgsg4mYa5l.jpg",
@@ -22478,7 +22872,7 @@
         "US"
       ],
       "rating": 7.9,
-      "votes": 214,
+      "votes": 220,
       "heat": 81,
       "synopsis": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",
@@ -22532,36 +22926,40 @@
         "IN"
       ],
       "rating": 7.3,
-      "votes": 112,
+      "votes": 113,
       "heat": 74,
       "synopsis": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
       "posterUrl": "https://image.tmdb.org/t/p/w500/vBQ7wks68OhJKlb3RnXSl2yXBXK.jpg",
       "backdropUrl": "https://image.tmdb.org/t/p/w780/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg"
     },
     {
-      "id": "trend-m-1515392",
-      "title": "Bad Day",
-      "kind": "film",
+      "id": "trend-t-64840",
+      "title": "Signal",
+      "kind": "series",
       "platforms": [
-        "netflix"
+        "netflix",
+        "prime"
       ],
       "languages": [
-        "en"
+        "ko"
       ],
       "genres": [
-        "Comedy"
+        "Crime",
+        "Mystery",
+        "Sci-Fi & Fantasy",
+        "Drama"
       ],
-      "releaseDate": "2026-12-11",
+      "releaseDate": "2016-01-22",
       "regions": [
         "IN",
         "US"
       ],
-      "rating": 6.2,
-      "votes": 231,
-      "heat": 68,
-      "synopsis": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter.",
-      "posterUrl": "https://image.tmdb.org/t/p/w500/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
-      "backdropUrl": "https://image.tmdb.org/t/p/w780/rjZyftXMGmrMMxvbULQpacqhkSi.jpg"
+      "rating": 8.1,
+      "votes": 219,
+      "heat": 62,
+      "synopsis": " Detectives from the present and a detective from the past communicate via walkie-talkie to solve a long-time unsolved case.",
+      "posterUrl": "https://image.tmdb.org/t/p/w500/9icDiP3TCTade5zGO6BizxaIp1o.jpg",
+      "backdropUrl": "https://image.tmdb.org/t/p/w780/qjHOXzsHcsuZBgdlcKiJzHXKGmx.jpg"
     },
     {
       "id": "trend-t-296244",
@@ -22592,6 +22990,6 @@
       "backdropUrl": "https://image.tmdb.org/t/p/w780/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg"
     }
   ],
-  "enrichedAt": "2026-12-22T03:43:12.419Z",
-  "ratedAt": "2026-12-22T03:43:12.642Z"
+  "enrichedAt": "2026-12-22T11:54:42.420Z",
+  "ratedAt": "2026-12-22T11:55:08.895Z"
 }
