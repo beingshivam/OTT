@@ -18,7 +18,7 @@ const pn = (id) => NAME[id] ?? id;
 
 test('a streaming date names the service, the date and the wait', () => {
   assert.equal(
-    phrase({ kind: 'dated', platforms: ['prime'], date: '2026-10-03', afterDays: 29 }, pn),
+    phrase({ kind: 'dated', platforms: ['prime'], date: '2026-10-03', afterDays: 29 }, pn, TODAY),
     'Got a Prime Video date — 3 Oct, 29 days after its cinema release',
   );
 });
@@ -26,7 +26,7 @@ test('a streaming date names the service, the date and the wait', () => {
 test('a streaming date with no cinema date behind it omits the wait', () => {
   // Rather than printing "0 days" or inventing one.
   assert.equal(
-    phrase({ kind: 'dated', platforms: ['netflix'], date: '2026-10-03' }, pn),
+    phrase({ kind: 'dated', platforms: ['netflix'], date: '2026-10-03' }, pn, TODAY),
     'Got a Netflix date — 3 Oct',
   );
 });
@@ -34,24 +34,24 @@ test('a streaming date with no cinema date behind it omits the wait', () => {
 test('a moved date says which way it went', () => {
   // "Moved" alone makes the reader compare two dates themselves, and the
   // direction is the entire news.
-  assert.match(phrase({ kind: 'moved', from: '2026-10-03', to: '2026-10-17' }, pn), /^Pushed back to 17 Oct/);
-  assert.match(phrase({ kind: 'moved', from: '2026-10-17', to: '2026-10-03' }, pn), /^Brought forward to 3 Oct/);
+  assert.match(phrase({ kind: 'moved', from: '2026-10-03', to: '2026-10-17' }, pn, TODAY), /^Pushed back to 17 Oct/);
+  assert.match(phrase({ kind: 'moved', from: '2026-10-17', to: '2026-10-03' }, pn, TODAY), /^Brought forward to 3 Oct/);
 });
 
 test('a title added with no service says cinemas, not a blank', () => {
   assert.equal(
-    phrase({ kind: 'added', platforms: ['theatres'], date: '2026-09-25' }, pn),
+    phrase({ kind: 'added', platforms: ['theatres'], date: '2026-09-25' }, pn, TODAY),
     'Added to the calendar — In cinemas, 25 Sep',
   );
   assert.equal(
-    phrase({ kind: 'added', platforms: [], date: '2026-09-25' }, pn),
+    phrase({ kind: 'added', platforms: [], date: '2026-09-25' }, pn, TODAY),
     'Added to the calendar — cinemas, 25 Sep',
   );
 });
 
 test('two services are joined the way a person says them', () => {
   assert.match(
-    phrase({ kind: 'dated', platforms: ['netflix', 'prime'], date: '2026-10-03' }, pn),
+    phrase({ kind: 'dated', platforms: ['netflix', 'prime'], date: '2026-10-03' }, pn, TODAY),
     /Netflix and Prime Video/,
   );
 });
@@ -59,7 +59,7 @@ test('two services are joined the way a person says them', () => {
 test('an unknown kind still renders something true', () => {
   // A kind added to archive.mjs and not here must not produce "undefined" on a
   // published page; it falls through to the additive phrasing.
-  assert.match(phrase({ kind: 'whatever-next', platforms: ['netflix'], date: '2026-09-25' }, pn), /Netflix/);
+  assert.match(phrase({ kind: 'whatever-next', platforms: ['netflix'], date: '2026-09-25' }, pn, TODAY), /Netflix/);
 });
 
 test('days come back newest first', () => {
@@ -86,4 +86,11 @@ test('recent days get a relative label and older ones a date', () => {
 
 test('a date in another year carries the year', () => {
   assert.equal(shortDate('2027-01-14', TODAY), '14 Jan 2027');
+  // The sentence follows the same clock it is given. These fixtures once
+  // leaned on the real clock and broke the deploy on 1 Jan 2027, when every
+  // 2026 date started carrying its year.
+  assert.equal(
+    phrase({ kind: 'dated', platforms: ['netflix'], date: '2026-10-03' }, pn, new Date('2027-01-02T12:00:00Z')),
+    'Got a Netflix date — 3 Oct 2026',
+  );
 });
