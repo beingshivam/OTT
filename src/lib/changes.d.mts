@@ -27,7 +27,7 @@ export interface ChangeDay {
 }
 
 export declare function shortDate(iso: string, today?: Date): string;
-export declare function phrase(e: ChangeEvent, pname?: (id: string) => string): string;
+export declare function phrase(e: ChangeEvent, pname?: (id: string) => string, today?: Date): string;
 export declare function byDay(events: ChangeEvent[], limitDays?: number): ChangeDay[];
 export declare function dayLabel(iso: string, today?: Date): string;
 export declare const GLYPH: Record<string, string>;

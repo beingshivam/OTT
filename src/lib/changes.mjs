@@ -36,7 +36,8 @@ const list = (names) =>
  * and nothing here can tell those apart. Every line below is a difference
  * between two consecutive archives and nothing more.
  */
-export function phrase(e, pname = (id) => id) {
+export function phrase(e, pname = (id) => id, today = new Date()) {
+  const when = (iso) => shortDate(iso, today);
   const names = (e.platforms ?? []).map(pname);
   switch (e.kind) {
     case 'dated':
@@ -44,7 +45,7 @@ export function phrase(e, pname = (id) => id) {
          now has a streaming date. The wait in days is the part people actually
          repeat to each other. */
       return (
-        `Got a ${list(names)} date — ${shortDate(e.date)}` +
+        `Got a ${list(names)} date — ${when(e.date)}` +
         (e.afterDays != null ? `, ${e.afterDays} days after its cinema release` : '')
       );
     case 'platform':
@@ -53,12 +54,12 @@ export function phrase(e, pname = (id) => id) {
       /* Forward or back, named. "Moved" alone makes a reader do the date
          comparison themselves, and the direction is the whole news. */
       return e.to > e.from
-        ? `Pushed back to ${shortDate(e.to)}, from ${shortDate(e.from)}`
-        : `Brought forward to ${shortDate(e.to)}, from ${shortDate(e.from)}`;
+        ? `Pushed back to ${when(e.to)}, from ${when(e.from)}`
+        : `Brought forward to ${when(e.to)}, from ${when(e.from)}`;
     case 'added':
     default: {
       const where = names.length ? list(names) : 'cinemas';
-      return `Added to the calendar — ${where}, ${shortDate(e.date)}`;
+      return `Added to the calendar — ${where}, ${when(e.date)}`;
     }
   }
 }
